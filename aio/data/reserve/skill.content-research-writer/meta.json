@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "content-research-writer",
+  "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing proc",
+  "repo": "davepoon/buildwithclaude",
+  "path": "plugins/all-skills/skills/content-research-writer/SKILL.md",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [],
+  "author": "davepoon",
+  "license": "MIT",
+  "stars": 2299,
+  "source": "github.com/davepoon/buildwithclaude",
+  "source_url": "https://github.com/davepoon/buildwithclaude/blob/main/plugins/all-skills/skills/content-research-writer/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

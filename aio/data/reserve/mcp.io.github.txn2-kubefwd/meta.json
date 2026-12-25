@@ -1,0 +1,40 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.txn2/kubefwd",
+  "title": "",
+  "version": "1.25.18",
+  "description": "Kubernetes port forwarding for local development with automatic /etc/hosts entries.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/txn2/kubefwd",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd-1.25.18-darwin-arm64.mcpb",
+      "version": null,
+      "transport": "stdio"
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd-1.25.18-darwin-amd64.mcpb",
+      "version": null,
+      "transport": "stdio"
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/txn2/kubefwd/releases/download/v1.25.18/kubefwd-1.25.18-windows-amd64.mcpb",
+      "version": null,
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-10-16T23:34:25.543655Z",
+  "updated_at": "2026-12-12T22:14:46Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4188,
+  "stars_source": "github",
+  "github_repo": "txn2/kubefwd"
+}

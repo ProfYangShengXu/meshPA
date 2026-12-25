@@ -1,0 +1,26 @@
+{
+  "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+  "entries": [
+    {
+      "base_digest": "sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362",
+      "display_version": "git:fde23dd1",
+      "evidence": [
+        "docs/A11-验收输出.txt"
+      ],
+      "hosts": [
+        "dsh",
+        "hermes"
+      ],
+      "published_at": "2026-12-13T15:56:17Z",
+      "scope": [
+        "read:SKILL.md",
+        "read:references/framer-mcp-api.md"
+      ],
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "skill_id": "framer-project-automation",
+      "source": "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/skills/published/framer-project-automation/sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362"
+    }
+  ],
+  "format": 1,
+  "published_at": "2026-12-13T15:56:17Z"
+}

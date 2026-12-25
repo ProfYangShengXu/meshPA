@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "positron-intake-rotation",
+  "description": "This skill should be used when handling issue intake rotation duties for the Positron repository. It provides workflows for reviewing and organizing new issues, responding to discussions, handling sup",
+  "repo": "posit-dev/positron",
+  "path": ".claude/skills/positron-intake-rotation",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "positron",
+    "intake",
+    "rotation"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 3764,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/posit-dev/positron/blob/main/.claude/skills/positron-intake-rotation",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

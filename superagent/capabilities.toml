@@ -1,0 +1,477 @@
+# The capability table — the single source of truth for "what can be done".
+#
+# Adding a capability is one edit to this file.  Nothing in the code names an
+# individual capability, so no other file needs to change.
+#
+# Every entry must carry `evidence`: what the finished work looks like.  An
+# entry without evidence cannot be accepted (scripts/check_capabilities.py
+# fails, and `build_app` refuses to start), because then nobody could tell
+# whether the work was done.
+#
+# Fields (design document section 3.1):
+#   id        program-facing; once published it must never change
+#   name      human label
+#   when      the situation this capability is for (used for matching)
+#   inputs    what the caller must provide
+#   outputs   what the caller gets back
+#   provider  who implements it: skill: / mcp: / pkg: — not an agent
+#   cost      low | medium | high
+#   evidence  how the result is verified
+#
+# §18.2 CapabilityCard adds these fields on the same table (no second schema):
+#   kind             tool | skill | mcp — what kind of call target this is
+#   side_effect      read | write — used by read-only session bindings
+#   deps             capability ids or catalog skill:/tool: ids this one depends
+#                    on (may be empty; every id must already exist)
+#   version_summary  frozen summary; blank means "derive from the card"
+#   providers        optional list; overrides the single `provider` above
+#                    (every id must already exist in the MCP catalog)
+
+[[capability]]
+id = "repo.edit-tests"
+name = "仓库内改码并跑测试"
+when = "需要在一个仓库里改代码，且必须证明改完测试是绿的"
+inputs = ["repo_path", "goal"]
+outputs = ["diff", "test_report"]
+provider = "skill:dsh-harness-tuning"
+cost = "medium"
+evidence = "测试全绿的输出 + 改动的文件清单"
+kind = "skill"
+side_effect = "write"
+deps = ["skill:agent-harness-and-memory"]
+version_summary = "rev1"
+
+[[capability]]
+id = "phone.ui.send"
+name = "手机界面操作"
+when = "需要在手机上点/输入/滑动，并验证结果"
+inputs = ["chat", "text"]
+outputs = ["msg_id", "evidence"]
+provider = "mcp:pocketnode-semantic"
+cost = "medium"
+evidence = "dump 里出现该文本的节点"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+# --- §19 session profiles: the tool surface a profile can actually reach -----
+#
+# These rows are the *call targets* behind the three pilot profiles.  Each
+# provider id already exists in All_in_one_mcp's catalog, so no new id space is
+# invented here.  `side_effect = write` is what a read-only review binding is
+# checked against at both the gateway and the execution boundary.
+
+[[capability]]
+id = "repo.read-file"
+name = "读取仓库文件"
+when = "需要读取工作区里的一个文本文件内容时"
+inputs = ["path"]
+outputs = ["text"]
+provider = "tool:file.read"
+cost = "low"
+evidence = "返回文本与 path 对应；空正文也算一条可核对的读数"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "repo.write-csv"
+name = "写出一个表格文件"
+when = "需要把二维数据写到工作区的一个 CSV 文件时"
+inputs = ["path", "rows"]
+outputs = ["path"]
+provider = "tool:csv.write"
+cost = "low"
+evidence = "文件存在且行数/列顺序与输入一致"
+kind = "tool"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "repo.run-shell"
+name = "在工作区跑一条命令"
+when = "需要在工作区执行命令并取回 stdout 时"
+inputs = ["cmd"]
+outputs = ["stdout"]
+provider = "tool:shell.run"
+cost = "medium"
+evidence = "退出码与 stdout 原样记录"
+kind = "tool"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "art.pixel-render"
+name = "像素精灵生成"
+when = "需要按像素网格生成一个小尺寸精灵或图标时"
+inputs = ["brief", "size"]
+outputs = ["png", "script"]
+provider = "skill:pixel-art"
+cost = "medium"
+evidence = "PNG 尺寸与脚本可重跑；像素网格无插值"
+kind = "skill"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "art.ui-mock"
+name = "UI 面板样稿"
+when = "需要交付一张可截图评审的单文件 HTML UI 样稿时"
+inputs = ["brief"]
+outputs = ["html"]
+provider = "skill:ui-mock-delivery-loop"
+cost = "medium"
+evidence = "HTML 可打开，含静态区与动态留白槽"
+kind = "skill"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "web.fetch-page"
+name = "抓取一个网页正文"
+when = "需要读取一个公开网页的正文并保留来源 URL 时"
+inputs = ["url"]
+outputs = ["text"]
+provider = "tool:web.fetch"
+cost = "low"
+evidence = "返回正文与 url 对应，保留抓取时间"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "doc.pdf-text"
+name = "pdf-text"
+when = "pdf-text"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:pdf.text.extract"
+providers = ["tool:pdf.text.extract"]
+cost = "medium"
+evidence = "AIO capability doc.pdf-text via tool:pdf.text.extract (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "doc.pdf-tables"
+name = "pdf-tables"
+when = "pdf-tables"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:pdf.tables.extract"
+providers = ["tool:pdf.tables.extract"]
+cost = "medium"
+evidence = "AIO capability doc.pdf-tables via tool:pdf.tables.extract (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "doc.pdf-split"
+name = "pdf-split"
+when = "pdf-split"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:pdf.pages.split"
+providers = ["tool:pdf.pages.split"]
+cost = "medium"
+evidence = "AIO capability doc.pdf-split via tool:pdf.pages.split (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "doc.xlsx-read"
+name = "xlsx-read"
+when = "xlsx-read"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:xlsx.read"
+providers = ["tool:xlsx.read"]
+cost = "medium"
+evidence = "AIO capability doc.xlsx-read via tool:xlsx.read (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "doc.image-ocr"
+name = "image-ocr"
+when = "image-ocr"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:image.ocr"
+providers = ["tool:image.ocr"]
+cost = "medium"
+evidence = "AIO capability doc.image-ocr via tool:image.ocr (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "media.asr"
+name = "asr"
+when = "asr"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:asr.transcribe"
+providers = ["tool:asr.transcribe"]
+cost = "medium"
+evidence = "AIO capability media.asr via tool:asr.transcribe (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "task.extract"
+name = "extract"
+when = "extract"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:task.extract"
+providers = ["tool:task.extract"]
+cost = "medium"
+evidence = "AIO capability task.extract via tool:task.extract (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "repo.git-diff"
+name = "git-diff"
+when = "git-diff"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:git.diff"
+providers = ["tool:git.diff"]
+cost = "medium"
+evidence = "AIO capability repo.git-diff via tool:git.diff (adapter=cli, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "demo.echo"
+name = "echo"
+when = "echo"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:echo"
+providers = ["tool:echo"]
+cost = "medium"
+evidence = "AIO capability demo.echo via tool:echo (adapter=cli, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "demo.echo-2"
+name = "echo-2"
+when = "echo-2"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:demo.echo"
+providers = ["tool:demo.echo"]
+cost = "medium"
+evidence = "AIO capability demo.echo-2 via tool:demo.echo (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "demo.word-count"
+name = "word-count"
+when = "word-count"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:demo.word_count"
+providers = ["tool:demo.word_count"]
+cost = "medium"
+evidence = "AIO capability demo.word-count via tool:demo.word_count (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "tool"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.ruflo"
+name = "ruflo"
+when = "ruflo"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.ruflo.agent_execute"
+providers = ["tool:mcp.ruflo.agent_execute", "tool:mcp.ruflo.agent_health", "tool:mcp.ruflo.agent_list", "tool:mcp.ruflo.agent_logs", "tool:mcp.ruflo.agent_pool"]
+cost = "medium"
+evidence = "AIO capability mcp.ruflo via tool:mcp.ruflo.agent_execute (adapter=mcp_stdio, data_scope=public-web) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.context7"
+name = "context7"
+when = "context7"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.context7.resolve-library-id"
+providers = ["tool:mcp.context7.resolve-library-id", "tool:mcp.context7.query-docs"]
+cost = "medium"
+evidence = "AIO capability mcp.context7 via tool:mcp.context7.resolve-library-id (adapter=mcp_http, data_scope=public-web) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.chrome-devtools"
+name = "chrome-devtools"
+when = "chrome-devtools"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.chrome-devtools.click"
+providers = ["tool:mcp.chrome-devtools.click", "tool:mcp.chrome-devtools.close_page", "tool:mcp.chrome-devtools.drag", "tool:mcp.chrome-devtools.emulate", "tool:mcp.chrome-devtools.evaluate_script"]
+cost = "medium"
+evidence = "AIO capability mcp.chrome-devtools via tool:mcp.chrome-devtools.click (adapter=mcp_stdio, data_scope=public-web) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.codebase-memory"
+name = "codebase-memory"
+when = "codebase-memory"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.codebase-memory.index_repository"
+providers = ["tool:mcp.codebase-memory.index_repository", "tool:mcp.codebase-memory.search_graph", "tool:mcp.codebase-memory.query_graph", "tool:mcp.codebase-memory.trace_path", "tool:mcp.codebase-memory.get_code_snippet"]
+cost = "medium"
+evidence = "AIO capability mcp.codebase-memory via tool:mcp.codebase-memory.index_repository (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.autoclip"
+name = "autoclip"
+when = "autoclip"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.autoclip.get_version"
+providers = ["tool:mcp.autoclip.get_version", "tool:mcp.autoclip.prepare_media", "tool:mcp.autoclip.render_from_plan", "tool:mcp.autoclip.list_recordings", "tool:mcp.autoclip.start_quick_output"]
+cost = "medium"
+evidence = "AIO capability mcp.autoclip via tool:mcp.autoclip.get_version (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.oscal"
+name = "oscal"
+when = "oscal"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.oscal.list_oscal_models"
+providers = ["tool:mcp.oscal.list_oscal_models", "tool:mcp.oscal.get_oscal_schema", "tool:mcp.oscal.get_allowed_values", "tool:mcp.oscal.get_constraints", "tool:mcp.oscal.find_references_to"]
+cost = "medium"
+evidence = "AIO capability mcp.oscal via tool:mcp.oscal.list_oscal_models (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.zotero"
+name = "zotero"
+when = "zotero"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.zotero.zotero_get_annotations"
+providers = ["tool:mcp.zotero.zotero_get_annotations", "tool:mcp.zotero.zotero_get_notes", "tool:mcp.zotero.zotero_manage_note", "tool:mcp.zotero.zotero_create_annotation", "tool:mcp.zotero.zotero_get_page_layout"]
+cost = "medium"
+evidence = "AIO capability mcp.zotero via tool:mcp.zotero.zotero_get_annotations (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.vybe"
+name = "vybe"
+when = "vybe"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.vybe.list-pyth-price-feeds"
+providers = ["tool:mcp.vybe.list-pyth-price-feeds", "tool:mcp.vybe.get-pyth-price-candles", "tool:mcp.vybe.get-pyth-price", "tool:mcp.vybe.get-market", "tool:mcp.vybe.list-markets"]
+cost = "medium"
+evidence = "AIO capability mcp.vybe via tool:mcp.vybe.list-pyth-price-feeds (adapter=mcp_http, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.arxiv"
+name = "arxiv"
+when = "arxiv"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.arxiv.search_papers"
+providers = ["tool:mcp.arxiv.search_papers", "tool:mcp.arxiv.download_paper", "tool:mcp.arxiv.list_papers", "tool:mcp.arxiv.read_paper", "tool:mcp.arxiv.get_abstract"]
+cost = "medium"
+evidence = "AIO capability mcp.arxiv via tool:mcp.arxiv.search_papers (adapter=mcp_stdio, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "write"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.remocn"
+name = "remocn"
+when = "remocn"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.remocn.search_components"
+providers = ["tool:mcp.remocn.search_components", "tool:mcp.remocn.get_component", "tool:mcp.remocn.plan_video", "tool:mcp.remocn.preview_component"]
+cost = "medium"
+evidence = "AIO capability mcp.remocn via tool:mcp.remocn.search_components (adapter=mcp_http, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "read"
+deps = []
+version_summary = "rev1"
+
+[[capability]]
+id = "mcp.korean-law"
+name = "korean-law"
+when = "korean-law"
+inputs = ["—"]
+outputs = ["—"]
+provider = "tool:mcp.korean-law.search_law"
+providers = ["tool:mcp.korean-law.search_law", "tool:mcp.korean-law.get_law_text", "tool:mcp.korean-law.ordinance_radar", "tool:mcp.korean-law.get_annexes", "tool:mcp.korean-law.legal_research"]
+cost = "medium"
+evidence = "AIO capability mcp.korean-law via tool:mcp.korean-law.search_law (adapter=mcp_http, data_scope=local-only) returns a result that can be checked against the ticket inputs"
+kind = "mcp"
+side_effect = "read"
+deps = []
+version_summary = "rev1"

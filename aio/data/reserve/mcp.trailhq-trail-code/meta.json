@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "trailhq/Trail-Code",
+  "title": "",
+  "version": "",
+  "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/trailhq/Trail-Code",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-12T06:04:33Z",
+  "updated_at": "2026-12-12T06:04:33Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 11790,
+  "stars_source": "github",
+  "github_repo": "trailhq/Trail-Code"
+}

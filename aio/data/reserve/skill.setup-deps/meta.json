@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "setup-deps",
+  "description": "Download iPlug2 dependencies including plugin format SDKs (VST3, CLAP, WAM) and optional Skia graphics backend libraries",
+  "repo": "iPlug2/iPlug2",
+  "path": ".claude/skills/setup-deps",
+  "branch": "master",
+  "category": "devops",
+  "tags": [
+    "setup",
+    "deps"
+  ],
+  "author": "iPlug2",
+  "license": "NOASSERTION",
+  "stars": 2209,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/iPlug2/iPlug2/blob/master/.claude/skills/setup-deps/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "triggerdotdev/trigger.dev",
+  "title": "",
+  "version": "",
+  "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/triggerdotdev/trigger.dev",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:33:17Z",
+  "updated_at": "2026-12-14T11:33:17Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 16949,
+  "stars_source": "github",
+  "github_repo": "triggerdotdev/trigger.dev"
+}

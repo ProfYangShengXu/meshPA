@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "bytes": 5300,
+      "path": "SKILL.md",
+      "sha256": "sha256:5aff8674231ec5a8cbce87f931622edab71d34ff8be5b91ffb09bcb1f33332f3"
+    },
+    {
+      "bytes": 5300,
+      "path": "references/framer-mcp-api.md",
+      "sha256": "sha256:84f31882bcfabd888add690fe58d33bb2d4cfb0dc8e4f46971f509b7f06f85b2"
+    }
+  ],
+  "format": 1
+}

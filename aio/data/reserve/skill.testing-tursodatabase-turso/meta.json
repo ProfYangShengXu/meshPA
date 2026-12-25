@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "testing-tursodatabase-turso",
+  "description": "How to write tests, when to use each type of test, and how to run them. Contains information about conversion of `.test` to `.sqltest`, and how to write `.sqltest` and rust tests",
+  "repo": "tursodatabase/turso",
+  "path": ".claude/skills/testing/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "tursodatabase",
+  "license": "MIT",
+  "stars": 16753,
+  "source": "github.com/tursodatabase/turso",
+  "source_url": "https://github.com/tursodatabase/turso/blob/main/.claude/skills/testing/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

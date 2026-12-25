@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "swarm-advanced",
+  "description": "Advanced swarm orchestration patterns for research, development, testing, and complex distributed workflows",
+  "repo": "ruvnet/claude-flow",
+  "path": ".claude/skills/swarm-advanced",
+  "branch": "main",
+  "category": "testing",
+  "tags": [
+    "swarm",
+    "advanced"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 9856,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/swarm-advanced",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

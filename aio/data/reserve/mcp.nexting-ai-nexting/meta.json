@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "Nexting-ai/nexting",
+  "title": "",
+  "version": "",
+  "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/Nexting-ai/nexting",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:15:29Z",
+  "updated_at": "2026-12-14T11:15:29Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2472,
+  "stars_source": "github",
+  "github_repo": "Nexting-ai/nexting"
+}

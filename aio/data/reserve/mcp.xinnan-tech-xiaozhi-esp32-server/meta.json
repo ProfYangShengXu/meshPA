@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "xinnan-tech/xiaozhi-esp32-server",
+  "title": "",
+  "version": "",
+  "description": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-10T08:21:19Z",
+  "updated_at": "2026-12-10T08:21:19Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 11596,
+  "stars_source": "github",
+  "github_repo": "xinnan-tech/xiaozhi-esp32-server"
+}

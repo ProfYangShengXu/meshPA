@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "iart-ai/motion-skills",
+  "title": "",
+  "version": "",
+  "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/iart-ai/motion-skills",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-09T00:18:51Z",
+  "updated_at": "2026-12-09T00:18:51Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3075,
+  "stars_source": "github",
+  "github_repo": "iart-ai/motion-skills"
+}

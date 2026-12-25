@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "g2-translation-guidelines",
+  "description": "Guidelines for translating G2 documentation, including terminology consistency, hyperlink adjustments, and file naming conventions for multilingual documentation. Use when need to translate documents.",
+  "repo": "antvis/G2",
+  "path": ".claude/skills/g2-translation/SKILL.md",
+  "branch": "main",
+  "category": "documents",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 12513,
+  "source": "github.com/antvis/G2",
+  "source_url": "https://github.com/antvis/G2/blob/main/.claude/skills/g2-translation/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

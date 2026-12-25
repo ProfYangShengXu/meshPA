@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "opensolon/solon",
+  "title": "",
+  "version": "",
+  "description": "🔥 Java enterprise application development framework for full scenario: Restrained, Efficient, Open, Ecologicalll!!! 700% higher concurrency 50% memory savings Startup is 10 times faster. Packing 90% smaller; Compatible with java8 ~ java26; Supports LTS. (Replaceable spring)",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/opensolon/solon",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-08T14:32:17Z",
+  "updated_at": "2026-12-08T14:32:17Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2810,
+  "stars_source": "github",
+  "github_repo": "opensolon/solon"
+}

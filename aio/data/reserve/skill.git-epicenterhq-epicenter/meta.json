@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "git-epicenterhq-epicenter",
+  "description": "Git commit and pull request guidelines using conventional commits. Use when creating commits, writing commit messages, creating PRs, or reviewing PR descriptions.",
+  "repo": "EpicenterHQ/epicenter",
+  "path": "skills/git/SKILL.md",
+  "branch": "main",
+  "category": "design",
+  "tags": [],
+  "author": "EpicenterHQ",
+  "license": "NOASSERTION",
+  "stars": 3950,
+  "source": "github.com/EpicenterHQ/epicenter",
+  "source_url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/git/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

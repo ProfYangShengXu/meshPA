@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "styling",
+  "description": "CSS and Tailwind styling guidelines. Use when writing styles, creating UI components, reviewing CSS/Tailwind code, or deciding on wrapper element structure.",
+  "repo": "EpicenterHQ/epicenter",
+  "path": "skills/styling",
+  "branch": "main",
+  "category": "design",
+  "tags": [
+    "styling"
+  ],
+  "author": "EpicenterHQ",
+  "license": "NOASSERTION",
+  "stars": 3797,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/styling/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

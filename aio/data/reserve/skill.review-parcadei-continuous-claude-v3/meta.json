@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "review-parcadei-continuous-claude-v3",
+  "description": "Comprehensive code review workflow - parallel specialized reviews → synthesis",
+  "repo": "parcadei/Continuous-Claude-v3",
+  "path": ".claude/skills/review/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "parcadei",
+  "license": "MIT",
+  "stars": 3392,
+  "source": "github.com/parcadei/Continuous-Claude-v3",
+  "source_url": "https://github.com/parcadei/Continuous-Claude-v3/blob/main/.claude/skills/review/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

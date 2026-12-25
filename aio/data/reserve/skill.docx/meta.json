@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "docx",
+  "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (",
+  "repo": "anthropics/skills",
+  "path": "skills/docx",
+  "branch": "main",
+  "category": "documents",
+  "tags": [
+    "docx"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 24530,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/anthropics/skills/blob/main/skills/docx",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

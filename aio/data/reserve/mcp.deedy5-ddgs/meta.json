@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "deedy5/ddgs",
+  "title": "",
+  "version": "",
+  "description": "A metasearch library that aggregates results from diverse web search services",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/deedy5/ddgs",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-10-23T21:16:26Z",
+  "updated_at": "2026-10-23T21:16:26Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3131,
+  "stars_source": "github",
+  "github_repo": "deedy5/ddgs"
+}

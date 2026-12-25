@@ -1,0 +1,29 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.goodnight000/api-anything",
+  "title": "API Anything",
+  "version": "0.7.0",
+  "description": "Call websites as APIs: a shared catalog of operations learned from each site's own requests.",
+  "websiteUrl": "https://api-anything-registry.forth-site.workers.dev",
+  "repository": {
+    "url": "https://github.com/goodnight000/api-anything",
+    "source": "github",
+    "id": "1390721556"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "api-anything",
+      "version": "0.7.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-09T00:39:43.832464Z",
+  "updated_at": "2026-12-14T02:18:48Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4457,
+  "stars_source": "github",
+  "github_repo": "goodnight000/api-anything"
+}

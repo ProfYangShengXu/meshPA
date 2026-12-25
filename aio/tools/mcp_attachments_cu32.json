@@ -1,0 +1,520 @@
+{
+  "cu": "CU-32",
+  "inputs": {
+    "scores": "tools/mcp_scores_cu32.json",
+    "probe": "data/mcp_probe_cu32.json",
+    "cu29_probe": "data/mcp_probe_cu29.json",
+    "capability_objects": "data/capability_objects.toml"
+  },
+  "scoring": {
+    "kw": "title+name 命中×3 + description 命中×1",
+    "star_term": "min(5.0, log10(1 + stars))",
+    "score": "kw + star_term",
+    "max_roles_per_mcp": 2
+  },
+  "selection_rule": "每角色按 CU-32 per_role 分数降序取前列，最终 3–5 个；reviewer/designer/analyst 在探针通过的 MCP 中各自只有 1 个 kw>0 的候选，不足 3 个，故各保留 2 条 CU-29 旧挂载作为 legacy_fill_min3（只在 base/callable 挂载，不改 server 条目）；korean-law 仅在 researcher/hermes 有正分，为保证探针通过的 11 个 MCP 都至少挂到一个角色，挂到 researcher（替换同角色分数更低的 remocn，remocn 仍挂在其他 4 个角色）。",
+  "legacy_fill_attachments": [
+    {
+      "role": "reviewer",
+      "mcp": "mcp.context7",
+      "server_id": "mcp.io.github.upstash-context7",
+      "kw": 0
+    },
+    {
+      "role": "reviewer",
+      "mcp": "mcp.chrome-devtools",
+      "server_id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+      "kw": 0
+    },
+    {
+      "role": "designer",
+      "mcp": "mcp.context7",
+      "server_id": "mcp.io.github.upstash-context7",
+      "kw": 0
+    },
+    {
+      "role": "designer",
+      "mcp": "mcp.autoclip",
+      "server_id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+      "kw": 0
+    },
+    {
+      "role": "analyst",
+      "mcp": "mcp.codebase-memory",
+      "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+      "kw": 0
+    },
+    {
+      "role": "analyst",
+      "mcp": "mcp.oscal",
+      "server_id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+      "kw": 0
+    }
+  ],
+  "roles": {
+    "coder": [
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "scored",
+        "kw": 15,
+        "star_term": 4.699048,
+        "score": 19.699048
+      },
+      {
+        "mcp": "mcp.ruflo",
+        "server_id": "mcp.io.github.ruvnet-ruflo",
+        "slug": "ruflo",
+        "basis": "scored",
+        "kw": 2,
+        "star_term": 4.925797,
+        "score": 6.925797
+      },
+      {
+        "mcp": "mcp.vybe",
+        "server_id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+        "slug": "vybe",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.541953,
+        "score": 4.541953
+      }
+    ],
+    "reviewer": [
+      {
+        "mcp": "mcp.oscal",
+        "server_id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "slug": "oscal",
+        "basis": "scored",
+        "kw": 9,
+        "star_term": 4.001171,
+        "score": 13.001171
+      },
+      {
+        "mcp": "mcp.context7",
+        "server_id": "mcp.io.github.upstash-context7",
+        "slug": "context7",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      },
+      {
+        "mcp": "mcp.chrome-devtools",
+        "server_id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+        "slug": "chrome-devtools",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      }
+    ],
+    "designer": [
+      {
+        "mcp": "mcp.remocn",
+        "server_id": "mcp.dev.remocn-remocn",
+        "slug": "remocn",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.340642,
+        "score": 4.340642
+      },
+      {
+        "mcp": "mcp.context7",
+        "server_id": "mcp.io.github.upstash-context7",
+        "slug": "context7",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      },
+      {
+        "mcp": "mcp.autoclip",
+        "server_id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+        "slug": "autoclip",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      }
+    ],
+    "researcher": [
+      {
+        "mcp": "mcp.zotero",
+        "server_id": "mcp.io.github.54yyyu-zotero-mcp",
+        "slug": "zotero",
+        "basis": "scored",
+        "kw": 10,
+        "star_term": 3.807806,
+        "score": 13.807806
+      },
+      {
+        "mcp": "mcp.arxiv",
+        "server_id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "slug": "arxiv",
+        "basis": "scored",
+        "kw": 8,
+        "star_term": 3.523876,
+        "score": 11.523876
+      },
+      {
+        "mcp": "mcp.context7",
+        "server_id": "mcp.io.github.upstash-context7",
+        "slug": "context7",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.822077,
+        "score": 5.822077
+      },
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.699048,
+        "score": 5.699048
+      },
+      {
+        "mcp": "mcp.korean-law",
+        "server_id": "mcp.io.github.chrisryugj-korean-law-mcp",
+        "slug": "korean-law",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.477411,
+        "score": 4.477411
+      }
+    ],
+    "crawler": [
+      {
+        "mcp": "mcp.chrome-devtools",
+        "server_id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+        "slug": "chrome-devtools",
+        "basis": "scored",
+        "kw": 11,
+        "star_term": 4.803512,
+        "score": 15.803512
+      },
+      {
+        "mcp": "mcp.zotero",
+        "server_id": "mcp.io.github.54yyyu-zotero-mcp",
+        "slug": "zotero",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.807806,
+        "score": 4.807806
+      },
+      {
+        "mcp": "mcp.arxiv",
+        "server_id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "slug": "arxiv",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.523876,
+        "score": 4.523876
+      }
+    ],
+    "analyst": [
+      {
+        "mcp": "mcp.vybe",
+        "server_id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+        "slug": "vybe",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.541953,
+        "score": 4.541953
+      },
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      },
+      {
+        "mcp": "mcp.oscal",
+        "server_id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "slug": "oscal",
+        "basis": "legacy_fill_min3",
+        "kw": 0,
+        "star_term": null,
+        "score": null,
+        "note": "CU-29 旧挂载补足每角色至少 3 个；CU-32 该角色 kw=0，无正分候选"
+      }
+    ],
+    "ops": [
+      {
+        "mcp": "mcp.oscal",
+        "server_id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "slug": "oscal",
+        "basis": "scored",
+        "kw": 6,
+        "star_term": 4.001171,
+        "score": 10.001171
+      },
+      {
+        "mcp": "mcp.arxiv",
+        "server_id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "slug": "arxiv",
+        "basis": "scored",
+        "kw": 3,
+        "star_term": 3.523876,
+        "score": 6.523876
+      },
+      {
+        "mcp": "mcp.remocn",
+        "server_id": "mcp.dev.remocn-remocn",
+        "slug": "remocn",
+        "basis": "scored",
+        "kw": 3,
+        "star_term": 3.340642,
+        "score": 6.340642
+      },
+      {
+        "mcp": "mcp.chrome-devtools",
+        "server_id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+        "slug": "chrome-devtools",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.803512,
+        "score": 5.803512
+      },
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.699048,
+        "score": 5.699048
+      }
+    ],
+    "writer": [
+      {
+        "mcp": "mcp.context7",
+        "server_id": "mcp.io.github.upstash-context7",
+        "slug": "context7",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.822077,
+        "score": 5.822077
+      },
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.699048,
+        "score": 5.699048
+      },
+      {
+        "mcp": "mcp.autoclip",
+        "server_id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+        "slug": "autoclip",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 4.382773,
+        "score": 5.382773
+      },
+      {
+        "mcp": "mcp.arxiv",
+        "server_id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "slug": "arxiv",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.523876,
+        "score": 4.523876
+      },
+      {
+        "mcp": "mcp.remocn",
+        "server_id": "mcp.dev.remocn-remocn",
+        "slug": "remocn",
+        "basis": "scored",
+        "kw": 1,
+        "star_term": 3.340642,
+        "score": 4.340642
+      }
+    ],
+    "hermes": [
+      {
+        "mcp": "mcp.oscal",
+        "server_id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "slug": "oscal",
+        "basis": "scored",
+        "kw": 14,
+        "star_term": 4.001171,
+        "score": 18.001171
+      },
+      {
+        "mcp": "mcp.codebase-memory",
+        "server_id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "slug": "codebase-memory",
+        "basis": "scored",
+        "kw": 10,
+        "star_term": 4.699048,
+        "score": 14.699048
+      },
+      {
+        "mcp": "mcp.vybe",
+        "server_id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+        "slug": "vybe",
+        "basis": "scored",
+        "kw": 9,
+        "star_term": 3.541953,
+        "score": 12.541953
+      },
+      {
+        "mcp": "mcp.context7",
+        "server_id": "mcp.io.github.upstash-context7",
+        "slug": "context7",
+        "basis": "scored",
+        "kw": 7,
+        "star_term": 4.822077,
+        "score": 11.822077
+      },
+      {
+        "mcp": "mcp.ruflo",
+        "server_id": "mcp.io.github.ruvnet-ruflo",
+        "slug": "ruflo",
+        "basis": "scored",
+        "kw": 6,
+        "star_term": 4.925797,
+        "score": 10.925797
+      }
+    ]
+  },
+  "attached_capabilities": [
+    "mcp.arxiv",
+    "mcp.autoclip",
+    "mcp.chrome-devtools",
+    "mcp.codebase-memory",
+    "mcp.context7",
+    "mcp.korean-law",
+    "mcp.oscal",
+    "mcp.remocn",
+    "mcp.ruflo",
+    "mcp.vybe",
+    "mcp.zotero"
+  ],
+  "all_probe_ok_capabilities_covered": true,
+  "role_counts": {
+    "coder": 3,
+    "reviewer": 3,
+    "designer": 3,
+    "researcher": 5,
+    "crawler": 3,
+    "analyst": 3,
+    "ops": 5,
+    "writer": 5,
+    "hermes": 5
+  },
+  "profile_changes": {
+    "coding": {
+      "revision_from": 5,
+      "revision_to": 6,
+      "digest": "sha256:41b8f1a207a41825be01fdc87fc30cb1bab9e175a234f3425ad656972f768b1b",
+      "mcps": [
+        "mcp.codebase-memory",
+        "mcp.ruflo",
+        "mcp.vybe"
+      ]
+    },
+    "review": {
+      "revision_from": 5,
+      "revision_to": 6,
+      "digest": "sha256:a6973e775d11f969fe3de6c8a46e92ceb96e41f34f5f2833d1752af4e5be250c",
+      "mcps": [
+        "mcp.oscal",
+        "mcp.context7",
+        "mcp.chrome-devtools"
+      ]
+    },
+    "designer": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:6ad80ba5b24d8a6eb8e093e108577cea542ae3b762c8706979c4c097df322c08",
+      "mcps": [
+        "mcp.remocn",
+        "mcp.context7",
+        "mcp.autoclip"
+      ]
+    },
+    "research": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:54185aece05002d07b9cc7d301a50da8fa7419948dc996b78765bcb959dddb05",
+      "mcps": [
+        "mcp.zotero",
+        "mcp.arxiv",
+        "mcp.context7",
+        "mcp.codebase-memory",
+        "mcp.korean-law"
+      ]
+    },
+    "crawler": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:a14673f3a75f641e1d3d81b60d2efd9b26b1991d56a9c79fc6aca85ba154d3aa",
+      "mcps": [
+        "mcp.chrome-devtools",
+        "mcp.zotero",
+        "mcp.arxiv"
+      ]
+    },
+    "analyst": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:761293d522f35564eea64ad299a3fb998aa5e1425790f6f286d9d7429ac62df4",
+      "mcps": [
+        "mcp.vybe",
+        "mcp.codebase-memory",
+        "mcp.oscal"
+      ]
+    },
+    "ops": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:1d5a33219ef0f29f3f3f82315da0fae14843ef52afc24d7b6bb6396004cda9fb",
+      "mcps": [
+        "mcp.oscal",
+        "mcp.arxiv",
+        "mcp.remocn",
+        "mcp.chrome-devtools",
+        "mcp.codebase-memory"
+      ]
+    },
+    "writer": {
+      "revision_from": 4,
+      "revision_to": 5,
+      "digest": "sha256:2e66902b4b2e25fb0f58cdd5a41ce2f714d41a059329b88927ae553d30876295",
+      "mcps": [
+        "mcp.context7",
+        "mcp.codebase-memory",
+        "mcp.autoclip",
+        "mcp.arxiv",
+        "mcp.remocn"
+      ]
+    },
+    "hermes": {
+      "revision_from": 2,
+      "revision_to": 3,
+      "digest": "sha256:1632596f9cc05114f5ba9d84ddf5788dd615301bacfdc00d46da408eecf688d5",
+      "mcps": [
+        "mcp.oscal",
+        "mcp.codebase-memory",
+        "mcp.vybe",
+        "mcp.context7",
+        "mcp.ruflo"
+      ]
+    }
+  }
+}

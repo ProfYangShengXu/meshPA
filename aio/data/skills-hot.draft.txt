@@ -1,0 +1,44 @@
+# CU-09 · Hermes 技能热池名单草稿（一行一个技能名，# 为注释）
+# 生成: 2026-12-14 15:28 来源: state.db 推导（90 天内 skill_view，--hot 40）
+# 计划: 留 40 / 移 257 / 合计 297
+# apply: python -m tools.hotpool apply    回退: python -m tools.hotpool restore
+contactor
+architecture-design
+aie3672-course
+cuhk-bb-warden
+hermes-agent
+coding-agent-task-specs
+vrs-data-pipeline
+chinese-docx-deliverables
+open-source-publishing
+superagent
+dsh-plugin-delegation
+study-material-production
+web-use
+cuhk-school-automation
+bb6-contract-authoring
+stm32-lab-toolchain
+agent-learning-library
+architecture-doc-writing
+humanizer-zh
+ai-train-human
+agent-harness-and-memory
+competition-scouting
+resume-tailoring
+collage
+frontend-design-dictionary
+wsl-deployment
+unity-editor-and-mcp
+code-rendered-images
+quant-ml-course
+recurring-digest-cron
+algorithm-problem-coaching
+rsi-anything
+technical-claim-review
+access-authorization-boundaries
+windows-file-write
+agent-orchestration-layer-design
+coursework-deliverables
+cuhk-course-planning
+presentation-deck-authoring
+printable-exam-paper

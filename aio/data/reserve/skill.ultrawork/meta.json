@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "ultrawork",
+  "description": "Multi-agent orchestration for Claude Code with 5 execution modes: Autopilot (autonomous), Ultrapilot (3-5x parallel), Swarm (coordinated agents), Pipeline (sequential chains), Ecomode (token-efficient",
+  "repo": "Yeachan-Heo/oh-my-claudecode",
+  "path": "skills/ultrawork",
+  "branch": "main",
+  "category": "orchestration",
+  "tags": [],
+  "author": "Yeachan-Heo",
+  "license": "MIT",
+  "stars": 2257,
+  "source": "",
+  "source_url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ultrawork/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

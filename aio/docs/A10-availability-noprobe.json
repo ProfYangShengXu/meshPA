@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-13T15:21:23Z",
+  "host": "朝天椒不吃辣",
+  "ttl_seconds": 86400,
+  "probe_seconds": 0.0,
+  "distribution": {
+    "ready": 0,
+    "unknown": 15,
+    "degraded": 0,
+    "unavailable": 0,
+    "disabled": 0
+  },
+  "entries": {
+    "tool:asr.transcribe": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "asr.transcribe"
+    },
+    "tool:csv.write": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "csv.write"
+    },
+    "tool:demo.echo": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "demo.echo"
+    },
+    "tool:demo.word_count": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "demo.word_count"
+    },
+    "tool:echo": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "echo"
+    },
+    "tool:file.read": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "file.read"
+    },
+    "tool:git.diff": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "git.diff"
+    },
+    "tool:image.ocr": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "image.ocr"
+    },
+    "tool:pdf.pages.split": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.pages.split"
+    },
+    "tool:pdf.tables.extract": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.tables.extract"
+    },
+    "tool:pdf.text.extract": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.text.extract"
+    },
+    "tool:shell.run": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "shell.run"
+    },
+    "tool:task.extract": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "task.extract"
+    },
+    "tool:web.fetch": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "web.fetch"
+    },
+    "tool:xlsx.read": {
+      "availability": "unknown",
+      "probe": "none",
+      "reason": "未验证：--no-probe，未执行任何探针",
+      "checked_at": "2026-12-13T15:21:23Z",
+      "host": "朝天椒不吃辣",
+      "name": "xlsx.read"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "xpzouying/xiaohongshu-mcp",
+  "title": "",
+  "version": "",
+  "description": "MCP for xiaohongshu.com",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T04:44:43Z",
+  "updated_at": "2026-12-14T04:44:43Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 17709,
+  "stars_source": "github",
+  "github_repo": "xpzouying/xiaohongshu-mcp"
+}

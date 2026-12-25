@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "privateinvestigator",
+  "description": "Ethical people-finding. USE WHEN find person, locate, reconnect, people search, skip trace. SkillSearch('privateinvestigator') for docs.",
+  "repo": "danielmiessler/Personal_AI_Infrastructure",
+  "path": "Packs/pai-privateinvestigator-skill/src/skills/PrivateInvestigator/SKILL.md",
+  "branch": "main",
+  "category": "documents",
+  "tags": [],
+  "author": "danielmiessler",
+  "license": "MIT",
+  "stars": 5704,
+  "source": "github.com/danielmiessler/Personal_AI_Infrastructure",
+  "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Packs/pai-privateinvestigator-skill/src/skills/PrivateInvestigator/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

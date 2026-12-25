@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "doc-sync",
+  "description": "Keeps IdeaVim documentation in sync with code changes. Use this skill when you need to verify documentation accuracy after code changes, or when checking if documentation (in doc/, README.md, CONTRIBU",
+  "repo": "JetBrains/ideavim",
+  "path": ".claude/skills/doc-sync/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 10120,
+  "source": "github.com/JetBrains/ideavim",
+  "source_url": "https://github.com/JetBrains/ideavim/blob/main/.claude/skills/doc-sync/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

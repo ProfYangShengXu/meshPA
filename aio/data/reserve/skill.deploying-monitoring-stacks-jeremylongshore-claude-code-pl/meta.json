@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "deploying-monitoring-stacks-jeremylongshore-claude-code-pl",
+  "description": "Monitor use when deploying monitoring stacks including Prometheus, Grafana, and Datadog. Trigger with phrases like \"deploy monitoring stack\", \"setup prometheus\", \"configure grafana\", or \"install datad",
+  "repo": "jeremylongshore/claude-code-plugins-plus-skills",
+  "path": "plugins/devops/monitoring-stack-deployer/skills/deploying-monitoring-stacks/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "jeremylongshore",
+  "license": "MIT",
+  "stars": 1061,
+  "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills",
+  "source_url": "https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/plugins/devops/monitoring-stack-deployer/skills/deploying-monitoring-stacks/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

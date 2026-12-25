@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "docs-sync",
+  "description": "Analyze main branch implementation and configuration to find missing, incorrect, or outdated documentation in docs/. Use when asked to audit doc coverage, sync docs with code, or propose doc updates/s",
+  "repo": "openai/openai-agents-python",
+  "path": ".codex/skills/docs-sync/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "openai",
+  "license": "MIT",
+  "stars": 18514,
+  "source": "github.com/openai/openai-agents-python",
+  "source_url": "https://github.com/openai/openai-agents-python/blob/main/.codex/skills/docs-sync/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

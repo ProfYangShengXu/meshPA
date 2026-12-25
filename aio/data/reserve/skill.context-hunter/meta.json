@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "context-hunter",
+  "description": "Discover codebase patterns, conventions, and unwritten rules before making changes. Use when implementing features, fixing bugs, or refactoring code.",
+  "repo": "MrLesk/Backlog.md",
+  "path": ".codex/skills/context-hunter/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 4487,
+  "source": "github.com/MrLesk/Backlog.md",
+  "source_url": "https://github.com/MrLesk/Backlog.md/blob/main/.codex/skills/context-hunter/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

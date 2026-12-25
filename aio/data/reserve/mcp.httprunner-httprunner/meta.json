@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "httprunner/httprunner",
+  "title": "",
+  "version": "",
+  "description": "HttpRunner 是一款开源的 API/UI 测试框架，简单易用，功能强大，具有丰富的插件化机制和高度的可扩展能力。",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/httprunner/httprunner",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2025-12-11T16:50:50Z",
+  "updated_at": "2025-12-11T16:50:50Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4303,
+  "stars_source": "github",
+  "github_repo": "httprunner/httprunner"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "mcp-server",
+  "name": "dev.repowise/repowise",
+  "title": "Repowise",
+  "version": "0.64.0",
+  "description": "This repo's dependency graph, git history and decisions, so your agent answers from evidence.",
+  "websiteUrl": "https://www.repowise.dev",
+  "repository": {
+    "url": "https://github.com/repowise-dev/repowise",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.repowise.dev/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "repowise",
+      "version": "0.64.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-10T18:28:12.86425Z",
+  "updated_at": "2026-12-13T19:10:37Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 8600,
+  "stars_source": "github",
+  "github_repo": "repowise-dev/repowise"
+}

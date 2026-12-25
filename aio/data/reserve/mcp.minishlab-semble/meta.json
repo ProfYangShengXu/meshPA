@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "MinishLab/semble",
+  "title": "",
+  "version": "",
+  "description": "Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/MinishLab/semble",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-12T08:05:36Z",
+  "updated_at": "2026-12-12T08:05:36Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 6563,
+  "stars_source": "github",
+  "github_repo": "MinishLab/semble"
+}

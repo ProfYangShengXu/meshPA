@@ -1,0 +1,32 @@
+# 只看 ECE3200 这一轮的票据；独立账本，避免被历史票淹没
+[app]
+database = "track/ece.db"
+poll_interval_s = 2.0
+batch_size = 10
+stall_after_s = 1800
+retry_base_s = 2.0
+
+[policy]
+allowed_people = ["yang"]
+allowed_bots = []
+agent_name = "xys_superagent"
+allowed_actions = ["read"]
+max_rounds = 5
+allowed_scope_roots = ["."]
+default_scope_paths = ["."]
+
+[sources.watch]
+kind = "file"
+path = "track/ece-events.jsonl"
+workspace = "ece"
+[executor]
+kind = "cli"
+command = ["python", "track/probe.py"]
+
+[panel]
+kind = "text"
+
+[notify]
+send = true
+target = "qqbot:F01E403DF2A41C099CA9459639BB5713"
+outbox = "track/outbox_ece"

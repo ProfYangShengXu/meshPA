@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "sparfenyuk/mcp-proxy",
+  "title": "",
+  "version": "",
+  "description": "A bridge between Streamable HTTP and stdio MCP transports",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/sparfenyuk/mcp-proxy",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-07T21:04:45Z",
+  "updated_at": "2026-12-07T21:04:45Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2861,
+  "stars_source": "github",
+  "github_repo": "sparfenyuk/mcp-proxy"
+}

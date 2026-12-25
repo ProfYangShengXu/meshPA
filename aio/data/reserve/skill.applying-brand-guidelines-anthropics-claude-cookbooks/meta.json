@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "applying-brand-guidelines-anthropics-claude-cookbooks",
+  "description": "This skill applies consistent corporate branding and styling to all generated documents including colors, fonts, layouts, and messaging",
+  "repo": "anthropics/claude-cookbooks",
+  "path": "skills/custom_skills/applying-brand-guidelines/SKILL.md",
+  "branch": "main",
+  "category": "documents",
+  "tags": [],
+  "author": "anthropics",
+  "license": "MIT",
+  "stars": 31757,
+  "source": "github.com/anthropics/claude-cookbooks",
+  "source_url": "https://github.com/anthropics/claude-cookbooks/blob/main/skills/custom_skills/applying-brand-guidelines/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "silexlabs/Silex",
+  "title": "",
+  "version": "",
+  "description": "Silex is an online tool for visually creating static sites with dynamic data. With the free/libre spirit of internet, together.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/silexlabs/Silex",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-05T07:43:44Z",
+  "updated_at": "2026-12-05T07:43:44Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3059,
+  "stars_source": "github",
+  "github_repo": "silexlabs/Silex"
+}

@@ -1,0 +1,2485 @@
+{
+  "generated_at": "2026-12-14T13:52:58Z",
+  "probe_timeout_s": 25.0,
+  "selected_count": 20,
+  "ok_count": 6,
+  "failed_count": 14,
+  "expanded_total": 27,
+  "skipped_oci": [
+    {
+      "id": "mcp.io.github.github-github-mcp-server",
+      "repo": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "stars": 35268,
+      "license": "MIT",
+      "license_state": "ok",
+      "packages": [
+        {
+          "registryType": "oci",
+          "identifier": "ghcr.io/github/github-mcp-server:0.16.0",
+          "version": null,
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [],
+      "reason": "oci_skipped"
+    },
+    {
+      "id": "mcp.io.github.modelscope-funasr-mcp",
+      "repo": "modelscope/FunASR",
+      "url": "https://github.com/modelscope/FunASR",
+      "stars": 21304,
+      "license": "MIT",
+      "license_state": "ok",
+      "packages": [
+        {
+          "registryType": "oci",
+          "identifier": "ghcr.io/modelscope/funasr-mcp:0.1.2",
+          "version": null,
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [],
+      "reason": "oci_skipped"
+    }
+  ],
+  "servers": [
+    {
+      "id": "mcp.io.github.d4vinci-scrapling",
+      "slug": "scrapling",
+      "repo": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "stars": 109386,
+      "license": "BSD-3-Clause",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "pypi",
+          "identifier": "scrapling",
+          "version": "0.5.4",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "oci",
+          "identifier": "ghcr.io/d4vinci/scrapling",
+          "version": null,
+          "transport": "stdio"
+        }
+      ],
+      "title": "Scrapling MCP Server",
+      "description": "Web scraping with stealth HTTP, real browsers, and Cloudflare bypass. CSS selectors supported.",
+      "transport": "pypi",
+      "transport_spec": {
+        "transport": "pypi",
+        "adapter": "mcp_stdio",
+        "command": "uvx",
+        "args": [
+          "scrapling"
+        ],
+        "package": {
+          "registryType": "pypi",
+          "identifier": "scrapling",
+          "version": "0.5.4",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "pypi",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "pypi",
+            "adapter": "mcp_stdio",
+            "command": "uvx",
+            "args": [
+              "scrapling"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 8.03,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: all scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation\"\n    ) from e\nModuleNotFoundError: You need to install scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: all scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation\"\n    ) from e\nModuleNotFoundError: You need to install scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation",
+      "elapsed_s": 8.03,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.ruvnet-ruflo",
+      "slug": "ruflo",
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "stars": 84293,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "ruflo",
+          "version": "3.82.1",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Ruflo",
+      "description": "Agent teams, swarms, memory and hooks for Claude Code and Codex, served over MCP.",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "ruflo"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "ruflo",
+          "version": "3.82.1",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "ruflo"
+            ]
+          },
+          "probe": "ok",
+          "elapsed_s": 8.43,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 8.43,
+      "tools_count": 400,
+      "expanded_count": 5,
+      "tools": [
+        {
+          "name": "agent_execute",
+          "description": "Run a task on a previously-spawned agent_spawn record via the Anthropic Messages API with that agent's configured model. Use when native Task tool is wrong because (a) you need the spawned agent's persistent config (model, instructions, cost-tracking attribution) to apply to this turn, (b) the result needs to feed back into the agent's lifecycle (taskCount, lastResult, swarm-coordinated state), or (c) you want explicit model routing via the spawn record's `model` field instead of inheriting. For one-shot Claude prompts without a tracked agent, native Task is fine. Requires ANTHROPIC_API_KEY in env.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "agentId": {
+                "type": "string",
+                "description": "ID of the spawned agent"
+              },
+              "prompt": {
+                "type": "string",
+                "description": "Task / prompt for the agent to execute"
+              },
+              "systemPrompt": {
+                "type": "string",
+                "description": "Optional system prompt (overrides agent default)"
+              },
+              "maxTokens": {
+                "type": "number",
+                "description": "Max output tokens (default 1024)"
+              },
+              "temperature": {
+                "type": "number",
+                "description": "Sampling temperature 0..1 (default 0.7)"
+              }
+            },
+            "required": [
+              "agentId",
+              "prompt"
+            ]
+          }
+        },
+        {
+          "name": "agent_health",
+          "description": "Report measured agent_execute provider-call outcomes over the last 20 calls: API success-ratio health (0-1), error rate, and response-latency p50/p95. This does not measure task correctness. Agents with no observed calls have unknown health; registration is not proof of a running process. Native Task and hooks_post-task outcomes are not recorded here. Use when you need measured reliability for agents driven through agent_execute; native Task results are invisible to this tool, so inspect those directly.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "agentId": {
+                "type": "string",
+                "description": "Specific agent ID (optional)"
+              },
+              "threshold": {
+                "type": "number",
+                "description": "Health threshold (0-1)"
+              }
+            }
+          }
+        },
+        {
+          "name": "agent_list",
+          "description": "List every Ruflo-tracked agent in the registry with its type, model, status, and taskCount. Use when native Task tool is wrong because you need to see the swarm-wide agent inventory across turns (which agents exist, their roles, their cost-tracking handles) rather than spawn a new one-shot Task. Filter by status/domain/agentType if needed. For starting a fresh single-shot subagent, native Task is fine.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "description": "Filter by status (idle, busy, terminated; case-insensitive, aliases such as active/running/stopped). \"all\" or empty applies no status filter. Comma-separated values match any of them."
+              },
+              "domain": {
+                "type": "string",
+                "description": "Filter by domain"
+              },
+              "agentType": {
+                "type": "string",
+                "description": "Filter by agent type"
+              },
+              "includeTerminated": {
+                "type": "boolean",
+                "description": "Include terminated agents"
+              }
+            }
+          }
+        },
+        {
+          "name": "agent_logs",
+          "description": "Return recorded activity-log entries for a tracked agent (idle/running history, last task result). Use when native Task tool is wrong because you need the agent's log across turns (what it did, last error/result, swarm context) rather than a one-shot Task transcript. For a Task you just ran, native Task output is fine. Pair with agent_list to find the agentId. (Hive-mind-spawned workers are resolved here too.) Today this returns the last task result as a synthetic entry — full per-agent activity logs land with hive worker execution wiring (ruvnet/ruflo#1916).",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "agentId": {
+                "type": "string",
+                "description": "ID of agent"
+              },
+              "tail": {
+                "type": "number",
+                "description": "Max recent entries to return (default 50)"
+              },
+              "level": {
+                "type": "string",
+                "enum": [
+                  "debug",
+                  "info",
+                  "warn",
+                  "error"
+                ],
+                "description": "Minimum log level (currently advisory — entries are synthetic)"
+              },
+              "since": {
+                "type": "string",
+                "description": "Show logs since, e.g. \"1h\" / \"30m\" (currently advisory)"
+              }
+            },
+            "required": [
+              "agentId"
+            ]
+          }
+        },
+        {
+          "name": "agent_pool",
+          "description": "Manage a fixed-size warm pool of pre-spawned agents to skip cold-start cost on bursty workloads. Use when native Task is wrong because (a) you have a queue of similar tasks and want to amortize spawn latency, (b) cost-tracking wants stable agentIds across requests, or (c) swarm topology requires a known agent count at all times. For one-shot work, just call agent_spawn or native Task. Pool sizes and warm/idle thresholds are set per-pool.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "status",
+                  "scale",
+                  "drain",
+                  "fill"
+                ],
+                "description": "Pool action"
+              },
+              "targetSize": {
+                "type": "number",
+                "description": "Target pool size (scale: grow or shrink to it; fill: grow to it, never shrink)"
+              },
+              "agentType": {
+                "type": "string",
+                "description": "Agent type filter"
+              }
+            },
+            "required": [
+              "action"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.io.github.upstash-context7",
+      "slug": "context7",
+      "repo": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "stars": 66385,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://mcp.context7.com/mcp"
+        }
+      ],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@upstash/context7-mcp",
+          "version": "4.9.9",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/upstash/context7/releases/download/mcpb-v4.9.9/context7.mcpb",
+          "version": "4.9.9",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Context7",
+      "description": "Up-to-date docs for AI agents",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://mcp.context7.com/mcp",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://mcp.context7.com/mcp",
+            "remote_type": "streamable-http"
+          },
+          "probe": "ok",
+          "elapsed_s": 11.51,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 11.51,
+      "tools_count": 2,
+      "expanded_count": 2,
+      "tools": [
+        {
+          "name": "resolve-library-id",
+          "description": "Call this first for a question about a library, SDK, API, or CLI tool, unless the user pasted its docs. Returns library IDs.\n\nYou MUST call this function before 'Query Documentation' tool to obtain a valid Context7-compatible library ID UNLESS the user explicitly provides a library ID in the format '/org/project' or '/org/project/version' in their query.\n\nEach result includes:\n- Library ID: Context7-compatible identifier (format: /org/project)\n- Name: Library or package name\n- Description: Short summary\n- Code Snippets: Number of available code examples\n- Source Reputation: Authority indicator (High, Medium, Low, or Unknown)\n- Benchmark Score: Quality indicator (100 is the highest score)\n\nFor best results, select libraries based on name match, source reputation, snippet coverage, benchmark score, and relevance to your use case.\n\nSelection Process:\n1. Analyze the query to understand what library/package the user is looking for\n2. Return the most relevant match based on:\n- Name similarity to the query (exact matches prioritized)\n- Description relevance to the query's intent\n- Documentation coverage (prioritize libraries with higher Code Snippet counts)\n- Source reputation (consider libraries with High or Medium reputation more authoritative)\n- Benchmark Score: Quality indicator (100 is the highest score)\n\nResponse Format:\n- Return the selected library ID in a clearly marked section\n- Provide a brief explanation for why this library was chosen\n- If multiple good matches exist, acknowledge this but proceed with the most relevant one\n- If no good matches exist, clearly state this and suggest query refinements\n\nFor ambiguous queries, request clarification before proceeding with a best-guess match.\n\nIMPORTANT: Do not call this tool more than 3 times per question. If you cannot find what you need after 3 calls, use the best result you have.",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "What to look up in the library's documentation. This is used to rank library results by relevance to what the user is trying to accomplish. The query is sent to the Context7 API for processing. Do not include any sensitive or confidential information such as API keys, passwords, credentials, personal data, or proprietary code in your query."
+              },
+              "libraryName": {
+                "type": "string",
+                "description": "Library name to search for and retrieve a Context7-compatible library ID. Use the official library name with proper punctuation — e.g., 'Next.js' instead of 'nextjs', 'Customer.io' instead of 'customerio', 'Three.js' instead of 'threejs'."
+              }
+            },
+            "required": [
+              "query",
+              "libraryName"
+            ]
+          }
+        },
+        {
+          "name": "query-docs",
+          "description": "Use this whenever you write code that uses a library, framework, SDK, API, CLI tool, or cloud service, or answer a question about one, even when you are confident: your training data can be out of date. Skip it for general concepts, edits that use only the library APIs already in the user's code, and docs the user pasted. Retrieves up-to-date documentation and code examples from Context7.\n\nYou must call 'Resolve Context7 Library ID' tool first to obtain the exact Context7-compatible library ID required to use this tool, UNLESS the user explicitly provides a library ID in the format '/org/project' or '/org/project/version' in their query.\n\nDo not call this tool more than 3 times per question.\n\nIf you know the programming language the user is working in, pass it as `language` so the results match their setup.\n\nIf the user's project or question names a version of the library (package.json, a lockfile, \"Next.js 14\"), pass it as `version`. Context7 serves that version's documentation, or the closest version it has, and says which one it served.",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "libraryId": {
+                "type": "string",
+                "description": "Exact Context7-compatible library ID (e.g., '/mongodb/docs', '/vercel/next.js', '/supabase/supabase') retrieved from 'resolve-library-id' or directly from user query in the format '/org/project' or '/org/project/version'."
+              },
+              "query": {
+                "type": "string",
+                "description": "What to look up in the library's documentation, scoped to a single concept. Be specific and include relevant details, but keep each query to one topic — if the user's question spans multiple distinct concepts, make a separate call per concept instead of combining them, unless the question is about how the concepts interact. Good: 'How to set up authentication with JWT in Express.js' or 'React useEffect cleanup function examples'. Bad (too vague): 'auth' or 'hooks'. Bad (too broad): 'routing and auth and caching in Next.js'. The query is sent to the Context7 API for processing. Do not include any sensitive or confidential information such as API keys, passwords, credentials, personal data, or proprietary code in your query."
+              },
+              "language": {
+                "description": "Programming language the user is writing code in, such as 'Python', 'TypeScript', 'Go', or 'C#'. Ranks code examples in that language first. Leave it out when the language is unknown or does not apply.",
+                "type": "string"
+              },
+              "version": {
+                "description": "Version of the library the user's project uses or the question names, as written there, such as '15.4.3', '^15.4.3' or '14'. Pass it here, not as a suffix of libraryId. Leave it out for the latest documentation.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "libraryId",
+              "query"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+      "slug": "chrome-devtools",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars": 63607,
+      "license": "BSD-3-Clause",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "chrome-devtools-mcp",
+          "version": "0.10.0",
+          "transport": "stdio"
+        }
+      ],
+      "title": "",
+      "description": "MCP server for Chrome DevTools",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "chrome-devtools-mcp"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "chrome-devtools-mcp",
+          "version": "0.10.0",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "chrome-devtools-mcp"
+            ]
+          },
+          "probe": "ok",
+          "elapsed_s": 14.73,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 14.73,
+      "tools_count": 37,
+      "expanded_count": 5,
+      "tools": [
+        {
+          "name": "click",
+          "description": "Clicks on the provided element",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "pageId": {
+                "type": "number",
+                "description": "Targets a specific page by ID."
+              },
+              "uid": {
+                "type": "string",
+                "description": "The uid of an element on the page from the page content snapshot"
+              },
+              "dblClick": {
+                "description": "Set to true for double clicks. Default is false.",
+                "type": "boolean"
+              },
+              "includeSnapshot": {
+                "description": "Whether to include a snapshot in the response. Default is false.",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pageId",
+              "uid"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "close_page",
+          "description": "Closes the page by its index. The last open page cannot be closed.",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "pageId": {
+                "type": "number",
+                "description": "The ID of the page to close. Call list_pages to list pages."
+              }
+            },
+            "required": [
+              "pageId"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "drag",
+          "description": "Drag an element onto another element",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "pageId": {
+                "type": "number",
+                "description": "Targets a specific page by ID."
+              },
+              "from_uid": {
+                "type": "string",
+                "description": "The uid of the element to drag"
+              },
+              "to_uid": {
+                "type": "string",
+                "description": "The uid of the element to drop into"
+              },
+              "includeSnapshot": {
+                "description": "Whether to include a snapshot in the response. Default is false.",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pageId",
+              "from_uid",
+              "to_uid"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "emulate",
+          "description": "Emulates various features on the target page. Each call replaces all emulation settings (except extraHttpHeaders), so pass all desired settings in a single call.",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "pageId": {
+                "type": "number",
+                "description": "Targets a specific page by ID."
+              },
+              "networkConditions": {
+                "description": "Throttle network. Omit to disable throttling.",
+                "type": "string",
+                "enum": [
+                  "Offline",
+                  "Slow 3G",
+                  "Fast 3G",
+                  "Slow 4G",
+                  "Fast 4G"
+                ]
+              },
+              "cpuThrottlingRate": {
+                "description": "Represents the CPU slowdown factor. Omit or set the rate to 1 to disable throttling",
+                "type": "number",
+                "minimum": 1,
+                "maximum": 20
+              },
+              "geolocation": {
+                "description": "Geolocation (`<latitude>,<longitude>`) to emulate. Latitude between -90 and 90. Longitude between -180 and 180. Omit to clear the geolocation override.",
+                "type": "string"
+              },
+              "userAgent": {
+                "description": "User agent to emulate. Omit or set to empty string to clear the user agent override.",
+                "type": "string"
+              },
+              "colorScheme": {
+                "description": "Emulate the dark or the light mode. Omit or set to \"auto\" to reset to the default.",
+                "type": "string",
+                "enum": [
+                  "dark",
+                  "light",
+                  "auto"
+                ]
+              },
+              "forcedColors": {
+                "description": "Emulate the `forced-colors` CSS media feature. Omit or set to \"auto\" to reset to the default.",
+                "type": "string",
+                "enum": [
+                  "active",
+                  "none",
+                  "auto"
+                ]
+              },
+              "prefersContrast": {
+                "description": "Emulate the `prefers-contrast` CSS media feature. Omit or set to \"auto\" to reset to the default.",
+                "type": "string",
+                "enum": [
+                  "more",
+                  "less",
+                  "custom",
+                  "no-preference",
+                  "auto"
+                ]
+              },
+              "prefersReducedMotion": {
+                "description": "Emulate the `prefers-reduced-motion` CSS media feature. Omit or set to \"auto\" to reset to the default.",
+                "type": "string",
+                "enum": [
+                  "reduce",
+                  "no-preference",
+                  "auto"
+                ]
+              },
+              "viewport": {
+                "description": "Emulate device viewports '<width>x<height>x<devicePixelRatio>[,mobile][,touch][,landscape]'. 'touch' and 'mobile' to emulate mobile devices. 'landscape' to emulate landscape mode. Omit to clear the viewport override.",
+                "type": "string"
+              },
+              "extraHttpHeaders": {
+                "description": "Extra HTTP headers as a JSON string object, e.g. {\"X-Custom\": \"value\", \"Authorization\": \"Bearer token\"}. Headers are included into every HTTP request originating from the page and persist across navigations until cleared. Pass an empty string to clear all extra headers.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "pageId"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "evaluate_script",
+          "description": "Evaluate JavaScript inside the target page. The source can be provided inline or loaded from a local file. Returns the response as JSON, so returned values have to be JSON-serializable.",
+          "inputSchema": {
+            "type": "object",
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "properties": {
+              "pageId": {
+                "type": "number",
+                "description": "Targets a specific page by ID."
+              },
+              "function": {
+                "description": "JavaScript source to execute in the target page. Provide either this or sourcePath, but not both. The source is interpreted according to format.\nExample without arguments: `() => document.title` or `async () => await fetch(\"example.com\")`.\nExample with arguments: `(el) => el.innerText`\n",
+                "type": "string"
+              },
+              "sourcePath": {
+                "description": "The absolute or relative path to a JavaScript file on the MCP server's local filesystem. Provide either this or function, but not both.",
+                "type": "string"
+              },
+              "format": {
+                "description": "How to interpret the source. \"function\" treats it as a function declaration and supports args. \"script\" evaluates it as classic JavaScript and does not support args. Defaults to \"function\". ECMAScript modules are not supported.",
+                "type": "string",
+                "enum": [
+                  "function",
+                  "script"
+                ]
+              },
+              "args": {
+                "description": "An optional list of arguments (element uids from the page content snapshot) to pass to the function.",
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "The uid of an element on the page from the page content snapshot"
+                }
+              },
+              "filePath": {
+                "description": "The absolute or relative path to a file to save the script output to. If omitted, the output is returned inline.",
+                "type": "string"
+              },
+              "dialogAction": {
+                "description": "Handle dialogs while execution. \"accept\", \"dismiss\", or string for response of window.prompt. Defaults to accept.",
+                "type": "string"
+              },
+              "waitForStableDom": {
+                "description": "Whether to wait for the DOM to settle. Pass false if the script only reads data. Defaults to true.",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pageId"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.io.github.deusdata-codebase-memory-mcp",
+      "slug": "codebase-memory",
+      "repo": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "stars": 50008,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "codebase-memory-mcp",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "pypi",
+          "identifier": "codebase-memory-mcp",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-darwin-amd64.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-darwin-arm64.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-linux-amd64-portable.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-linux-arm64-portable.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-windows-amd64.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.13.0/codebase-memory-mcp-windows-arm64.mcpb",
+          "version": "0.13.0",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Codebase Memory",
+      "description": "Local code intelligence connecting code, docs and infrastructure for developers and AI agents.",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "codebase-memory-mcp"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "codebase-memory-mcp",
+          "version": "0.13.0",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "codebase-memory-mcp"
+            ]
+          },
+          "probe": "ok",
+          "elapsed_s": 20.12,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 20.12,
+      "tools_count": 17,
+      "expanded_count": 5,
+      "tools": [
+        {
+          "name": "index_repository",
+          "description": "Index a repository. full/moderate add semantics; fast omits them; cross-repo-intelligence links services. Reports coverage gaps. Waits for the whole index by default; a large repo can exceed a client's per-call deadline. async:true starts (or joins) the index in the daemon and returns at once; poll with status:true (same repo_path) until state is succeeded, failed or cancelled. async needs a daemon that outlives the call: an MCP session or `daemon start`.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "repo_path": {
+                "type": "string",
+                "description": "Repository path"
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "full",
+                  "moderate",
+                  "fast",
+                  "cross-repo-intelligence"
+                ],
+                "default": "full",
+                "description": "full: all+semantic; moderate: filtered+semantic; fast: filtered only; cross-repo-intelligence: link services."
+              },
+              "target_projects": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Cross-repo targets; [\"*\"] means all."
+              },
+              "name": {
+                "type": "string",
+                "description": "Name override; Non-ASCII bytes are encoded; unsafe characters normalized."
+              },
+              "persistence": {
+                "type": "boolean",
+                "default": false,
+                "description": "Write .codebase-memory/graph.db.zst."
+              },
+              "index_worktree": {
+                "type": "boolean",
+                "default": false,
+                "description": "Index repo_path even when it is a linked git worktree and the ignore_worktrees config key is enabled. No effect otherwise."
+              },
+              "doc_candidates": {
+                "type": "boolean",
+                "description": "Doc-code candidates; default: the doc_candidates setting, else on for full, off for moderate/fast."
+              },
+              "async": {
+                "type": "boolean",
+                "default": false,
+                "description": "Start the index in the background and return immediately; it keeps running if this call is cancelled or times out. Not with status or cross-repo-intelligence. Refused for a one-shot cli call that is the only client of a temporary daemon (run daemon start)."
+              },
+              "status": {
+                "type": "boolean",
+                "default": false,
+                "description": "Report the running or last index job (queued/running/succeeded/failed/cancelled) instead of indexing. Pass the same repo_path (and name, if any) as the index call."
+              }
+            },
+            "required": [
+              "repo_path"
+            ]
+          }
+        },
+        {
+          "name": "search_graph",
+          "description": "Find symbols via BM25 query, regex name/qn filters, or semantic_query. Rows keep qn/file/lines and in/out over CALLS/USAGE/CALL_REFERENCE/INHERITS/IMPLEMENTS. Known name, no label: omit query, use anchored name_pattern ^Name$.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "project": {
+                "type": "string"
+              },
+              "query": {
+                "type": "string",
+                "description": "BM25 full-text. Without label, Variable, File, Folder, Project are excluded."
+              },
+              "label": {
+                "type": "string"
+              },
+              "name_pattern": {
+                "type": "string",
+                "description": "Symbol name regex; any label. Anchor and escape literals: ^Name$."
+              },
+              "qn_pattern": {
+                "type": "string",
+                "description": "Qualified name regex."
+              },
+              "file_pattern": {
+                "type": "string",
+                "description": "Path glob: * and ? match across /; without wildcards, matches a path substring. ASCII case-insensitive."
+              },
+              "kind": {
+                "type": "string",
+                "description": "Resource kind, e.g. Deployment."
+              },
+              "namespace": {
+                "type": "string",
+                "description": "Resource namespace."
+              },
+              "relationship": {
+                "type": "string"
+              },
+              "min_degree": {
+                "type": "integer"
+              },
+              "max_degree": {
+                "type": "integer"
+              },
+              "exclude_entry_points": {
+                "type": "boolean"
+              },
+              "include_connected": {
+                "type": "boolean"
+              },
+              "semantic_query": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Keywords; [] ignored; else omit query."
+              },
+              "semantic_limit": {
+                "type": "integer",
+                "default": 50,
+                "minimum": 0,
+                "maximum": 500
+              },
+              "semantic_offset": {
+                "type": "integer",
+                "default": 0,
+                "minimum": 0,
+                "maximum": 99998
+              },
+              "limit": {
+                "type": "integer",
+                "default": 50,
+                "minimum": 1,
+                "maximum": 500
+              },
+              "offset": {
+                "type": "integer",
+                "default": 0,
+                "minimum": 0
+              },
+              "max_output_tokens": {
+                "type": "integer",
+                "default": 3200,
+                "minimum": 128,
+                "maximum": 1000000
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "tree",
+                  "json"
+                ],
+                "default": "tree"
+              },
+              "fields": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "detail": {
+                "type": "string",
+                "enum": [
+                  "ids",
+                  "default"
+                ],
+                "default": "default"
+              }
+            },
+            "required": [
+              "project"
+            ]
+          }
+        },
+        {
+          "name": "query_graph",
+          "description": "Read-only Cypher for multi-hop, aggregation, complexity, or cross-service analysis. Default: 200 visible rows with exact/lower-bound totals and truncation; continue safely with next_cursor. graph=missed is a file tree of flagged coverage gaps; absence is not proof of completeness. Use get_graph_schema(diagnostics=full) for properties.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Cypher query"
+              },
+              "project": {
+                "type": "string"
+              },
+              "graph": {
+                "type": "string",
+                "enum": [
+                  "code",
+                  "missed"
+                ],
+                "default": "code",
+                "description": "code graph (default) or missed coverage-gap file tree."
+              },
+              "max_rows": {
+                "type": "integer",
+                "description": "Visible rows (default 200; max 99998); 0 uses the legacy maximum. Evaluation is unchanged.",
+                "minimum": 0,
+                "default": 200
+              },
+              "offset": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 0,
+                "description": "Live compatibility paging; cannot be combined with cursor."
+              },
+              "cursor": {
+                "type": "string",
+                "description": "Snapshot continuation; keep query/project/graph. Format, budget, and max_rows may change."
+              },
+              "max_output_tokens": {
+                "type": "integer",
+                "minimum": 128,
+                "maximum": 1000000,
+                "description": "Sizing hint; hard ceiling is 4 UTF-8 bytes/token. Rows stay whole."
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "tree",
+                  "json"
+                ],
+                "default": "tree",
+                "description": "tree may use local @N+suffix prefix refs; json uses direct strings."
+              }
+            },
+            "required": [
+              "query",
+              "project"
+            ]
+          }
+        },
+        {
+          "name": "trace_path",
+          "description": "Trace callers/callees, data flow, or cross-service paths. Defaults exclude tests and resolver evidence. Rows keep qn/hop with explicit totals, relations, and continuations.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "function_name": {
+                "type": "string"
+              },
+              "project": {
+                "type": "string"
+              },
+              "direction": {
+                "type": "string",
+                "enum": [
+                  "inbound",
+                  "outbound",
+                  "both"
+                ],
+                "default": "both"
+              },
+              "depth": {
+                "type": "integer",
+                "default": 3,
+                "minimum": 1,
+                "maximum": 15
+              },
+              "limit": {
+                "type": "integer",
+                "default": 100,
+                "minimum": 1,
+                "maximum": 5000,
+                "description": "Rows/page; gte flags the 5000-node engine ceiling."
+              },
+              "max_output_tokens": {
+                "type": "integer",
+                "default": 3200,
+                "minimum": 128,
+                "maximum": 1000000,
+                "description": "Sizing hint; hard ceiling is 4 UTF-8 bytes/token. Evidence/args yield before nearest graph rows."
+              },
+              "cursor": {
+                "type": "string",
+                "description": "Pass next/next_cursor with traversal args unchanged; budget may increase."
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "calls",
+                  "data_flow",
+                  "cross_service",
+                  "topology",
+                  "deploy",
+                  "run"
+                ],
+                "default": "calls",
+                "description": "calls; argument-aware data_flow; service edges; topology: infra objects, routes, controllers (from a Resource/Route); deploy: what CI jobs and scripts run and deploy; run: what a Service runs (image, Dockerfile, program, env)."
+              },
+              "include_overrides": {
+                "type": "boolean",
+                "default": false,
+                "description": "For outbound calls, list OVERRIDE implementations separately as possible callees. Declared CALLS edges remain unchanged."
+              },
+              "parameter_name": {
+                "type": "string",
+                "description": "data_flow parameter filter."
+              },
+              "edge_types": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "risk_labels": {
+                "type": "boolean",
+                "default": false,
+                "description": "Add hop-risk labels."
+              },
+              "include_tests": {
+                "type": "boolean",
+                "default": false
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "tree",
+                  "json"
+                ],
+                "default": "tree",
+                "description": "tree chooses smaller complete direct/grouped output; json uses stable grouped tables."
+              },
+              "include_evidence": {
+                "type": "boolean",
+                "default": false,
+                "description": "Add resolver class and confidence."
+              }
+            },
+            "required": [
+              "function_name",
+              "project"
+            ]
+          }
+        },
+        {
+          "name": "get_code_snippet",
+          "description": "Read a search_graph symbol. auto bounds source and outlines large containers; full restores up to 500 lines. Source/outline pages continue; coverage_note marks gaps.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "qualified_name": {
+                "type": "string",
+                "description": "search_graph qn, or short name."
+              },
+              "project": {
+                "type": "string"
+              },
+              "include_neighbors": {
+                "type": "boolean",
+                "default": false
+              },
+              "source_mode": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "full",
+                  "outline"
+                ],
+                "default": "auto",
+                "description": "auto outlines 200+ line containers; full returns source; outline lists members."
+              },
+              "member_limit": {
+                "type": "integer",
+                "default": 50,
+                "minimum": 1,
+                "maximum": 500
+              },
+              "member_offset": {
+                "type": "integer",
+                "default": 0,
+                "minimum": 0
+              },
+              "start_line": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "max_lines": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 500
+              },
+              "max_output_tokens": {
+                "type": "integer",
+                "minimum": 128,
+                "maximum": 1000000,
+                "description": "auto/outline sizing hint (default 2500), hard ceiling 4 UTF-8 bytes/token. Lines stay whole; explicit full is uncapped unless set."
+              },
+              "format": {
+                "type": "string",
+                "enum": [
+                  "tree",
+                  "json"
+                ],
+                "default": "tree"
+              }
+            },
+            "required": [
+              "qualified_name",
+              "project"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.io.github.amruthpillai-reactive-resume",
+      "slug": "reactive-resume",
+      "repo": "reactive-resume/reactive-resume",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "stars": 46602,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://rxresu.me/mcp"
+        }
+      ],
+      "packages": [],
+      "title": "Reactive Resume",
+      "description": "Free open-source resume builder with remote MCP tools for resumes and job applications.",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://rxresu.me/mcp",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://rxresu.me/mcp",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 21.79,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://rxresu.me/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://rxresu.me/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
+      "elapsed_s": 21.79,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.oraios-serena",
+      "slug": "serena",
+      "repo": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "stars": 32225,
+      "license": "NOASSERTION",
+      "license_state": "unknown",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "pypi",
+          "identifier": "serena-agent",
+          "version": "1.5.3",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Serena MCP: the IDE for your agent",
+      "description": "A powerful toolkit for coding, providing semantic retrieval and editing capabilities.",
+      "transport": "pypi",
+      "transport_spec": {
+        "transport": "pypi",
+        "adapter": "mcp_stdio",
+        "command": "uvx",
+        "args": [
+          "serena-agent"
+        ],
+        "package": {
+          "registryType": "pypi",
+          "identifier": "serena-agent",
+          "version": "1.5.3",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "pypi",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "pypi",
+            "adapter": "mcp_stdio",
+            "command": "uvx",
+            "args": [
+              "serena-agent"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 29.73,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: to Serena's prompts that are...\n  setup                     Set up Serena for use with a specific client...\n  start-mcp-server          Starts the Serena MCP server.\n  start-project-server      Starts the Serena project server, which...\n  tools                     Commands related to Serena's tools."
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: to Serena's prompts that are...\n  setup                     Set up Serena for use with a specific client...\n  start-mcp-server          Starts the Serena MCP server.\n  start-project-server      Starts the Serena project server, which...\n  tools                     Commands related to Serena's tools.",
+      "elapsed_s": 29.73,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.xerj-org-xerj",
+      "slug": "xerj",
+      "repo": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "stars": 27217,
+      "license": "Apache-2.0",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/xerj-org/xerj/releases/download/mcpb-v1.0.0-rc.99/xerj-mcp-1.0.0-rc.99.mcpb",
+          "version": "1.0.0-rc.99",
+          "transport": "stdio"
+        }
+      ],
+      "title": "XERJ",
+      "description": "The search engine for AI agents: cited answers from your local code, docs, specs and logs.",
+      "transport": "none",
+      "transport_spec": null,
+      "attempts": [],
+      "probe": "failed",
+      "reason": "unsupported_transport: mcpb",
+      "elapsed_s": 0.0,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.app.pascal-editor",
+      "slug": "pascal-editor",
+      "repo": "pascalorg/editor",
+      "url": "https://github.com/pascalorg/editor",
+      "stars": 26218,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://editor.pascal.app/api/mcp"
+        }
+      ],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@pascal-app/mcp",
+          "version": "1.1.6",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Pascal 3D Editor",
+      "description": "Create, inspect, validate, and save editable 3D building scenes with Pascal's MCP server.",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://editor.pascal.app/api/mcp",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://editor.pascal.app/api/mcp",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 30.57,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://editor.pascal.app/api/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        },
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@pascal-app/mcp"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 62.47,
+          "reason": "TimeoutError: probe timeout after 25s"
+        }
+      ],
+      "probe": "failed",
+      "reason": "TimeoutError: probe timeout after 25s",
+      "elapsed_s": 93.04,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.activepieces-activepieces",
+      "slug": "activepieces",
+      "repo": "activepieces/activepieces",
+      "url": "https://github.com/activepieces/activepieces",
+      "stars": 26087,
+      "license": "NOASSERTION",
+      "license_state": "unknown",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://cloud.activepieces.com/mcp/platform"
+        }
+      ],
+      "packages": [],
+      "title": "Activepieces",
+      "description": "Build and run agents and automations across hundreds of apps using natural language.",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://cloud.activepieces.com/mcp/platform",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://cloud.activepieces.com/mcp/platform",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 32.22,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://cloud.activepieces.com/mcp/platform'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://cloud.activepieces.com/mcp/platform'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
+      "elapsed_s": 32.22,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+      "slug": "autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "stars": 24141,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "pypi",
+          "identifier": "autoclip-mcp",
+          "version": "1.6.3",
+          "transport": "stdio"
+        }
+      ],
+      "title": "AutoClip",
+      "description": "Clip long videos into short clips with covers and captions. Local CLI and MCP.",
+      "transport": "pypi",
+      "transport_spec": {
+        "transport": "pypi",
+        "adapter": "mcp_stdio",
+        "command": "uvx",
+        "args": [
+          "autoclip-mcp"
+        ],
+        "package": {
+          "registryType": "pypi",
+          "identifier": "autoclip-mcp",
+          "version": "1.6.3",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "pypi",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "pypi",
+            "adapter": "mcp_stdio",
+            "command": "uvx",
+            "args": [
+              "autoclip-mcp"
+            ]
+          },
+          "probe": "ok",
+          "elapsed_s": 36.4,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 36.4,
+      "tools_count": 20,
+      "expanded_count": 5,
+      "tools": [
+        {
+          "name": "get_version",
+          "description": "读取 AutoClip CLI / MCP 的版本号，核对同事的测试环境。",
+          "inputSchema": {
+            "properties": {},
+            "type": "object",
+            "title": "get_versionArguments"
+          }
+        },
+        {
+          "name": "prepare_media",
+          "description": "零 API Key 预处理（不调用任何 LLM）：导入本地视频或 HTTPS YouTube/B 站链接，执行本地转写并返回 project_id、视频时长、srt_path 与字幕分段，供当前 Agent 用自身订阅额度分析高光后再调用 render_from_plan 出片。",
+          "inputSchema": {
+            "properties": {
+              "source": {
+                "title": "Source",
+                "type": "string"
+              },
+              "name": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Name"
+              },
+              "srt_path": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Srt Path"
+              },
+              "browser": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Browser"
+              },
+              "transcribe": {
+                "default": true,
+                "title": "Transcribe",
+                "type": "boolean"
+              },
+              "extract_keyframes": {
+                "default": false,
+                "title": "Extract Keyframes",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "source"
+            ],
+            "type": "object",
+            "title": "prepare_media_toolArguments"
+          }
+        },
+        {
+          "name": "render_from_plan",
+          "description": "零 API Key 出片（不调用任何 LLM）：接收当前 Agent 生成的 clips 切片方案（每条含 title、start、end 或 scenes，以及可选 hook/cover_title/caption/tags），按 platforms 与 template 本地渲染成片、默认排版封面与 ZIP 发布包。",
+          "inputSchema": {
+            "properties": {
+              "project_id": {
+                "title": "Project Id",
+                "type": "string"
+              },
+              "clips": {
+                "items": {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                "title": "Clips",
+                "type": "array"
+              },
+              "platforms": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Platforms"
+              },
+              "template": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Template"
+              },
+              "subtitles": {
+                "default": true,
+                "title": "Subtitles",
+                "type": "boolean"
+              },
+              "brand_outro": {
+                "default": false,
+                "title": "Brand Outro",
+                "type": "boolean"
+              },
+              "export_kits": {
+                "default": true,
+                "title": "Export Kits",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "project_id",
+              "clips"
+            ],
+            "type": "object",
+            "title": "render_from_plan_toolArguments"
+          }
+        },
+        {
+          "name": "list_recordings",
+          "description": "只读扫描本机 OBS 录屏或指定目录下的视频文件，按修改时间倒序返回绝对路径、大小与时长线索。适合「扫描昨晚的 OBS 录屏」等一句话场景。",
+          "inputSchema": {
+            "properties": {
+              "directory": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Directory"
+              },
+              "limit": {
+                "default": 10,
+                "title": "Limit",
+                "type": "integer"
+              },
+              "since_hours": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Since Hours"
+              }
+            },
+            "type": "object",
+            "title": "list_recordingsArguments"
+          }
+        },
+        {
+          "name": "start_quick_output",
+          "description": "一键出片：本地视频或 HTTPS 的 YouTube / B 站链接，按 platforms 自动制作视频、封面和发布文案。支持 goal（auto/content/highlight/promo）、replay_source（obs/twitch_file 等游戏直播录屏源）、max_clips（1-20 数量上限）、start_sec/end_sec（超长录屏时间窗口）、portrait_layout（auto/crop/blur）以及 template（editorial/street/news/cinema/classic 及云端已安装模板，需 mcp_v2_tools 打开）。立即返回 project_id，之后用 get_quick_output_status 查询。",
+          "inputSchema": {
+            "properties": {
+              "source": {
+                "title": "Source",
+                "type": "string"
+              },
+              "platforms": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Platforms"
+              },
+              "name": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Name"
+              },
+              "srt_path": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Srt Path"
+              },
+              "instruction": {
+                "default": "",
+                "title": "Instruction",
+                "type": "string"
+              },
+              "browser": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Browser"
+              },
+              "portrait_style": {
+                "default": "auto",
+                "title": "Portrait Style",
+                "type": "string"
+              },
+              "template": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Template"
+              },
+              "goal": {
+                "default": "auto",
+                "title": "Goal",
+                "type": "string"
+              },
+              "replay_source": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Replay Source"
+              },
+              "max_clips": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Max Clips"
+              },
+              "start_sec": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Start Sec"
+              },
+              "end_sec": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "End Sec"
+              },
+              "portrait_layout": {
+                "default": "auto",
+                "title": "Portrait Layout",
+                "type": "string"
+              }
+            },
+            "required": [
+              "source"
+            ],
+            "type": "object",
+            "title": "start_quick_outputArguments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.com.apify-apify-mcp-server",
+      "slug": "apify",
+      "repo": "apify/apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "stars": 20732,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://mcp.apify.com/"
+        }
+      ],
+      "packages": [],
+      "title": "",
+      "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://mcp.apify.com/",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://mcp.apify.com/",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 38.26,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://mcp.apify.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://mcp.apify.com/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
+      "elapsed_s": 38.26,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.kajisho5-ffmpeg-skill",
+      "slug": "ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "stars": 16606,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "ffmpeg-skill",
+          "version": "3.10.0",
+          "transport": "stdio"
+        }
+      ],
+      "title": "ffmpeg-skill",
+      "description": "Local FFmpeg video and audio tools over stdio. Footage stays on this machine.",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "ffmpeg-skill"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "ffmpeg-skill",
+          "version": "3.10.0",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "ffmpeg-skill"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 42.13,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: PATH=\"$(brew --prefix ffmpeg-full)/bin:$PATH\"\n             # keg-only, so installing it does not put it on PATH: keep the export in your shell profile;\n             # the plain ffmpeg formula lacks subtitles/drawtext/zscale\n    Ubuntu:  sudo apt install ffmpeg\n    Windows: winget install Gyan.FFmpeg"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: PATH=\"$(brew --prefix ffmpeg-full)/bin:$PATH\"\n             # keg-only, so installing it does not put it on PATH: keep the export in your shell profile;\n             # the plain ffmpeg formula lacks subtitles/drawtext/zscale\n    Ubuntu:  sudo apt install ffmpeg\n    Windows: winget install Gyan.FFmpeg",
+      "elapsed_s": 42.13,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.open-metadata-openmetadata-mcp",
+      "slug": "openmetadata",
+      "repo": "open-metadata/OpenMetadata",
+      "url": "https://github.com/open-metadata/OpenMetadata",
+      "stars": 16029,
+      "license": "Apache-2.0",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://{openmetadata_host}/mcp"
+        }
+      ],
+      "packages": [],
+      "title": "OpenMetadata",
+      "description": "Official OpenMetadata MCP: 21 read and write tools for search, lineage, data quality, governance.",
+      "transport": "none",
+      "transport_spec": null,
+      "attempts": [],
+      "probe": "failed",
+      "reason": "invalid_or_placeholder_remote_url",
+      "elapsed_s": 0.0,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.spree-ecommerce-b2b-marketplace",
+      "slug": "spree",
+      "repo": "spree/spree",
+      "url": "https://github.com/spree/spree",
+      "stars": 15891,
+      "license": "BSD-3-Clause",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://{store_domain}/api/v3/admin/mcp"
+        }
+      ],
+      "packages": [],
+      "title": "Spree Commerce: open-source B2B and marketplace ecommerce",
+      "description": "Open-source B2B and marketplace ecommerce; new stores include an MCP server for AI agents.",
+      "transport": "none",
+      "transport_spec": null,
+      "attempts": [],
+      "probe": "failed",
+      "reason": "invalid_or_placeholder_remote_url",
+      "elapsed_s": 0.0,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.mobile-next-mobile-mcp",
+      "slug": "mobile",
+      "repo": "mobile-next/mobile-mcp",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "stars": 11339,
+      "license": "Apache-2.0",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@mobilenext/mobile-mcp",
+          "version": "1.0.22",
+          "transport": "stdio"
+        }
+      ],
+      "title": "",
+      "description": "Tap, swipe, type, list screen elements and take screenshots on iOS and Android, for AI agents.",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@mobilenext/mobile-mcp"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "@mobilenext/mobile-mcp",
+          "version": "1.0.22",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@mobilenext/mobile-mcp"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 45.01,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: \\\\index.cjs',\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\ae66b1a1a31b8858\\\\node_modules\\\\@modelcontextprotocol\\\\node\\\\dist\\\\index.cjs',\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\ae66b1a1a31b8858\\\\node_modules\\\\@mobilenext\\\\mobile-mcp\\\\lib\\\\index.js'\n  ]\n}\n\nNode.js v24.14.1"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: \\\\index.cjs',\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\ae66b1a1a31b8858\\\\node_modules\\\\@modelcontextprotocol\\\\node\\\\dist\\\\index.cjs',\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\ae66b1a1a31b8858\\\\node_modules\\\\@mobilenext\\\\mobile-mcp\\\\lib\\\\index.js'\n  ]\n}\n\nNode.js v24.14.1",
+      "elapsed_s": 45.01,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.mutonby-openshorts",
+      "slug": "openshorts",
+      "repo": "mutonby/openshorts",
+      "url": "https://github.com/mutonby/openshorts",
+      "stars": 10555,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://mcp.openshorts.app/mcp"
+        }
+      ],
+      "packages": [],
+      "title": "",
+      "description": "Turn long videos into viral vertical shorts and publish them to TikTok, Instagram and YouTube.",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://mcp.openshorts.app/mcp",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://mcp.openshorts.app/mcp",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 46.06,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://mcp.openshorts.app/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://mcp.openshorts.app/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
+      "elapsed_s": 46.06,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+      "slug": "oscal",
+      "repo": "awslabs/mcp",
+      "url": "https://github.com/awslabs/mcp-server-for-oscal",
+      "stars": 10026,
+      "license": "Apache-2.0",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "pypi",
+          "identifier": "mcp-server-for-oscal",
+          "version": "0.4.0",
+          "transport": "stdio"
+        }
+      ],
+      "title": "MCP Server for OSCAL",
+      "description": "AI agent tools for Open Security Controls Assessment Language (OSCAL)",
+      "transport": "pypi",
+      "transport_spec": {
+        "transport": "pypi",
+        "adapter": "mcp_stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-server-for-oscal"
+        ],
+        "package": {
+          "registryType": "pypi",
+          "identifier": "mcp-server-for-oscal",
+          "version": "0.4.0",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "pypi",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "pypi",
+            "adapter": "mcp_stdio",
+            "command": "uvx",
+            "args": [
+              "mcp-server-for-oscal"
+            ]
+          },
+          "probe": "ok",
+          "elapsed_s": 53.27,
+          "reason": ""
+        }
+      ],
+      "probe": "ok",
+      "reason": "",
+      "elapsed_s": 53.27,
+      "tools_count": 20,
+      "expanded_count": 5,
+      "tools": [
+        {
+          "name": "list_oscal_models",
+          "description": "List the OSCAL model names, each with description, layer, formal and short names, and\nrelease status.\n\nUse when you need a valid `model_name` for get_oscal_schema or a `model` for the Metaschema\ntools.\n",
+          "inputSchema": {
+            "properties": {},
+            "type": "object",
+            "title": "list_oscal_modelsArguments"
+          }
+        },
+        {
+          "name": "get_oscal_schema",
+          "description": "Return the JSON schema or XML Schema (XSD) of one OSCAL model as text.\n\nUse when you need the structure of an OSCAL model: its properties, types, and required\nfields.\n",
+          "inputSchema": {
+            "properties": {
+              "model_name": {
+                "description": "OSCAL model name from list_oscal_models, or \"complete\" for all models (very large).",
+                "title": "Model Name",
+                "type": "string"
+              },
+              "schema_type": {
+                "default": "json",
+                "description": "\"json\" returns the JSON schema as JSON text; \"xsd\" returns the XML Schema.",
+                "enum": [
+                  "json",
+                  "xsd"
+                ],
+                "title": "Schema Type",
+                "type": "string"
+              }
+            },
+            "required": [
+              "model_name"
+            ],
+            "type": "object",
+            "title": "get_oscal_schemaArguments"
+          }
+        },
+        {
+          "name": "get_allowed_values",
+          "description": "Return the values OSCAL Metaschema `allowed-values` constraints permit at a target, with\n`allow-other`, `namespace` and `conditions` for predicates, and source file and line. Use\nwhen the JSON schema does not list the values; use get_constraints for other constraint\ntypes. Results are paged within a response budget, and an empty page lists\n`suggested-targets`.",
+          "inputSchema": {
+            "properties": {
+              "model": {
+                "description": "OSCAL model name from list_oscal_models, e.g. \"catalog\".",
+                "title": "Model",
+                "type": "string"
+              },
+              "target": {
+                "description": "Target_Selector: a Metaschema definition name, optionally followed by \"/\" (child) or \"//\" (descendant) and instance names, e.g. \"defined-component/prop/@name\". No predicates, unions, or whitespace.",
+                "title": "Target",
+                "type": "string"
+              },
+              "offset": {
+                "default": 0,
+                "description": "Zero-based index of the first item.",
+                "title": "Offset",
+                "type": "integer"
+              },
+              "limit": {
+                "default": 25,
+                "description": "Maximum items per page, 1-100. A page may hold fewer to fit the response budget.",
+                "title": "Limit",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "model",
+              "target"
+            ],
+            "type": "object",
+            "title": "get_allowed_valuesArguments"
+          }
+        },
+        {
+          "name": "get_constraints",
+          "description": "List the OSCAL Metaschema constraints at a target (`allowed-values`, `matches`, `index`,\n`index-has-key`, `is-unique`, `has-cardinality`, `expect`) with type-specific details and\nsource file and line; a bare definition name returns every constraint declared on it and\nits local definitions. Use when you need rules the JSON schema does not express; use\nget_allowed_values for the values themselves. Results are paged within a response\nbudget.",
+          "inputSchema": {
+            "properties": {
+              "model": {
+                "description": "OSCAL model name from list_oscal_models, e.g. \"catalog\".",
+                "title": "Model",
+                "type": "string"
+              },
+              "target": {
+                "description": "Target_Selector: a Metaschema definition name, optionally followed by \"/\" (child) or \"//\" (descendant) and instance names, e.g. \"defined-component/prop/@name\". No predicates, unions, or whitespace.",
+                "title": "Target",
+                "type": "string"
+              },
+              "constraint_types": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "enum": [
+                        "allowed-values",
+                        "matches",
+                        "index",
+                        "index-has-key",
+                        "is-unique",
+                        "has-cardinality",
+                        "expect"
+                      ],
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "Constraint types to keep. Omit or pass an empty list for all types.",
+                "title": "Constraint Types"
+              },
+              "offset": {
+                "default": 0,
+                "description": "Zero-based index of the first item.",
+                "title": "Offset",
+                "type": "integer"
+              },
+              "limit": {
+                "default": 25,
+                "description": "Maximum items per page, 1-100. A page may hold fewer to fit the response budget.",
+                "title": "Limit",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "model",
+              "target"
+            ],
+            "type": "object",
+            "title": "get_constraintsArguments"
+          }
+        },
+        {
+          "name": "find_references_to",
+          "description": "Find the fields, flags, props, and links that OSCAL Metaschema `index-has-key`\nconstraints require to reference an assembly by key (UUID or ID), with the matching\n`index`, source file and line for both, and `cross-document`. Use when you need what must\npoint to a component, party, location, or resource, including prop and link references a\nsearch for UUID fields misses. Results are paged within a response budget.",
+          "inputSchema": {
+            "properties": {
+              "assembly": {
+                "description": "Instance or definition name of the referenced assembly, matched exactly, e.g. \"component\", \"party\", \"resource\", or \"system-component\".",
+                "title": "Assembly",
+                "type": "string"
+              },
+              "model": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "description": "OSCAL model name from list_oscal_models, e.g. \"system-security-plan\", to keep only references declared in that model. Indexes always resolve across all models. Omit for all models.",
+                "title": "Model"
+              },
+              "offset": {
+                "default": 0,
+                "description": "Zero-based index of the first item.",
+                "title": "Offset",
+                "type": "integer"
+              },
+              "limit": {
+                "default": 25,
+                "description": "Maximum items per page, 1-100. A page may hold fewer to fit the response budget.",
+                "title": "Limit",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "assembly"
+            ],
+            "type": "object",
+            "title": "find_references_toArguments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mcp.io.github.firecrawl-firecrawl-mcp-server",
+      "slug": "firecrawl",
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+      "stars": 8063,
+      "license": "MIT",
+      "license_state": "ok",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "firecrawl-mcp",
+          "version": "3.21.3",
+          "transport": "stdio"
+        }
+      ],
+      "title": "Firecrawl MCP Server",
+      "description": "MCP server for Firecrawl — search, scrape, and interact with the web.",
+      "transport": "npm",
+      "transport_spec": {
+        "transport": "npm",
+        "adapter": "mcp_stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "firecrawl-mcp"
+        ],
+        "package": {
+          "registryType": "npm",
+          "identifier": "firecrawl-mcp",
+          "version": "3.21.3",
+          "transport": "stdio"
+        }
+      },
+      "attempts": [
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "firecrawl-mcp"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 62.95,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr:   at afterResolve (node:internal/modules/esm/loader:625:52)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:631:12)\n    at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33)\n    at ModuleJob.link (node:internal/modules/esm/module_job:245:17)\n\nNode.js v24.14.1"
+        }
+      ],
+      "probe": "failed",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr:   at afterResolve (node:internal/modules/esm/loader:625:52)\n    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:631:12)\n    at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33)\n    at ModuleJob.link (node:internal/modules/esm/module_job:245:17)\n\nNode.js v24.14.1",
+      "elapsed_s": 62.95,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    },
+    {
+      "id": "mcp.io.github.marker-inc-korea-autorag",
+      "slug": "autorag",
+      "repo": "Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "stars": 6983,
+      "license": "Apache-2.0",
+      "license_state": "ok",
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://relay.dazziapp.com/mcp"
+        }
+      ],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@autorag/librarian",
+          "version": "2.16.4",
+          "transport": "stdio"
+        }
+      ],
+      "title": "AutoRAG / Dazzi",
+      "description": "Search local files, mail & chats with exact citations via local stdio or Dazzi OAuth relay.",
+      "transport": "http",
+      "transport_spec": {
+        "transport": "http",
+        "adapter": "mcp_http",
+        "url": "https://relay.dazziapp.com/mcp",
+        "remote_type": "streamable-http"
+      },
+      "attempts": [
+        {
+          "transport": "http",
+          "adapter": "mcp_http",
+          "spec": {
+            "transport": "http",
+            "adapter": "mcp_http",
+            "url": "https://relay.dazziapp.com/mcp",
+            "remote_type": "streamable-http"
+          },
+          "probe": "failed",
+          "elapsed_s": 66.01,
+          "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://relay.dazziapp.com/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+        },
+        {
+          "transport": "npm",
+          "adapter": "mcp_stdio",
+          "spec": {
+            "transport": "npm",
+            "adapter": "mcp_stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@autorag/librarian"
+            ]
+          },
+          "probe": "failed",
+          "elapsed_s": 54.04,
+          "reason": "TimeoutError: probe timeout after 25s"
+        }
+      ],
+      "probe": "failed",
+      "reason": "TimeoutError: probe timeout after 25s",
+      "elapsed_s": 120.05,
+      "tools_count": 0,
+      "expanded_count": 0,
+      "tools": []
+    }
+  ]
+}

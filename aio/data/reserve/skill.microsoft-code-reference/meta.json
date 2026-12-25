@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "microsoft-code-reference",
+  "description": "Look up Microsoft API references, find working code samples, and verify SDK code is correct. Use when working with Azure SDKs, .NET libraries, or Microsoft APIs—to find the right method, check paramet",
+  "repo": "MicrosoftDocs/mcp",
+  "path": "skills/microsoft-code-reference",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "microsoft",
+    "code",
+    "reference"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1212,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/MicrosoftDocs/mcp/blob/main/skills/microsoft-code-reference",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

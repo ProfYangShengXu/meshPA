@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "Agents365-ai/drawio-skill",
+  "title": "",
+  "version": "",
+  "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/Agents365-ai/drawio-skill",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T00:43:12Z",
+  "updated_at": "2026-12-13T00:43:12Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 11279,
+  "stars_source": "github",
+  "github_repo": "Agents365-ai/drawio-skill"
+}

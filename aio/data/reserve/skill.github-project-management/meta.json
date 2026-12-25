@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "github-project-management",
+  "description": "Comprehensive GitHub project management with swarm-coordinated issue tracking, project board automation, and sprint planning",
+  "repo": "ruvnet/claude-flow",
+  "path": ".claude/skills/github-project-management",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "github",
+    "project",
+    "management"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 9856,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-project-management",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

@@ -1,0 +1,884 @@
+# §18.2 的对象表：Provider / CapabilityProfile / AgentDefinition / 最小默认集。
+#
+# 不新增第二套词表：
+#   * capability_id / base_capabilities / callable_capabilities / minimal_default
+#     都引用 capabilities.toml 里已有的能力 id；
+#   * provider_id 复用 catalog.jsonl 里已有的 skill: / tool: id，
+#     不为 MCP Server 另造前缀；
+#   * health = unknown 表示「未验证」，不是 ready，也不是 promoted。
+#
+# 这份表只被能力管理模块读取；不给出它时，网关的 search / call 行为与旧版一致。
+# 六对象落点：AgentDefinition / CapabilityProfile / Provider 在这里；
+# CapabilityCard 在 capabilities.toml；CapabilityBinding 与 Invocation 是运行时
+# 记录，分别由宿主 superagent 与网关生成，不写进这张静态表。
+
+[policy]
+# 未绑定请求只能使用这一份最小默认集；它可以被原样列出。
+# 只给一项只读能力：未绑定执行者不再被 repo.edit-tests 卡死。
+minimal_default = ["repo.read-file"]
+
+[[provider]]
+provider_id = "skill:dsh-harness-tuning"
+capability_id = "repo.edit-tests"
+adapter = "skill_dir"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "mcp:pocketnode-semantic"
+capability_id = "phone.ui.send"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "device"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:file.read"
+capability_id = "repo.read-file"
+adapter = "cli"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:csv.write"
+capability_id = "repo.write-csv"
+adapter = "cli"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:shell.run"
+capability_id = "repo.run-shell"
+adapter = "cli"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "skill:pixel-art"
+capability_id = "art.pixel-render"
+adapter = "skill_dir"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "skill:ui-mock-delivery-loop"
+capability_id = "art.ui-mock"
+adapter = "skill_dir"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:web.fetch"
+capability_id = "web.fetch-page"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "unknown"
+valid_until = 0.0
+
+
+[[provider]]
+provider_id = "tool:pdf.text.extract"
+capability_id = "doc.pdf-text"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:pdf.tables.extract"
+capability_id = "doc.pdf-tables"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:pdf.pages.split"
+capability_id = "doc.pdf-split"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:xlsx.read"
+capability_id = "doc.xlsx-read"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:image.ocr"
+capability_id = "doc.image-ocr"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:asr.transcribe"
+capability_id = "media.asr"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:task.extract"
+capability_id = "task.extract"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:git.diff"
+capability_id = "repo.git-diff"
+adapter = "cli"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:echo"
+capability_id = "demo.echo"
+adapter = "cli"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:demo.echo"
+capability_id = "demo.echo-2"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:demo.word_count"
+capability_id = "demo.word-count"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.ruflo.agent_execute"
+capability_id = "mcp.ruflo"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.ruflo.agent_health"
+capability_id = "mcp.ruflo"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.ruflo.agent_list"
+capability_id = "mcp.ruflo"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.ruflo.agent_logs"
+capability_id = "mcp.ruflo"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.ruflo.agent_pool"
+capability_id = "mcp.ruflo"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.context7.resolve-library-id"
+capability_id = "mcp.context7"
+adapter = "mcp_http"
+host = "remote"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.context7.query-docs"
+capability_id = "mcp.context7"
+adapter = "mcp_http"
+host = "remote"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.chrome-devtools.click"
+capability_id = "mcp.chrome-devtools"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.chrome-devtools.close_page"
+capability_id = "mcp.chrome-devtools"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.chrome-devtools.drag"
+capability_id = "mcp.chrome-devtools"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.chrome-devtools.emulate"
+capability_id = "mcp.chrome-devtools"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.chrome-devtools.evaluate_script"
+capability_id = "mcp.chrome-devtools"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "public-web"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.codebase-memory.index_repository"
+capability_id = "mcp.codebase-memory"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.codebase-memory.search_graph"
+capability_id = "mcp.codebase-memory"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.codebase-memory.query_graph"
+capability_id = "mcp.codebase-memory"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.codebase-memory.trace_path"
+capability_id = "mcp.codebase-memory"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.codebase-memory.get_code_snippet"
+capability_id = "mcp.codebase-memory"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.autoclip.get_version"
+capability_id = "mcp.autoclip"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.autoclip.prepare_media"
+capability_id = "mcp.autoclip"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.autoclip.render_from_plan"
+capability_id = "mcp.autoclip"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.autoclip.list_recordings"
+capability_id = "mcp.autoclip"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.autoclip.start_quick_output"
+capability_id = "mcp.autoclip"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.oscal.list_oscal_models"
+capability_id = "mcp.oscal"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.oscal.get_oscal_schema"
+capability_id = "mcp.oscal"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.oscal.get_allowed_values"
+capability_id = "mcp.oscal"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.oscal.get_constraints"
+capability_id = "mcp.oscal"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.oscal.find_references_to"
+capability_id = "mcp.oscal"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.zotero.zotero_get_annotations"
+capability_id = "mcp.zotero"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.zotero.zotero_get_notes"
+capability_id = "mcp.zotero"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.zotero.zotero_manage_note"
+capability_id = "mcp.zotero"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.zotero.zotero_create_annotation"
+capability_id = "mcp.zotero"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.zotero.zotero_get_page_layout"
+capability_id = "mcp.zotero"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.vybe.list-pyth-price-feeds"
+capability_id = "mcp.vybe"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.vybe.get-pyth-price-candles"
+capability_id = "mcp.vybe"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.vybe.get-pyth-price"
+capability_id = "mcp.vybe"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.vybe.get-market"
+capability_id = "mcp.vybe"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.vybe.list-markets"
+capability_id = "mcp.vybe"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.arxiv.search_papers"
+capability_id = "mcp.arxiv"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.arxiv.download_paper"
+capability_id = "mcp.arxiv"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.arxiv.list_papers"
+capability_id = "mcp.arxiv"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.arxiv.read_paper"
+capability_id = "mcp.arxiv"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.arxiv.get_abstract"
+capability_id = "mcp.arxiv"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.remocn.search_components"
+capability_id = "mcp.remocn"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.remocn.get_component"
+capability_id = "mcp.remocn"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.remocn.plan_video"
+capability_id = "mcp.remocn"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.remocn.preview_component"
+capability_id = "mcp.remocn"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.korean-law.search_law"
+capability_id = "mcp.korean-law"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.korean-law.get_law_text"
+capability_id = "mcp.korean-law"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.korean-law.ordinance_radar"
+capability_id = "mcp.korean-law"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.korean-law.get_annexes"
+capability_id = "mcp.korean-law"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "tool:mcp.korean-law.legal_research"
+capability_id = "mcp.korean-law"
+adapter = "mcp_http"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "up"
+valid_until = 0.0
+
+# §18.1 管理层的角色配置：superagent 按节点选 profile。
+# 同一套 dsh 承载三个角色；角色差异只在 profile 的模型策略与能力面。
+[[agent]]
+agent_id = "coding-agent"
+runtime = "dsh"
+model_policy = "code-default"
+instructions_ref = "code.md"
+default_profile = "coding"
+memory_scope = "project-readwrite"
+
+[[agent]]
+agent_id = "review-agent"
+runtime = "dsh"
+model_policy = "review-default"
+instructions_ref = "review.md"
+default_profile = "review"
+memory_scope = "project-readonly"
+
+[[agent]]
+agent_id = "designer-agent"
+runtime = "dsh"
+model_policy = "minimax-design"
+instructions_ref = "design.md"
+default_profile = "designer"
+memory_scope = "project-readwrite"
+
+[[agent]]
+agent_id = "research-agent"
+runtime = "dsh"
+model_policy = "review-default"
+instructions_ref = "research.md"
+default_profile = "research"
+memory_scope = "project-readonly"
+
+# §18.2 有版本的模板：改任何字段都必须升 revision。
+#
+# coding: dsh + 写权限 + 读写/命令全套工具。
+[[profile]]
+profile_id = "coding"
+purpose = "写代码的执行者：读文件 / 写 csv / 跑 shell"
+revision = 6
+base_capabilities = ["repo.read-file", "repo.write-csv", "repo.run-shell", "mcp.codebase-memory", "mcp.ruflo", "mcp.vybe", "skill:webapp-testing", "skill:frontend-testing", "skill:tdd-workflow", "skill:agent-browser", "skill:clojure-write", "skill:testing", "skill:coding-agent", "skill:agent-builder", "skill:clojure-review", "skill:typescript-review", "skill:backend-patterns", "skill:guide-yamadashy-repomix", "skill:scripted-code-patching", "skill:electron-chromium-upgrade", "skill:guide", "skill:refactor", "skill:baoyu-post-to-x", "skill:deploying-monitoring-stacks", "skill:git-repo-mirroring", "skill:github-repo-management", "skill:repo-cognition-indexing", "skill:frontend-patterns", "skill:task-execution-engine", "skill:mcp-builder", "skill:market-research-reports"]
+callable_capabilities = ["repo.read-file", "repo.write-csv", "repo.run-shell", "mcp.codebase-memory", "mcp.ruflo", "mcp.vybe", "skill:webapp-testing", "skill:frontend-testing", "skill:tdd-workflow", "skill:agent-browser", "skill:clojure-write", "skill:testing", "skill:coding-agent", "skill:agent-builder", "skill:clojure-review", "skill:typescript-review", "skill:backend-patterns", "skill:guide-yamadashy-repomix", "skill:scripted-code-patching", "skill:electron-chromium-upgrade", "skill:guide", "skill:refactor", "skill:baoyu-post-to-x", "skill:deploying-monitoring-stacks", "skill:git-repo-mirroring", "skill:github-repo-management", "skill:repo-cognition-indexing", "skill:frontend-patterns", "skill:task-execution-engine", "skill:mcp-builder", "skill:market-research-reports"]
+discovery_collections = []
+provider_policy = "any"
+default_budget_micros = 5000
+workspace_mode = "read-write"
+model_policy = "code-default"
+instructions_ref = "code.md"
+digest = "sha256:41b8f1a207a41825be01fdc87fc30cb1bab9e175a234f3425ad656972f768b1b"
+# review: dsh + 只读评审；写工具仍然可被发现（用于解释为什么不用），
+# 但 callable 集合只有读工具：读文件 / 抓网页。
+[[profile]]
+profile_id = "review"
+purpose = "只读评审：读文件 / 抓网页，不能跑命令"
+revision = 6
+base_capabilities = ["repo.read-file", "repo.write-csv", "repo.run-shell", "web.fetch-page", "mcp.oscal", "mcp.context7", "mcp.chrome-devtools", "skill:web-design-guidelines", "skill:security-review", "skill:clojure-review", "skill:typescript-review", "skill:review", "skill:scientific-critical-thinking", "skill:game-system-design-review", "skill:advisory-review-gate", "skill:capability-wiring-audit", "skill:ci-review-gates", "skill:local-live-page-review", "skill:qq-bot-agent-bridge", "skill:frontend-testing", "skill:frontend-patterns", "skill:research-grants", "skill:ordercli", "skill:context-compression", "skill:refactor", "skill:graded-submission-engineering", "skill:academic-credit-audit", "skill:acceptance-criteria-design", "skill:agent-learning-library", "skill:agent-task-regime-design", "skill:agent-termination-policy", "skill:api-error-path-audit"]
+callable_capabilities = ["repo.read-file", "web.fetch-page", "mcp.oscal", "mcp.context7", "mcp.chrome-devtools", "skill:web-design-guidelines", "skill:security-review", "skill:clojure-review", "skill:typescript-review", "skill:review", "skill:scientific-critical-thinking", "skill:game-system-design-review", "skill:advisory-review-gate", "skill:capability-wiring-audit", "skill:ci-review-gates", "skill:local-live-page-review", "skill:qq-bot-agent-bridge", "skill:frontend-testing", "skill:frontend-patterns", "skill:research-grants", "skill:ordercli", "skill:context-compression", "skill:refactor", "skill:graded-submission-engineering", "skill:academic-credit-audit", "skill:acceptance-criteria-design", "skill:agent-learning-library", "skill:agent-task-regime-design", "skill:agent-termination-policy", "skill:api-error-path-audit"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 1000
+workspace_mode = "read-only"
+model_policy = "review-default"
+instructions_ref = "review.md"
+digest = "sha256:a6973e775d11f969fe3de6c8a46e92ceb96e41f34f5f2833d1752af4e5be250c"
+# designer: dsh + MiniMax 模型策略 + 只留像素/UI 工具。
+[[profile]]
+profile_id = "designer"
+purpose = "像素与 UI mock：只留像素/UI 工具"
+revision = 5
+base_capabilities = ["art.pixel-render", "art.ui-mock", "mcp.remocn", "mcp.context7", "mcp.autoclip", "skill:impeccable", "skill:latex-posters", "skill:oil-ui", "skill:typographic-layout-engine", "skill:web-design-guidelines", "skill:pretext", "skill:webapp-testing", "skill:visual-design-scoring", "skill:applying-brand-guidelines", "skill:landing-page-frontend-design", "skill:pixel-art", "skill:collage", "skill:pixelfx", "skill:poster-art-direction", "skill:procedural-pixel-assets", "skill:text-in-shape-layout", "skill:task-execution-engine", "skill:scientific-slides", "skill:pixel-art-postprocess", "skill:ui-mock-delivery-loop", "skill:sag", "skill:print-poster-design", "skill:programmatic-typographic-video", "skill:agent-builder", "skill:architecture-design"]
+callable_capabilities = ["art.pixel-render", "art.ui-mock", "mcp.remocn", "mcp.context7", "mcp.autoclip", "skill:impeccable", "skill:latex-posters", "skill:oil-ui", "skill:typographic-layout-engine", "skill:web-design-guidelines", "skill:pretext", "skill:webapp-testing", "skill:visual-design-scoring", "skill:applying-brand-guidelines", "skill:landing-page-frontend-design", "skill:pixel-art", "skill:collage", "skill:pixelfx", "skill:poster-art-direction", "skill:procedural-pixel-assets", "skill:text-in-shape-layout", "skill:task-execution-engine", "skill:scientific-slides", "skill:pixel-art-postprocess", "skill:ui-mock-delivery-loop", "skill:sag", "skill:print-poster-design", "skill:programmatic-typographic-video", "skill:agent-builder", "skill:architecture-design"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 3000
+workspace_mode = "read-write"
+model_policy = "minimax-design"
+instructions_ref = "design.md"
+digest = "sha256:6ad80ba5b24d8a6eb8e093e108577cea542ae3b762c8706979c4c097df322c08"
+# research: §19 原文的第三个角色（只读研究），与本票的 designer 并存。
+[[profile]]
+profile_id = "research"
+purpose = "查资料、写报告：抓网页 + 读本地文件"
+revision = 5
+base_capabilities = ["web.fetch-page", "repo.read-file", "mcp.zotero", "mcp.arxiv", "mcp.context7", "mcp.codebase-memory", "mcp.korean-law", "skill:research-lookup", "skill:scientific-writing", "skill:experimental-design", "skill:paper-code-reproduction", "skill:paper-corpus-reproduction", "skill:statistical-analysis", "skill:market-research-reports", "skill:research-corpus-and-repro-env", "skill:archon", "skill:content-research-writer", "skill:arxiv", "skill:knowledge-base-crafting", "skill:statistical-power", "skill:research-grants", "skill:scientific-slides", "skill:research-code-reproduction", "skill:grounded-citations", "skill:hypothesis-generation", "skill:skill-creation-guide", "skill:memory-systems", "skill:paper-deep-read-prep", "skill:study-material-production", "skill:agent-experiment-probe-design", "skill:chinese-wordplay-corpus", "skill:document-to-action-items"]
+callable_capabilities = ["web.fetch-page", "repo.read-file", "mcp.zotero", "mcp.arxiv", "mcp.context7", "mcp.codebase-memory", "mcp.korean-law", "skill:research-lookup", "skill:scientific-writing", "skill:experimental-design", "skill:paper-code-reproduction", "skill:paper-corpus-reproduction", "skill:statistical-analysis", "skill:market-research-reports", "skill:research-corpus-and-repro-env", "skill:archon", "skill:content-research-writer", "skill:arxiv", "skill:knowledge-base-crafting", "skill:statistical-power", "skill:research-grants", "skill:scientific-slides", "skill:research-code-reproduction", "skill:grounded-citations", "skill:hypothesis-generation", "skill:skill-creation-guide", "skill:memory-systems", "skill:paper-deep-read-prep", "skill:study-material-production", "skill:agent-experiment-probe-design", "skill:chinese-wordplay-corpus", "skill:document-to-action-items"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 1500
+workspace_mode = "read-only"
+model_policy = "review-default"
+instructions_ref = "research.md"
+digest = "sha256:54185aece05002d07b9cc7d301a50da8fa7419948dc996b78765bcb959dddb05"
+# hermes: 正在用的 Hermes 身份；只看见全部 skill:*，可调用 skill:* 与 file.read。
+[[profile]]
+profile_id = "hermes"
+purpose = "Hermes 自家身份：只 skill:* 可见；callable 为 skill:* + file.read"
+revision = 3
+base_capabilities = ["skill:*", "mcp.oscal", "mcp.codebase-memory", "mcp.vybe", "mcp.context7", "mcp.ruflo"]
+callable_capabilities = ["skill:*", "repo.read-file", "mcp.oscal", "mcp.codebase-memory", "mcp.vybe", "mcp.context7", "mcp.ruflo"]
+discovery_collections = []
+provider_policy = "any"
+default_budget_micros = 2000
+workspace_mode = "read-only"
+model_policy = "review-default"
+instructions_ref = "hermes.md"
+digest = "sha256:1632596f9cc05114f5ba9d84ddf5788dd615301bacfdc00d46da408eecf688d5"
+
+# crawler: 爬虫抓取、落表：网页抓取 + 写 csv。
+[[profile]]
+profile_id = "crawler"
+purpose = "爬虫抓取、落表：抓网页 / 写 csv"
+revision = 5
+base_capabilities = ["web.fetch-page", "repo.write-csv", "mcp.chrome-devtools", "mcp.zotero", "mcp.arxiv", "skill:agent-browser", "skill:browser-use", "skill:browser-automation", "skill:web-browser", "skill:baoyu-url-to-markdown", "skill:browser-form-automation", "skill:agent-browser-engine", "skill:archon", "skill:campus-portal-automation", "skill:dsh-web-service", "skill:extraction-schema-design", "skill:portfolio-site-craft", "skill:site-restyle-overlay", "skill:sso-gated-service-bridge", "skill:sso-service-api-probing", "skill:web-content-acquisition", "skill:setup-deps", "skill:cuhk-bb-warden", "skill:cuhk-school-automation", "skill:realtime-browser-installation", "skill:ghidra", "skill:cesp-lecture-automation", "skill:demo-video-automation", "skill:desktop-app-cli-automation", "skill:framer-project-automation"]
+callable_capabilities = ["web.fetch-page", "repo.write-csv", "mcp.chrome-devtools", "mcp.zotero", "mcp.arxiv", "skill:agent-browser", "skill:browser-use", "skill:browser-automation", "skill:web-browser", "skill:baoyu-url-to-markdown", "skill:browser-form-automation", "skill:agent-browser-engine", "skill:archon", "skill:campus-portal-automation", "skill:dsh-web-service", "skill:extraction-schema-design", "skill:portfolio-site-craft", "skill:site-restyle-overlay", "skill:sso-gated-service-bridge", "skill:sso-service-api-probing", "skill:web-content-acquisition", "skill:setup-deps", "skill:cuhk-bb-warden", "skill:cuhk-school-automation", "skill:realtime-browser-installation", "skill:ghidra", "skill:cesp-lecture-automation", "skill:demo-video-automation", "skill:desktop-app-cli-automation", "skill:framer-project-automation"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 1500
+workspace_mode = "read-write"
+model_policy = "review-default"
+instructions_ref = "crawler.md"
+digest = "sha256:a14673f3a75f641e1d3d81b60d2efd9b26b1991d56a9c79fc6aca85ba154d3aa"
+# writer: 只读素材、出文字：只读本地文件。
+[[profile]]
+profile_id = "writer"
+purpose = "只读素材、出文字：只读文件"
+revision = 5
+base_capabilities = ["repo.read-file", "mcp.context7", "mcp.codebase-memory", "mcp.autoclip", "mcp.arxiv", "mcp.remocn", "skill:chinese-docx-deliverables", "skill:architecture-doc-writing", "skill:docx", "skill:print-pdf-from-markdown", "skill:readme-writing", "skill:resume-tailoring", "skill:tdd-workflow", "skill:clinical-decision-support", "skill:blogwatcher", "skill:nano-pdf", "skill:baoyu-post-to-x", "skill:baoyu-url-to-markdown", "skill:content-research-writer", "skill:scientific-writing", "skill:windows-file-write", "skill:a4-print-pdf", "skill:design-doc-convergence", "skill:ocr-and-documents", "skill:shared-architecture-baseline", "skill:clojure-write", "skill:summarize", "skill:buck2-rule-basics", "skill:docetl", "skill:delegated-agent-governance", "skill:design-md"]
+callable_capabilities = ["repo.read-file", "mcp.context7", "mcp.codebase-memory", "mcp.autoclip", "mcp.arxiv", "mcp.remocn", "skill:chinese-docx-deliverables", "skill:architecture-doc-writing", "skill:docx", "skill:print-pdf-from-markdown", "skill:readme-writing", "skill:resume-tailoring", "skill:tdd-workflow", "skill:clinical-decision-support", "skill:blogwatcher", "skill:nano-pdf", "skill:baoyu-post-to-x", "skill:baoyu-url-to-markdown", "skill:content-research-writer", "skill:scientific-writing", "skill:windows-file-write", "skill:a4-print-pdf", "skill:design-doc-convergence", "skill:ocr-and-documents", "skill:shared-architecture-baseline", "skill:clojure-write", "skill:summarize", "skill:buck2-rule-basics", "skill:docetl", "skill:delegated-agent-governance", "skill:design-md"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 1000
+workspace_mode = "read-only"
+model_policy = "review-default"
+instructions_ref = "writer.md"
+digest = "sha256:2e66902b4b2e25fb0f58cdd5a41ce2f714d41a059329b88927ae553d30876295"
+# analyst: 只读分析：读文件 / 读 xlsx / 读 PDF（文本、表格、拆页）/ OCR / 写 csv 出结果 / 抓网页。
+[[profile]]
+profile_id = "analyst"
+purpose = "只读分析：读文件 / 读 xlsx / 读 PDF（文本、表格、拆页）/ OCR / 写 csv 出结果 / 抓网页"
+revision = 5
+base_capabilities = ["repo.read-file", "repo.write-csv", "web.fetch-page", "doc.xlsx-read", "doc.pdf-text", "doc.pdf-tables", "doc.pdf-split", "doc.image-ocr", "mcp.vybe", "mcp.codebase-memory", "mcp.oscal", "skill:neuropixels-analysis", "skill:statistical-analysis", "skill:sqlite-forensics", "skill:statistical-power", "skill:sqlite-store-forensics", "skill:experimental-design", "skill:public-data-anomaly-analysis", "skill:sqlite-db-forensics", "skill:clickhouse-io", "skill:procurement-anomaly-analysis", "skill:public-data-anomaly-screening", "skill:backend-patterns", "skill:clinical-decision-support", "skill:nano-pdf", "skill:scientific-critical-thinking", "skill:ocr-and-documents", "skill:scanned-book-ocr", "skill:sqlite-state-store-forensics", "skill:testing", "skill:android-malware-apk-analysis", "skill:pdf", "skill:ricequant", "skill:image-color-analysis", "skill:record-graph-anomaly-audit", "skill:selection-quality-evaluation"]
+callable_capabilities = ["repo.read-file", "repo.write-csv", "web.fetch-page", "doc.xlsx-read", "doc.pdf-text", "doc.pdf-tables", "doc.pdf-split", "doc.image-ocr", "mcp.vybe", "mcp.codebase-memory", "mcp.oscal", "skill:neuropixels-analysis", "skill:statistical-analysis", "skill:sqlite-forensics", "skill:statistical-power", "skill:sqlite-store-forensics", "skill:experimental-design", "skill:public-data-anomaly-analysis", "skill:sqlite-db-forensics", "skill:clickhouse-io", "skill:procurement-anomaly-analysis", "skill:public-data-anomaly-screening", "skill:backend-patterns", "skill:clinical-decision-support", "skill:nano-pdf", "skill:scientific-critical-thinking", "skill:ocr-and-documents", "skill:scanned-book-ocr", "skill:sqlite-state-store-forensics", "skill:testing", "skill:android-malware-apk-analysis", "skill:pdf", "skill:ricequant", "skill:image-color-analysis", "skill:record-graph-anomaly-audit", "skill:selection-quality-evaluation"]
+discovery_collections = []
+provider_policy = "local-only"
+default_budget_micros = 2000
+workspace_mode = "read-write"
+model_policy = "review-default"
+instructions_ref = "analyst.md"
+digest = "sha256:761293d522f35564eea64ad299a3fb998aa5e1425790f6f286d9d7429ac62df4"
+# ops: 运维：读文件 / 写 csv / 跑 shell / 看 git diff。
+[[profile]]
+profile_id = "ops"
+purpose = "运维：读文件 / 写 csv / 跑 shell / 看 git diff"
+revision = 5
+base_capabilities = ["repo.read-file", "repo.write-csv", "repo.run-shell", "repo.git-diff", "mcp.oscal", "mcp.arxiv", "mcp.remocn", "mcp.chrome-devtools", "mcp.codebase-memory", "skill:wsl-deployment", "skill:vps-tunnel-and-proxy-ops", "skill:vps-service-exposure", "skill:deploying-monitoring-stacks", "skill:windows-file-write", "skill:geo-blocked-large-install", "skill:vps-self-hosting", "skill:vps-tunnels-and-proxies", "skill:windows-host-triage", "skill:windows-system-maintenance", "skill:mcp-builder", "skill:android-apk-triage", "skill:campus-portal-automation", "skill:grounded-citations", "skill:windows-admin-automation", "skill:memory-systems", "skill:turborepo", "skill:guide", "skill:guide-yamadashy-repomix", "skill:slash-commands", "skill:agent-learning-library", "skill:ci-review-gates", "skill:llm-selfhost-costing", "skill:aoci-cognition-index", "skill:architecture-diagram"]
+callable_capabilities = ["repo.read-file", "repo.write-csv", "repo.run-shell", "repo.git-diff", "mcp.oscal", "mcp.arxiv", "mcp.remocn", "mcp.chrome-devtools", "mcp.codebase-memory", "skill:wsl-deployment", "skill:vps-tunnel-and-proxy-ops", "skill:vps-service-exposure", "skill:deploying-monitoring-stacks", "skill:windows-file-write", "skill:geo-blocked-large-install", "skill:vps-self-hosting", "skill:vps-tunnels-and-proxies", "skill:windows-host-triage", "skill:windows-system-maintenance", "skill:mcp-builder", "skill:android-apk-triage", "skill:campus-portal-automation", "skill:grounded-citations", "skill:windows-admin-automation", "skill:memory-systems", "skill:turborepo", "skill:guide", "skill:guide-yamadashy-repomix", "skill:slash-commands", "skill:agent-learning-library", "skill:ci-review-gates", "skill:llm-selfhost-costing", "skill:aoci-cognition-index", "skill:architecture-diagram"]
+discovery_collections = []
+provider_policy = "any"
+default_budget_micros = 3000
+workspace_mode = "read-write"
+model_policy = "code-default"
+instructions_ref = "ops.md"
+digest = "sha256:1d5a33219ef0f29f3f3f82315da0fae14843ef52afc24d7b6bb6396004cda9fb"

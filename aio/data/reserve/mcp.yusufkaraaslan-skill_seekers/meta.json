@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "yusufkaraaslan/Skill_Seekers",
+  "title": "",
+  "version": "",
+  "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-07T16:05:33Z",
+  "updated_at": "2026-12-07T16:05:33Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 15506,
+  "stars_source": "github",
+  "github_repo": "yusufkaraaslan/Skill_Seekers"
+}

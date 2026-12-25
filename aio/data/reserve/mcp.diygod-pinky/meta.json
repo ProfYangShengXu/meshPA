@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "DIYgod/pinky",
+  "title": "",
+  "version": "",
+  "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/DIYgod/pinky",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T09:13:41Z",
+  "updated_at": "2026-12-14T09:13:41Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3433,
+  "stars_source": "github",
+  "github_repo": "DIYgod/pinky"
+}

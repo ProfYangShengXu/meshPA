@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "taylorwilsdon/google_workspace_mcp",
+  "title": "",
+  "version": "",
+  "description": "Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T22:13:57Z",
+  "updated_at": "2026-12-13T22:13:57Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3660,
+  "stars_source": "github",
+  "github_repo": "taylorwilsdon/google_workspace_mcp"
+}

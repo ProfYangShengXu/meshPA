@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "scientific-slides-k-dense-ai-claude-scientific-s",
+  "description": "Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific",
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "scientific-skills/scientific-slides/SKILL.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "K-Dense-AI",
+  "license": "MIT",
+  "stars": 6989,
+  "source": "github.com/K-Dense-AI/claude-scientific-skills",
+  "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/scientific-slides/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

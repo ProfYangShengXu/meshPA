@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "dagucloud/dagu",
+  "title": "",
+  "version": "",
+  "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/dagucloud/dagu",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:43:52Z",
+  "updated_at": "2026-12-14T11:43:52Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4824,
+  "stars_source": "github",
+  "github_repo": "dagucloud/dagu"
+}

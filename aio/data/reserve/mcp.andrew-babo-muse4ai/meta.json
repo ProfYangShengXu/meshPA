@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "andrew-babo/muse4ai",
+  "title": "",
+  "version": "",
+  "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/andrew-babo/muse4ai",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-11T17:34:48Z",
+  "updated_at": "2026-12-11T17:34:48Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2619,
+  "stars_source": "github",
+  "github_repo": "andrew-babo/muse4ai"
+}

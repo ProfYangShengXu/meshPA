@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "react-email",
+  "description": "Create beautiful, responsive HTML emails using React components with React Email. Build transactional emails with modern components, support internationalization, and integrate with email service prov",
+  "repo": "resend/react-email",
+  "path": "skills/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 17858,
+  "source": "github.com/resend/react-email",
+  "source_url": "https://github.com/resend/react-email/blob/main/skills/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

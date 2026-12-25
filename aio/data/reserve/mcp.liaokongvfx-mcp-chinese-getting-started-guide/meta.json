@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "liaokongVFX/MCP-Chinese-Getting-Started-Guide",
+  "title": "",
+  "version": "",
+  "description": "Model Context Protocol(MCP) 编程极速入门",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2025-04-23T14:06:41Z",
+  "updated_at": "2025-04-23T14:06:41Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3590,
+  "stars_source": "github",
+  "github_repo": "liaokongVFX/MCP-Chinese-Getting-Started-Guide"
+}

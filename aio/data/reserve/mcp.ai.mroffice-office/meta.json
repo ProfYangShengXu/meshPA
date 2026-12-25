@@ -1,0 +1,34 @@
+{
+  "kind": "mcp-server",
+  "name": "ai.mroffice/office",
+  "title": "MR Office",
+  "version": "0.2.0",
+  "description": "Create, open and edit documents, spreadsheets and PDFs in MR Office's editor, inline in chat.",
+  "websiteUrl": "https://mroffice.ai/developers/mcp",
+  "repository": {
+    "url": "https://github.com/XinaTian/MROffice",
+    "source": "github",
+    "subfolder": "apps/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mroffice.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mroffice-mcp",
+      "version": "0.2.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-01T16:44:25.211739Z",
+  "updated_at": "2026-12-12T22:50:01Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5026,
+  "stars_source": "github",
+  "github_repo": "XinaTian/MROffice"
+}

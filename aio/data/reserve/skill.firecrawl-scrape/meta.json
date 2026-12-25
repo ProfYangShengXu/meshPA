@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "firecrawl-scrape",
+  "description": "Scrape web pages and extract content via Firecrawl MCP",
+  "repo": "parcadei/Continuous-Claude-v2",
+  "path": ".claude/skills/firecrawl-scrape",
+  "branch": "main",
+  "category": "marketing",
+  "tags": [
+    "firecrawl",
+    "scrape"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1318,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/parcadei/Continuous-Claude-v2/blob/main/.claude/skills/firecrawl-scrape",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

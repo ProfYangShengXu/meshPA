@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "mcp-builder",
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate externa",
+  "repo": "anthropics/skills",
+  "path": "skills/mcp-builder",
+  "branch": "main",
+  "category": "design",
+  "tags": [
+    "mcp",
+    "builder"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 24530,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "vibheksoni/stealth-browser-mcp",
+  "title": "",
+  "version": "",
+  "description": "Stealth browser automation for AI agents over MCP and the Chrome DevTools Protocol: navigation, network hooks, DOM extraction, and pixel-accurate UI cloning.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/vibheksoni/stealth-browser-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-07T17:30:07Z",
+  "updated_at": "2026-12-07T17:30:07Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3438,
+  "stars_source": "github",
+  "github_repo": "vibheksoni/stealth-browser-mcp"
+}

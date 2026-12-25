@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.awslabs/mcp-server-for-oscal",
+  "title": "MCP Server for OSCAL",
+  "version": "0.4.0",
+  "description": "AI agent tools for Open Security Controls Assessment Language (OSCAL)",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/awslabs/mcp-server-for-oscal",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-server-for-oscal",
+      "version": "0.4.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-04-02T19:31:42.705192Z",
+  "updated_at": "2026-12-12T20:00:25Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 10026,
+  "stars_source": "github",
+  "github_repo": "awslabs/mcp"
+}

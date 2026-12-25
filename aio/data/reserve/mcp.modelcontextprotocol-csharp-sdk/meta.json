@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "modelcontextprotocol/csharp-sdk",
+  "title": "",
+  "version": "",
+  "description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T07:06:29Z",
+  "updated_at": "2026-12-14T07:06:29Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4684,
+  "stars_source": "github",
+  "github_repo": "modelcontextprotocol/csharp-sdk"
+}

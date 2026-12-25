@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "web-artifacts-builder",
+  "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag",
+  "repo": "anthropics/skills",
+  "path": "skills/web-artifacts-builder",
+  "branch": "main",
+  "category": "design",
+  "tags": [
+    "web",
+    "artifacts",
+    "builder"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 24530,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

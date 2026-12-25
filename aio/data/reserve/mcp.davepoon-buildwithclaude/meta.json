@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "davepoon/buildwithclaude",
+  "title": "",
+  "version": "",
+  "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/davepoon/buildwithclaude",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T23:45:55Z",
+  "updated_at": "2026-12-13T23:45:55Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3864,
+  "stars_source": "github",
+  "github_repo": "davepoon/buildwithclaude"
+}

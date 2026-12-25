@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "AmoyLab/Unla",
+  "title": "",
+  "version": "",
+  "description": "🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/AmoyLab/Unla",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-10-20T09:33:18Z",
+  "updated_at": "2026-10-20T09:33:18Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2276,
+  "stars_source": "github",
+  "github_repo": "AmoyLab/Unla"
+}

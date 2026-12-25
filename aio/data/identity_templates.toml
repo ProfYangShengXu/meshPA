@@ -1,0 +1,45 @@
+# 会话身份模板：只写"给哪种活配哪个 profile"。
+#
+# ★ revision 不写在这里 —— 它从 capability_objects.toml 现取。
+#   写死 revision 的模板在 profile 升版当天全部失效（BINDING_PROFILE_STALE），
+#   而这类失效是在执行器启动时才发现的，排查成本高。
+#
+# 九套角色模板：coder / reviewer / researcher / designer / writer /
+# crawler / hermes / analyst / ops。模板名是角色名，profile_id 是能力集，
+# 两者解耦：模板名不要求等于 profile_id，但 profile_id 必须在 profiles 里。
+
+[template.coder]
+profile_id = "coding"
+note = "写代码的执行者：读文件 / 写 csv / 跑 shell"
+
+[template.reviewer]
+profile_id = "review"
+note = "只读评审：读文件 / 抓网页，不能跑命令"
+
+[template.researcher]
+profile_id = "research"
+note = "查资料、写报告：抓网页 + 读本地文件"
+
+[template.designer]
+profile_id = "designer"
+note = "像素与 UI mock：只留像素/UI 工具"
+
+[template.writer]
+profile_id = "writer"
+note = "只读素材、出文字：只读本地文件"
+
+[template.crawler]
+profile_id = "crawler"
+note = "爬虫抓取、落表：抓网页 / 写 csv"
+
+[template.hermes]
+profile_id = "hermes"
+note = "Hermes 自家身份：只 skill:* 可见；可调用 skill:* + file.read"
+
+[template.analyst]
+profile_id = "analyst"
+note = "只读分析：读文件 / 读 xlsx / 读 PDF / OCR / 写 csv 出结果 / 抓网页"
+
+[template.ops]
+profile_id = "ops"
+note = "运维：读文件 / 写 csv / 跑 shell / 看 git diff"

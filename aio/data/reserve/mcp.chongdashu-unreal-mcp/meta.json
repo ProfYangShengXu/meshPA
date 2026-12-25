@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "chongdashu/unreal-mcp",
+  "title": "",
+  "version": "",
+  "description": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/chongdashu/unreal-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2025-04-22T02:02:27Z",
+  "updated_at": "2025-04-22T02:02:27Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2160,
+  "stars_source": "github",
+  "github_repo": "chongdashu/unreal-mcp"
+}

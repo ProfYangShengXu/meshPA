@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "browser-danielmiessler-personal-ai-inf",
+  "description": "Debug-first browser automation with always-on visibility. Console logs, network requests, and errors captured by default. USE WHEN browser, screenshot, debug web, verify UI, troubleshoot frontend.",
+  "repo": "danielmiessler/Personal_AI_Infrastructure",
+  "path": "Releases/v2.3/.claude/skills/Browser/SKILL.md",
+  "branch": "main",
+  "category": "design",
+  "tags": [],
+  "author": "danielmiessler",
+  "license": "MIT",
+  "stars": 5704,
+  "source": "github.com/danielmiessler/Personal_AI_Infrastructure",
+  "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Releases/v2.3/.claude/skills/Browser/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

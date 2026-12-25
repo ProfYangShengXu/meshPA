@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "frontend-patterns-affaan-m-everything-claude-cod",
+  "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+  "repo": "affaan-m/everything-claude-code",
+  "path": "skills/frontend-patterns/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "affaan-m",
+  "license": "MIT",
+  "stars": 24605,
+  "source": "github.com/affaan-m/everything-claude-code",
+  "source_url": "https://github.com/affaan-m/everything-claude-code/blob/main/skills/frontend-patterns/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

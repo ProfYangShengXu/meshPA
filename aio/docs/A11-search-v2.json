@@ -1,0 +1,66 @@
+{
+  "match": "ok",
+  "candidates": [
+    {
+      "id": "skill:framer-project-automation",
+      "kind": "skill",
+      "name": "framer-project-automation",
+      "use_when": "Use when 要改 Framer 项目（换色卡/改文案…",
+      "files": [
+        "references/framer-mcp-api.md"
+      ],
+      "tools": [
+        {
+          "name": "api.publishing.status",
+          "sig": "见 search"
+        },
+        {
+          "name": "api.tree",
+          "sig": "见 search"
+        }
+      ],
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733"
+    },
+    {
+      "id": "skill:framer-mcp",
+      "kind": "skill",
+      "name": "framer-mcp",
+      "use_when": "改或发布 Framer 项目、remix 模板时用。",
+      "files": [
+        "references/api-surface.md"
+      ],
+      "tools": [
+        {
+          "name": "api.tree.root",
+          "sig": "见 search"
+        },
+        {
+          "name": "api.tree.get",
+          "sig": "见 search"
+        }
+      ]
+    },
+    {
+      "id": "skill:printable-exam-paper",
+      "kind": "skill",
+      "name": "printable-exam-paper",
+      "use_when": "Use when 出可打印试卷（卷面版式/选项换行/PDF…",
+      "files": [
+        "templates/paper_book.py"
+      ],
+      "tools": [
+        {
+          "name": "out.append",
+          "sig": "见 search"
+        },
+        {
+          "name": "cut.start",
+          "sig": "见 search"
+        }
+      ]
+    }
+  ],
+  "gap": null,
+  "query_id": "q_89e538ff4411"
+}

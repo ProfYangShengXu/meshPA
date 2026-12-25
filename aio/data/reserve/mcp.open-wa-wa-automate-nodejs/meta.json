@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "open-wa/wa-automate-nodejs",
+  "title": "",
+  "version": "",
+  "description": "open-wa (OpenWA) since 2019: self-hosted messaging API for Node.js. SDK, Easy API over HTTP, webhooks, n8n and MCP.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/open-wa/wa-automate-nodejs",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-12T02:09:39Z",
+  "updated_at": "2026-12-12T02:09:39Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3687,
+  "stars_source": "github",
+  "github_repo": "open-wa/wa-automate-nodejs"
+}

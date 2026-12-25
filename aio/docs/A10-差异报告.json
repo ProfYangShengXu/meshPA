@@ -1,0 +1,912 @@
+{
+  "catalog": {
+    "published": 298,
+    "candidate": 312,
+    "kinds": {
+      "skill": 297,
+      "tool": 15
+    }
+  },
+  "roots": {
+    "scanned": {
+      "C:\\Users\\45140\\AppData\\Local\\hermes\\skills": "online"
+    },
+    "offline": [],
+    "not_scanned": []
+  },
+  "root_error": false,
+  "protected": [],
+  "added": [
+    "skill:3d-to-pixel-render-pipeline",
+    "skill:cc0-asset-sourcing",
+    "skill:code-rendered-video",
+    "skill:game-audio-assets",
+    "skill:kinetic-typography-video",
+    "skill:procedural-art-pipeline",
+    "skill:procedural-pixel-assets",
+    "skill:programmatic-typographic-video",
+    "skill:typographic-motion-video",
+    "skill:typographic-short-video",
+    "skill:typographic-video",
+    "skill:typographic-video-production",
+    "skill:unity-playmode-capture",
+    "skill:vps-self-hosting",
+    "skill:vps-service-exposure",
+    "skill:vps-tunnel-and-proxy-ops",
+    "skill:vps-tunnels-and-proxies"
+  ],
+  "disappeared": [
+    "skill:hermes-gateway-feishu",
+    "skill:llm-wiki",
+    "skill:yuanbao"
+  ],
+  "path_moved": [],
+  "metadata_changed": [
+    {
+      "id": "skill:agent-orchestration-layer-design",
+      "changes": {
+        "version": {
+          "before": "git:6f44cf31",
+          "after": "git:fe0b11b3"
+        },
+        "files": {
+          "before": [
+            "references/capability-registry-and-completion-injection.md",
+            "references/contract-admission-and-recon.md",
+            "references/dsh-superagent-and-switchboard.md",
+            "references/orchestrator-to-worker-handoff.md",
+            "references/tool-synthesis-registry.md",
+            "references/unified-work-unit.md"
+          ],
+          "after": [
+            "references/architecture-review-to-ticket-set.md",
+            "references/capability-registry-and-completion-injection.md",
+            "references/contract-admission-and-recon.md",
+            "references/dsh-superagent-and-switchboard.md",
+            "references/orchestrator-to-worker-handoff.md",
+            "references/tool-synthesis-registry.md",
+            "references/unified-work-unit.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:ai-character-art-pipeline",
+      "changes": {
+        "version": {
+          "before": "git:67a8bcb1",
+          "after": "git:6aadabb5"
+        },
+        "files": {
+          "before": [
+            "references/canvas-pack-generation.md",
+            "references/canvas-pack-review.md",
+            "references/canvas-pack-slicing.md",
+            "references/canvas-pack-spec-audit.md",
+            "references/canvas-version-diff.md",
+            "references/cloud-imagegen-providers.md",
+            "references/ece3200-art-delivery-contract.md",
+            "references/motion-reference-sources.md",
+            "references/pixelation-anti-fragmentation.md",
+            "references/pixelation-postprocess.md",
+            "references/sprite-reference-sourcing.md",
+            "references/style-measurement.md",
+            "references/text-model-designer-agent.md",
+            "scripts/diff_canvas_versions.py",
+            "scripts/normalize_sprite_frames.py",
+            "scripts/pixelate_antifragment.py",
+            "scripts/pixelate_frames.py",
+            "scripts/pixelate_from_art_palette.py",
+            "scripts/preview_drawn_canvas_gif.py",
+            "scripts/review_canvas_pack.py",
+            "scripts/slice_drawn_canvas.py"
+          ],
+          "after": [
+            "references/canvas-pack-generation.md",
+            "references/canvas-pack-review.md",
+            "references/canvas-pack-slicing.md",
+            "references/canvas-pack-spec-audit.md",
+            "references/canvas-version-diff.md",
+            "references/cloud-imagegen-providers.md",
+            "references/ece3200-art-delivery-contract.md",
+            "references/frame-interpolation-attempts.md",
+            "references/motion-reference-sources.md",
+            "references/pixelation-anti-fragmentation.md",
+            "references/pixelation-postprocess.md",
+            "references/sprite-reference-sourcing.md",
+            "references/style-measurement.md",
+            "references/text-model-designer-agent.md",
+            "scripts/diff_canvas_versions.py",
+            "scripts/normalize_sprite_frames.py",
+            "scripts/pixelate_antifragment.py",
+            "scripts/pixelate_frames.py",
+            "scripts/pixelate_from_art_palette.py",
+            "scripts/preview_drawn_canvas_gif.py",
+            "scripts/review_canvas_pack.py",
+            "scripts/slice_drawn_canvas.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:android-apk-triage",
+      "changes": {
+        "version": {
+          "before": "git:1e45914f",
+          "after": "git:1762bd82"
+        },
+        "tools": {
+          "before": [
+            "libnertc_sdk.so",
+            "resources.arsc"
+          ],
+          "after": [
+            "libapp.so",
+            "libflutter.so"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:assignment-packaging-and-submission",
+      "changes": {
+        "version": {
+          "before": "git:f98e9079",
+          "after": "git:bbb9c798"
+        },
+        "files": {
+          "before": [],
+          "after": [
+            "references/course-project-package.md"
+          ]
+        },
+        "tools": {
+          "before": [
+            "boot.config"
+          ],
+          "after": [
+            "boot.config",
+            "zipfile.testzip"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:auto-demo-video",
+      "changes": {
+        "version": {
+          "before": "git:e11d22aa",
+          "after": "git:43749920"
+        },
+        "files": {
+          "before": [
+            "references/csc3170-cli-demo.md"
+          ],
+          "after": [
+            "references/csc3170-cli-demo.md",
+            "references/voiceover-tts-fitting.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:capability-wiring-audit",
+      "changes": {
+        "version": {
+          "before": "git:6b47457c",
+          "after": "git:ae2c99c6"
+        }
+      }
+    },
+    {
+      "id": "skill:chinese-docx-deliverables",
+      "changes": {
+        "version": {
+          "before": "git:d6cb8a7b",
+          "after": "git:48fa5c59"
+        }
+      }
+    },
+    {
+      "id": "skill:ci-review-gates",
+      "changes": {
+        "version": {
+          "before": "git:79513ba5",
+          "after": "git:74ae345a"
+        },
+        "files": {
+          "before": [
+            "references/self-hosted-glm-review.md"
+          ],
+          "after": [
+            "references/self-hosted-glm-review.md",
+            "references/unity-meta-hygiene.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:code-drawn-pixel-assets",
+      "changes": {
+        "version": {
+          "before": "git:c937c67c",
+          "after": "git:ab82d46a"
+        },
+        "files": {
+          "before": [
+            "references/dark-background-readability.md",
+            "references/style-card-from-reference.md",
+            "references/third-party-sprites.md",
+            "scripts/build_canvas.py",
+            "scripts/fit_heads.py",
+            "scripts/measure_proportions.py",
+            "scripts/pixpipe.py",
+            "templates/designer-task-brief.md"
+          ],
+          "after": [
+            "references/3d-render-to-pixel.md",
+            "references/dark-background-readability.md",
+            "references/psd-slicing-and-segmented-assembly.md",
+            "references/style-card-from-reference.md",
+            "references/third-party-sprites.md",
+            "scripts/build_canvas.py",
+            "scripts/fit_heads.py",
+            "scripts/measure_proportions.py",
+            "scripts/pixpipe.py",
+            "templates/designer-task-brief.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:code-rendered-images",
+      "changes": {
+        "version": {
+          "before": "git:e2aa6ef5",
+          "after": "git:e5ca4cc1"
+        },
+        "tools": {
+          "before": [
+            "fitz.open",
+            "msedge.exe"
+          ],
+          "after": [
+            "msedge.exe",
+            "fitz.open"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:codebase-forensics",
+      "changes": {
+        "version": {
+          "before": "git:9a8ad2b6",
+          "after": "git:6defa245"
+        },
+        "files": {
+          "before": [
+            "references/fork-triage-large-codebase.md",
+            "references/naming-audit.md",
+            "references/per-file-walkthrough-deliverable.md",
+            "references/version-archaeology-from-images.md"
+          ],
+          "after": [
+            "references/crap-audit.md",
+            "references/fork-triage-large-codebase.md",
+            "references/gameplay-subsystem-audit.md",
+            "references/naming-audit.md",
+            "references/per-file-walkthrough-deliverable.md",
+            "references/version-archaeology-from-images.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:coding-agent-task-specs",
+      "changes": {
+        "files": {
+          "before": [
+            "references/acceptance-task-design.md",
+            "references/acceptance-that-proves-which-mechanism.md",
+            "references/architecture-conformance-audit.md",
+            "references/architecture-convergence-spec.md",
+            "references/auditable-change-manifest.md",
+            "references/auditing-agent-completion-report.md",
+            "references/closed-loop-contracts.md",
+            "references/compile-budget-and-batching.md",
+            "references/constraint-metrology-and-acceptance.md",
+            "references/context-trimming-mechanisms.md",
+            "references/credential-and-boundary-handoff.md",
+            "references/declaration-discipline.md",
+            "references/delegation-continuity.md",
+            "references/delegation-instruction-discipline.md",
+            "references/delegation-liveness-and-forensics.md",
+            "references/delivered-but-not-wired.md",
+            "references/dispatch-boundaries-and-measurement.md",
+            "references/dispatch-hangs-and-subagent-traps.md",
+            "references/dispatched-task-lifecycle.md",
+            "references/e2e-target-selection.md",
+            "references/engineering-batch-taskbook.md",
+            "references/environment-facts-verification.md",
+            "references/falsifiable-acceptance-and-counter-tests.md",
+            "references/harness-interface-and-gate-traps.md",
+            "references/harness-judgement-conflicts.md",
+            "references/implementation-spec-format.md",
+            "references/iterative-convergence-loop.md",
+            "references/labor-split-and-repair-loop.md",
+            "references/long-batch-run-monitoring.md",
+            "references/multi-block-dispatch-loop.md",
+            "references/numeric-criteria-discipline.md",
+            "references/parallel-readonly-audit.md",
+            "references/pitfall-declaration-and-coverage.md",
+            "references/placeholder-escape-and-split-instability.md",
+            "references/preflight-gate-and-missing-channel.md",
+            "references/preflight-question-and-wiring.md",
+            "references/red-green-change-unit.md",
+            "references/rewrite-spec-budget-and-ban-list.md",
+            "references/run-gate-and-quota-discipline.md",
+            "references/self-check-layer-design.md"
+          ],
+          "after": [
+            "references/acceptance-task-design.md",
+            "references/acceptance-that-proves-which-mechanism.md",
+            "references/architecture-conformance-audit.md",
+            "references/architecture-convergence-spec.md",
+            "references/auditable-change-manifest.md",
+            "references/auditing-agent-completion-report.md",
+            "references/closed-loop-contracts.md",
+            "references/compile-budget-and-batching.md",
+            "references/constraint-metrology-and-acceptance.md",
+            "references/context-trimming-mechanisms.md",
+            "references/credential-and-boundary-handoff.md",
+            "references/deadline-delivery-contract.md",
+            "references/declaration-discipline.md",
+            "references/delegation-continuity.md",
+            "references/delegation-instruction-discipline.md",
+            "references/delegation-liveness-and-forensics.md",
+            "references/delivered-but-not-wired.md",
+            "references/dispatch-boundaries-and-measurement.md",
+            "references/dispatch-hangs-and-subagent-traps.md",
+            "references/dispatched-task-lifecycle.md",
+            "references/e2e-target-selection.md",
+            "references/engineering-batch-taskbook.md",
+            "references/environment-facts-verification.md",
+            "references/falsifiable-acceptance-and-counter-tests.md",
+            "references/harness-interface-and-gate-traps.md",
+            "references/harness-judgement-conflicts.md",
+            "references/implementation-spec-format.md",
+            "references/iterative-convergence-loop.md",
+            "references/labor-split-and-repair-loop.md",
+            "references/long-batch-run-monitoring.md",
+            "references/multi-block-dispatch-loop.md",
+            "references/numeric-criteria-discipline.md",
+            "references/parallel-readonly-audit.md",
+            "references/pitfall-declaration-and-coverage.md",
+            "references/placeholder-escape-and-split-instability.md",
+            "references/preflight-gate-and-missing-channel.md",
+            "references/preflight-question-and-wiring.md",
+            "references/red-green-change-unit.md",
+            "references/rewrite-spec-budget-and-ban-list.md",
+            "references/run-gate-and-quota-discipline.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:daily-improvement-plan",
+      "changes": {
+        "version": {
+          "before": "git:fe2c9c32",
+          "after": "git:eb6c2abd"
+        }
+      }
+    },
+    {
+      "id": "skill:delegated-agent-governance",
+      "changes": {
+        "version": {
+          "before": "git:73430919",
+          "after": "git:c1881b1d"
+        }
+      }
+    },
+    {
+      "id": "skill:delegated-run-verification",
+      "changes": {
+        "version": {
+          "before": "git:84ab7ed4",
+          "after": "git:f9dec42a"
+        },
+        "files": {
+          "before": [
+            "references/2026-11-25-fake-completion-cases.md"
+          ],
+          "after": [
+            "references/2026-11-25-fake-completion-cases.md",
+            "templates/ticket-template.md"
+          ]
+        },
+        "tools": {
+          "before": [
+            "serve.err.log",
+            "finalize.log"
+          ],
+          "after": [
+            "serve.err.log",
+            "result.task.state"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:demo-video-automation",
+      "changes": {
+        "version": {
+          "before": "git:1c8d6192",
+          "after": "git:87477e93"
+        },
+        "files": {
+          "before": [
+            "scripts/record_demo.py"
+          ],
+          "after": [
+            "references/voiceover-and-ambience.md",
+            "scripts/record_demo.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:demo-video-autorecord",
+      "changes": {
+        "version": {
+          "before": "git:6ce57cbd",
+          "after": "git:98ddf0f4"
+        },
+        "tools": {
+          "before": [
+            "demo.mp4",
+            "draw.textlength"
+          ],
+          "after": [
+            "demo.mp4",
+            "ffmpeg"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:desktop-app-cli-automation",
+      "changes": {
+        "files": {
+          "before": [
+            "references/agent-hybrid-gui-cli-landscape.md",
+            "references/cli-anything-blender-limits.md",
+            "scripts/win_gui_drive.ps1"
+          ],
+          "after": [
+            "references/agent-hybrid-gui-cli-landscape.md",
+            "references/blender-live-socket-and-pixel-fx.md",
+            "references/cli-anything-blender-limits.md",
+            "scripts/win_gui_drive.ps1"
+          ]
+        },
+        "tools": {
+          "before": [
+            "blender.exe",
+            "nodes.new"
+          ],
+          "after": [
+            "blender.exe",
+            "bpy.context.active_object"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:game-sprite-sheet-pipeline",
+      "changes": {
+        "version": {
+          "before": "git:68dca6fd",
+          "after": "git:d4738791"
+        },
+        "files": {
+          "before": [
+            "references/boss-assembly-debug.md",
+            "references/boss-segment-canvas.md",
+            "references/canvas-from-frames.md",
+            "references/canvas-pack-spec.md",
+            "references/canvas-slicing-polarity.md",
+            "references/frame-quality-audit.md",
+            "references/layered-psd-export.md",
+            "references/pixelation-params.md",
+            "references/placeholder-art-audit.md",
+            "references/psd-layer-slicing.md",
+            "references/sprite-source-ledger.md",
+            "references/user-canvas-scale-and-slicing.md",
+            "scripts/fit_heads.py",
+            "scripts/pixpipe.py",
+            "scripts/slice_by_action.py",
+            "scripts/slice_psd.py",
+            "scripts/slice_user_canvas.py",
+            "templates/designer-agent-AGENTS.md"
+          ],
+          "after": [
+            "references/3d-to-pixel-and-ai-inbetween.md",
+            "references/boss-assembly-debug.md",
+            "references/boss-segment-canvas.md",
+            "references/canvas-from-frames.md",
+            "references/canvas-pack-spec.md",
+            "references/canvas-slicing-polarity.md",
+            "references/frame-quality-audit.md",
+            "references/layered-psd-export.md",
+            "references/pixelation-params.md",
+            "references/placeholder-art-audit.md",
+            "references/psd-layer-slicing.md",
+            "references/sprite-source-ledger.md",
+            "references/unity-playtest-e2e.md",
+            "references/user-canvas-scale-and-slicing.md",
+            "scripts/fit_heads.py",
+            "scripts/pixpipe.py",
+            "scripts/slice_by_action.py",
+            "scripts/slice_psd.py",
+            "scripts/slice_user_canvas.py",
+            "templates/designer-agent-AGENTS.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:geo-blocked-large-install",
+      "changes": {
+        "version": {
+          "before": "git:61c50955",
+          "after": "git:f2dd95eb"
+        },
+        "files": {
+          "before": [
+            "scripts/resilient_download.py"
+          ],
+          "after": [
+            "scripts/parallel_range_download.py",
+            "scripts/resilient_download.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:long-running-agent-supervision",
+      "changes": {
+        "version": {
+          "before": "git:0166f09e",
+          "after": "git:1a0fc124"
+        },
+        "files": {
+          "before": [
+            "references/agent-stall-and-rescue.md",
+            "references/bridge-watchdog.md",
+            "references/connection-wedge-vs-slow-turn.md",
+            "references/delegate-status-and-material-audit.md",
+            "references/dispatch-channel-wedged.md",
+            "references/dsh-queue-status-and-verification.md",
+            "references/event-driven-supervision.md",
+            "references/ob-platform-submission.md",
+            "references/superagent-design-notes.md",
+            "references/superagent-overnight-watch.md",
+            "scripts/contactor_watch.py",
+            "scripts/cron_task_watch.py",
+            "scripts/headless_oneshot.sh",
+            "scripts/verify_deliverables.py"
+          ],
+          "after": [
+            "references/agent-dead-vs-busy.md",
+            "references/agent-model-and-credentials-switch.md",
+            "references/agent-stall-and-rescue.md",
+            "references/bridge-watchdog.md",
+            "references/connection-wedge-vs-slow-turn.md",
+            "references/delegate-status-and-material-audit.md",
+            "references/dispatch-channel-wedged.md",
+            "references/dsh-queue-status-and-verification.md",
+            "references/event-driven-supervision.md",
+            "references/ob-platform-submission.md",
+            "references/superagent-design-notes.md",
+            "references/superagent-overnight-watch.md",
+            "scripts/contactor_watch.py",
+            "scripts/cron_task_watch.py",
+            "scripts/headless_oneshot.sh",
+            "scripts/verify_deliverables.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:multi-agent-decomposition",
+      "changes": {
+        "version": {
+          "before": "git:021e64c0",
+          "after": "git:a968fa5e"
+        }
+      }
+    },
+    {
+      "id": "skill:paper-code-reproduction",
+      "changes": {
+        "version": {
+          "before": "git:7473b0ec",
+          "after": "git:f14c57bc"
+        }
+      }
+    },
+    {
+      "id": "skill:parallel-project-status-review",
+      "changes": {
+        "version": {
+          "before": "git:5724fccc",
+          "after": "git:edd4f9ab"
+        }
+      }
+    },
+    {
+      "id": "skill:parallel-work-triage",
+      "changes": {
+        "version": {
+          "before": "git:020201c1",
+          "after": "git:e9a37da2"
+        }
+      }
+    },
+    {
+      "id": "skill:recurring-digest-cron",
+      "changes": {
+        "version": {
+          "before": "git:6ff317c3",
+          "after": "git:c3afb4f0"
+        },
+        "tools": {
+          "before": [
+            "safe.directory",
+            "conversation.queued_events.append"
+          ],
+          "after": [
+            "safe.directory",
+            "runpy.run_path"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:remote-job-over-ssh",
+      "changes": {
+        "version": {
+          "before": "git:f6ef5edd",
+          "after": "git:adca5c8a"
+        }
+      }
+    },
+    {
+      "id": "skill:spec-driven-docs",
+      "changes": {
+        "version": {
+          "before": "git:8ee72e39",
+          "after": "git:00b96a47"
+        },
+        "files": {
+          "before": [
+            "references/ci-advisory-review.md",
+            "references/migration-loss-check.md"
+          ],
+          "after": [
+            "references/ci-advisory-review.md",
+            "references/migration-loss-check.md",
+            "scripts/spec_adherence.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:sprite-canvas-pack",
+      "changes": {
+        "version": {
+          "before": "git:1901b12a",
+          "after": "git:d6f56ef4"
+        },
+        "tools": {
+          "before": [],
+          "after": [
+            "head.transform.position",
+            "np.asarray"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:sprite-sheet-production",
+      "changes": {
+        "version": {
+          "before": "git:f10ec177",
+          "after": "git:3f0b7ca2"
+        },
+        "files": {
+          "before": [
+            "references/pixelation.md",
+            "references/psd-slice-and-export.md"
+          ],
+          "after": [
+            "references/ai-sequence-generation.md",
+            "references/blender-headless-render.md",
+            "references/boss-bezier-runtime.md",
+            "references/frame-interpolation.md",
+            "references/pixelation.md",
+            "references/playtest-baseline.md",
+            "references/procedural-art-sources.md",
+            "references/psd-slice-and-export.md",
+            "references/screen-postprocess.md",
+            "references/sculta-3d-to-pixel.md",
+            "references/segmented-boss-assembly.md",
+            "scripts/reslice_psd.py"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:technical-claim-review",
+      "changes": {
+        "version": {
+          "before": "git:30ddfdcb",
+          "after": "git:66f2388d"
+        },
+        "files": {
+          "before": [
+            "references/agent-loop-rigidity-literature.md",
+            "references/circular-metrics.md",
+            "references/cross-domain-backend-architecture-review.md",
+            "references/decision-model-eval.md",
+            "references/decision-model-real-task-test.md",
+            "references/design-claim-literature-sweep.md",
+            "references/evidence-harness-discipline.md",
+            "references/external-baseline-ab-design.md",
+            "references/insample-vs-holdout-generalization.md",
+            "references/model-selection-benchmarks.md",
+            "references/multi-agent-debate-and-llm-judge.md",
+            "references/multi-source-conclusion-discipline.md",
+            "references/oracle-ceiling-and-sign-flip.md",
+            "references/secondhand-paper-review.md",
+            "references/single-sample-attribution-trap.md",
+            "references/turning-reading-into-priors.md",
+            "references/version-regression-attribution.md",
+            "references/worked-examples.md"
+          ],
+          "after": [
+            "references/agent-loop-rigidity-literature.md",
+            "references/architecture-review-to-tickets.md",
+            "references/circular-metrics.md",
+            "references/cross-domain-backend-architecture-review.md",
+            "references/decision-model-eval.md",
+            "references/decision-model-real-task-test.md",
+            "references/design-claim-literature-sweep.md",
+            "references/evidence-harness-discipline.md",
+            "references/external-baseline-ab-design.md",
+            "references/insample-vs-holdout-generalization.md",
+            "references/model-selection-benchmarks.md",
+            "references/multi-agent-debate-and-llm-judge.md",
+            "references/multi-source-conclusion-discipline.md",
+            "references/oracle-ceiling-and-sign-flip.md",
+            "references/secondhand-paper-review.md",
+            "references/single-sample-attribution-trap.md",
+            "references/turning-reading-into-priors.md",
+            "references/version-regression-attribution.md",
+            "references/worked-examples.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:unity-editor-and-mcp",
+      "changes": {
+        "version": {
+          "before": "git:074a888e",
+          "after": "git:4abc02d6"
+        },
+        "files": {
+          "before": [
+            "references/headless-asset-smoke-and-runtime-bootstrap.md",
+            "references/offline-csharp-compile-check.md",
+            "references/realtime-mask-physics-container.md",
+            "references/realtime-mask-sidecar-ops.md",
+            "references/ship-large-binary-to-teammates.md",
+            "references/sprite-animation-and-pixel-art.md",
+            "references/tileset-autotile.md",
+            "references/unity-batchmode-scene-build-and-selftest.md",
+            "references/unity-china-install.md",
+            "references/unity-mcp-dsh.md",
+            "references/unity-runtime-render-verification.md",
+            "references/unity-team-repo-scaffold.md",
+            "references/unity-versions-and-urls.md",
+            "references/unity6-install-and-mcp-recipes.md",
+            "references/vendoring-unity-packages.md",
+            "templates/unity-mcp.cordis.patch.yml"
+          ],
+          "after": [
+            "references/community-3d-assets.md",
+            "references/contactor-queue-backlog.md",
+            "references/e2e-playtest-recording.md",
+            "references/frame-interpolation-limits.md",
+            "references/headless-asset-smoke-and-runtime-bootstrap.md",
+            "references/offline-csharp-compile-check.md",
+            "references/pixel-game-visual-integration.md",
+            "references/pixel-postprocess-soft-snap.md",
+            "references/psd-to-sprite-strips.md",
+            "references/realtime-mask-physics-container.md",
+            "references/realtime-mask-sidecar-ops.md",
+            "references/ship-large-binary-to-teammates.md",
+            "references/sprite-animation-and-pixel-art.md",
+            "references/tileset-autotile.md",
+            "references/unity-batchmode-scene-build-and-selftest.md",
+            "references/unity-china-install.md",
+            "references/unity-mcp-dsh.md",
+            "references/unity-runtime-render-verification.md",
+            "references/unity-team-repo-scaffold.md",
+            "references/unity-ui-prefab-and-pixel-font.md",
+            "references/unity-versions-and-urls.md",
+            "references/unity6-install-and-mcp-recipes.md",
+            "references/vendoring-unity-packages.md",
+            "templates/unity-mcp.cordis.patch.yml"
+          ]
+        },
+        "tools": {
+          "before": [
+            "relay_win.exe",
+            "com.unity.ai.assistant"
+          ],
+          "after": [
+            "relay_win.exe",
+            "com.coplaydev.unity"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:video-clip-assembly",
+      "changes": {
+        "version": {
+          "before": "git:a9cb2771",
+          "after": "git:f26fc0b7"
+        },
+        "files": {
+          "before": [],
+          "after": [
+            "references/still-frame-reel.md"
+          ]
+        }
+      }
+    },
+    {
+      "id": "skill:windows-admin-automation",
+      "changes": {
+        "version": {
+          "before": "git:9ace2422",
+          "after": "git:1663d4ff"
+        }
+      }
+    },
+    {
+      "id": "skill:windows-system-maintenance",
+      "changes": {
+        "version": {
+          "before": "git:175e9315",
+          "after": "git:b9f82c7c"
+        }
+      }
+    }
+  ],
+  "tool_signature_changed": [],
+  "body_digest_changed": [],
+  "body_digest_unavailable": [],
+  "conflicts": [],
+  "duplicate_ids": {
+    "published": [],
+    "candidate": []
+  },
+  "actionable": true
+}

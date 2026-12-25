@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "clickhouse-io-affaan-m-everything-claude-cod",
+  "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.",
+  "repo": "affaan-m/everything-claude-code",
+  "path": "skills/clickhouse-io/SKILL.md",
+  "branch": "main",
+  "category": "testing",
+  "tags": [],
+  "author": "affaan-m",
+  "license": "MIT",
+  "stars": 24605,
+  "source": "github.com/affaan-m/everything-claude-code",
+  "source_url": "https://github.com/affaan-m/everything-claude-code/blob/main/skills/clickhouse-io/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

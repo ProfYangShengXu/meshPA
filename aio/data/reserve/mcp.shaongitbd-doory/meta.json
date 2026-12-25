@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "shaongitbd/doory",
+  "title": "",
+  "version": "",
+  "description": "Open source canva alternative",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/shaongitbd/doory",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-06T12:40:26Z",
+  "updated_at": "2026-12-06T12:40:26Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3209,
+  "stars_source": "github",
+  "github_repo": "shaongitbd/doory"
+}

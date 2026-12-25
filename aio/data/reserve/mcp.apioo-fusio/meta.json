@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "apioo/fusio",
+  "title": "",
+  "version": "",
+  "description": "Self-Hosted API Management for Builders",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/apioo/fusio",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-12T20:31:28Z",
+  "updated_at": "2026-12-12T20:31:28Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2133,
+  "stars_source": "github",
+  "github_repo": "apioo/fusio"
+}

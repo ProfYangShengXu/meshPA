@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "mcp-router/mcp-router",
+  "title": "",
+  "version": "",
+  "description": "MCP Router — development, support and security updates ended 2026-09-18. Historical source and final release for existing users.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/mcp-router/mcp-router",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-09-18T13:50:23Z",
+  "updated_at": "2026-09-18T13:50:23Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2124,
+  "stars_source": "github",
+  "github_repo": "mcp-router/mcp-router"
+}

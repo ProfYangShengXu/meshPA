@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "exa-labs/exa-mcp-server",
+  "title": "",
+  "version": "",
+  "description": "Exa MCP for web search and web crawling!",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/exa-labs/exa-mcp-server",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T04:53:52Z",
+  "updated_at": "2026-12-13T04:53:52Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5333,
+  "stars_source": "github",
+  "github_repo": "exa-labs/exa-mcp-server"
+}

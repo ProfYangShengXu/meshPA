@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "ccfos/nightingale",
+  "title": "",
+  "version": "",
+  "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/ccfos/nightingale",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T02:02:02Z",
+  "updated_at": "2026-12-13T02:02:02Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 13580,
+  "stars_source": "github",
+  "github_repo": "ccfos/nightingale"
+}

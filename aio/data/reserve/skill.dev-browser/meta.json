@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "dev-browser",
+  "description": "Browser automation with persistent page state. Use when users ask to navigate websites, fill forms, take screenshots, extract web data, test web apps, or automate browser workflows. Trigger phrases in",
+  "repo": "SawyerHood/dev-browser",
+  "path": "skills/dev-browser",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "dev",
+    "browser"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1450,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/SawyerHood/dev-browser/blob/main/skills/dev-browser",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

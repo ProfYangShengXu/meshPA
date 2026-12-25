@@ -1,0 +1,29 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.kajisho5/ffmpeg-skill",
+  "title": "ffmpeg-skill",
+  "version": "3.10.0",
+  "description": "Local FFmpeg video and audio tools over stdio. Footage stays on this machine.",
+  "websiteUrl": "https://github.com/kajisho5/ffmpeg-skill",
+  "repository": {
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "source": "github",
+    "id": "1356077516"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ffmpeg-skill",
+      "version": "3.10.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-11-15T19:08:24.938394Z",
+  "updated_at": "2026-12-12T12:51:23Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 16606,
+  "stars_source": "github",
+  "github_repo": "kajisho5/ffmpeg-skill"
+}

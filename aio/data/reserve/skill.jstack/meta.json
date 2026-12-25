@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "jstack",
+  "description": "You are analyzing a Java thread dump to identify deadlocks, performance issues, and thread contention.",
+  "repo": "xtdb/xtdb",
+  "path": ".claude/skills/jstack/skill.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 2904,
+  "source": "github.com/xtdb/xtdb",
+  "source_url": "https://github.com/xtdb/xtdb/blob/main/.claude/skills/jstack/skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

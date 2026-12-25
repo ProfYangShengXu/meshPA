@@ -1,0 +1,68 @@
+# §18.2 的对象表：Provider / CapabilityProfile / AgentDefinition / 最小默认集。
+#
+# 不新增第二套词表：
+#   * capability_id / base_capabilities / minimal_default 都引用
+#     capabilities.toml 里已有的能力 id；
+#   * provider_id 复用 catalog.jsonl 里已有的 skill: / tool: id，
+#     不为 MCP Server 另造前缀；
+#   * health = unknown 表示「未验证」，不是 ready，也不是 promoted。
+#
+# 这份表只被能力管理模块读取；不给出它时，网关的 search / call 行为与旧版一致。
+
+[policy]
+# 未绑定请求只能使用这一份最小默认集；它可以被原样列出。
+minimal_default = ["repo.edit-tests"]
+
+[[provider]]
+provider_id = "skill:dsh-harness-tuning"
+capability_id = "repo.edit-tests"
+adapter = "skill_dir"
+host = "local"
+contract_version = "1.0"
+data_scope = "local-only"
+health = "unknown"
+valid_until = 0.0
+
+[[provider]]
+provider_id = "mcp:pocketnode-semantic"
+capability_id = "phone.ui.send"
+adapter = "mcp_stdio"
+host = "local"
+contract_version = "1.0"
+data_scope = "device"
+health = "unknown"
+valid_until = 0.0
+
+# §18.1 管理层的角色配置：superagent 按节点选 profile。
+[[agent]]
+agent_id = "review-agent"
+runtime = "dsh"
+model_policy = "review-default"
+instructions_ref = "review.md"
+default_profile = "code-review"
+memory_scope = "project-readonly"
+
+[[agent]]
+agent_id = "coding-agent"
+runtime = "dsh"
+model_policy = "code-default"
+instructions_ref = "code.md"
+default_profile = "coding"
+memory_scope = "project-readwrite"
+
+# §18.2 有版本的模板：改任何字段都必须升 revision。
+[[profile]]
+profile_id = "code-review"
+revision = 1
+base_capabilities = ["repo.edit-tests"]
+discovery_collections = ["pdf"]
+provider_policy = "local-only"
+default_budget_micros = 1000
+
+[[profile]]
+profile_id = "coding"
+revision = 1
+base_capabilities = ["repo.edit-tests", "phone.ui.send"]
+discovery_collections = ["code-review"]
+provider_policy = "any"
+default_budget_micros = 5000

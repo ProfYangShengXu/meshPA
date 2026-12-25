@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "fetch-unresolved-comments",
+  "description": "Fetch unresolved PR review comments using GitHub GraphQL API, filtering out resolved and outdated feedback.",
+  "repo": "mlflow/mlflow",
+  "path": ".claude/skills/fetch-unresolved-comments",
+  "branch": "master",
+  "category": "development",
+  "tags": [
+    "fetch",
+    "unresolved",
+    "comments"
+  ],
+  "author": "mlflow",
+  "license": "Apache-2.0",
+  "stars": 23068,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/mlflow/mlflow/blob/master/.claude/skills/fetch-unresolved-comments/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

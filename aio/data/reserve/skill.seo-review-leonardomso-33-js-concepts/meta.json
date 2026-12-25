@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "seo-review-leonardomso-33-js-concepts",
+  "description": "Perform a focused SEO audit on JavaScript concept pages to maximize search visibility, featured snippet optimization, and ranking potential",
+  "repo": "leonardomso/33-js-concepts",
+  "path": ".claude/skills/seo-review/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "leonardomso",
+  "license": "MIT",
+  "stars": 66182,
+  "source": "github.com/leonardomso/33-js-concepts",
+  "source_url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/seo-review/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "confidence-check",
+  "description": "Pre-implementation confidence assessment (≥90% required). Use before starting any implementation to verify readiness with duplicate check, architecture compliance, official docs verification, OSS refe",
+  "repo": "SuperClaude-Org/SuperClaude_Framework",
+  "path": ".claude/skills/confidence-check/SKILL.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "SuperClaude-Org",
+  "license": "MIT",
+  "stars": 20414,
+  "source": "github.com/SuperClaude-Org/SuperClaude_Framework",
+  "source_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/main/.claude/skills/confidence-check/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

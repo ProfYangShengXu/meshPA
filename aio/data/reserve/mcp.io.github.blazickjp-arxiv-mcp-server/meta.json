@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.blazickjp/arxiv-mcp-server",
+  "title": "",
+  "version": "0.8.2",
+  "description": "Search arXiv papers, download full text, semantic search, citation graphs, and alerts via MCP.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/blazickjp/arxiv-mcp-server",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "arxiv-mcp-server",
+      "version": "0.8.2",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-10-08T13:09:35.421603Z",
+  "updated_at": "2026-12-11T23:48:47Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3340,
+  "stars_source": "github",
+  "github_repo": "blazickjp/arxiv-mcp-server"
+}

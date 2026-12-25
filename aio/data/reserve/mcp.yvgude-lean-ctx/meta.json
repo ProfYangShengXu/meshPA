@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "yvgude/lean-ctx",
+  "title": "",
+  "version": "",
+  "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/yvgude/lean-ctx",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T10:08:14Z",
+  "updated_at": "2026-12-14T10:08:14Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3987,
+  "stars_source": "github",
+  "github_repo": "yvgude/lean-ctx"
+}

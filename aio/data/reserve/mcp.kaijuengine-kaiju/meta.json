@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "KaijuEngine/kaiju",
+  "title": "",
+  "version": "",
+  "description": "Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/KaijuEngine/kaiju",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T08:16:55Z",
+  "updated_at": "2026-12-14T08:16:55Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4770,
+  "stars_source": "github",
+  "github_repo": "KaijuEngine/kaiju"
+}

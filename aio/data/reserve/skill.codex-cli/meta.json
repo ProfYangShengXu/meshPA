@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "codex-cli",
+  "description": "Orchestrate OpenAI Codex CLI for parallel task execution. As orchestrator, analyze tasks, inject context, manage sessions, and coordinate parallel instances. Use when delegating coding tasks to Codex ",
+  "repo": "kingkongshot/prompts",
+  "path": "skills/codex-cli",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "codex",
+    "cli"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 2303,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/kingkongshot/prompts/blob/main/skills/codex-cli",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "website-maintainer",
+  "description": "Use this skill when working on the Repomix documentation website in `website/` directory, including VitePress configuration, multi-language content, or translation workflows.",
+  "repo": "yamadashy/repomix",
+  "path": ".claude/skills/website-maintainer",
+  "branch": "main",
+  "category": "documents",
+  "tags": [
+    "website",
+    "maintainer"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 20912,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/website-maintainer",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

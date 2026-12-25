@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "update-docs-vercel-next-js",
+  "description": "This skill should be used when the user asks to \"update documentation for my changes\", \"check docs for this PR\", \"what docs need updating\", \"sync docs with code\", \"scaffold docs for this feature\", \"do",
+  "repo": "vercel/next.js",
+  "path": ".claude/skills/update-docs/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 137316,
+  "source": "github.com/vercel/next.js",
+  "source_url": "https://github.com/vercel/next.js/blob/main/.claude/skills/update-docs/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

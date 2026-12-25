@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "code-quality-tursodatabase-turso",
+  "description": "General Correctness rules, Rust patterns, comments, avoiding over-engineering. When writing code always take these into account",
+  "repo": "tursodatabase/turso",
+  "path": ".claude/skills/code-quality/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "tursodatabase",
+  "license": "MIT",
+  "stars": 16753,
+  "source": "github.com/tursodatabase/turso",
+  "source_url": "https://github.com/tursodatabase/turso/blob/main/.claude/skills/code-quality/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

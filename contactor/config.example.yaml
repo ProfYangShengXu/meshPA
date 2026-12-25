@@ -1,0 +1,110 @@
+# contactor 配置示例
+#   cp config.example.yaml config.yaml   然后改成本机的真实路径
+#
+# ★ 唯一允许出现 agent 名字字面量的地方。
+#   其它所有文件都不该知道 "dsh" 或 "hermes" 是谁。
+
+bind_host: 127.0.0.1        # 只回环。别改成 0.0.0.0 —— 本项目没有鉴权
+bind_port: 8791
+self_name: contactor
+
+# 委托链深度上限（回环防护的第二道防线）
+max_delegation_depth: 3
+
+# 从被驱动进程的 stdout 里连续读到多少行非协议内容就熔断该任务
+acp_noise_limit: 50
+
+agents:
+
+  # ── 会讲 ACP 的 agent：一个 backend 类覆盖全部 ───────────────
+  dsh:
+    kind: acp
+    description: "DeepSeek Harness：能读写本仓库代码、跑测试、在沙箱内执行命令"
+    # ⚠️ skills 是【业务能力】，不是函数名。
+    #    写成 "委托给 dsh" 这种名字粒度，编排器就无法判断"适不适合接这个活"
+    #    （见 lec14 教案 5.3）。要写"它能替你干什么"。
+    skills:
+      - id: code-edit
+        name: 仓库内改代码
+        description: 读写指定仓库的文件，改完跑它自己的测试
+        tags: [coding]
+        examples:
+          - "把这个模块从 A 框架迁到 B"
+          - "修这个 failing test"
+      - id: sandbox-run
+        name: 沙箱内执行命令
+        description: 在工作区里跑命令和脚本；越出工作区写文件会要放行
+        tags: [shell]
+    command: ["wsl", "-d", "Ubuntu", "-u", "root", "--", "bash", "-lc",
+              "cd /root/code/<你的 dsh 仓库> && exec pnpm dsh --profile acp"]
+    # ⚠️ workspace 必须是【被包装 agent 所在操作系统】的路径。
+    #    dsh 跑在 WSL 里 → 给 Linux 路径；给 Windows 路径会得到
+    #    -32602 "cwd must be an absolute path"
+    workspace: "/root/code/<你的 dsh 仓库>"
+
+  hermes:
+    kind: acp
+    description: "Hermes Agent：带工具、记忆、技能库的通用助手"
+    skills:
+      - id: general-assistant
+        name: 通用任务
+        description: 查资料、写文件、调它的工具和记忆
+        tags: [general]
+        examples: ["总结这几份文档", "查一下我上次说的那个配置放哪了"]
+    command: ["C:\\\\path\\\\to\\\\hermes-agent\\\\.venv\\\\Scripts\\\\python.exe",
+              "-m", "acp_adapter.entry"]
+    cwd: "C:\\\\path\\\\to\\\\hermes-agent"
+    workspace: "C:\\\\Users\\\\you"
+
+  # ── 同一个 ACP，但跑在 HTTP/SSE 上 ─────────────────────────
+  #     适用：服务端不是"被 spawn 的子进程"，而是已经起来的一个 HTTP 服务，
+  #     比如 WorkBuddy 的 `codebuddy --serve`。
+  #
+  #     起法（Windows，装 WorkBuddy 的机器上）：
+  #       CODEBUDDY_FORCE_LITE_WB_BUNDLE=1 \
+  #         node "<WorkBuddy 安装目录>/resources/app.asar.unpacked/cli/bin/codebuddy" \
+  #         --serve --port 18812 --auth none
+  #     然后 `curl -H "Authorization: Bearer <它打印的密码>" http://127.0.0.1:18812/health`
+  #     应当回 {"status":"UP"}。
+  workbuddy:
+    kind: acp_http
+    description: "WorkBuddy（本机 codebuddy --serve）：能读写本机文件、跑命令的通用编码 agent"
+    endpoint: "http://127.0.0.1:18812"
+    # ⚠️ 回环地址可省（实测服务端对 127.0.0.1 放行鉴权）；非回环必须填。
+    # auth_token: "<--serve 打印的密码>"
+    # ⚠️ 无人桥【必须】设权限模式：不设就是"每次都问"，而这头没有交互客户端，
+    #    任务会永久停在 working。取值：
+    #      acceptEdits        只自动放行文件编辑（最小授权，推荐）
+    #      bypassPermissions  跳过全部权限询问（危险，只在隔离环境里用）
+    #      dontAsk            不问；预批准与只读动作照跑，其余直接拒
+    #      plan               只分析不改文件
+    mode: acceptEdits
+    # ⚠️ workspace 是【对面那台机器上】的绝对路径。本机直连就是本机路径。
+    workspace: "C:\\Users\\you"
+    skills:
+      - id: code-edit
+        name: 仓库内改代码
+        description: 读写本机仓库的文件，改完跑它自己的检查
+        tags: [coding]
+        examples:
+          - "给这个函数补上参数校验"
+          - "找一下这个报错是哪儿抛的"
+      - id: local-ops
+        name: 本机文件与命令
+        description: 在本机工作区里读写文件、执行命令
+        tags: [shell, files]
+
+  # ── 不会讲 ACP 的 agent：兜底路径（二等公民）──────────────────
+  hermes_cli:
+    kind: subprocess_cli
+    description: "同一个 Hermes 的一次性命令行调用（无流式 / 无中断 / 无会话复用）"
+    skills:
+      - id: one-shot-answer
+        name: 一次性问答
+        description: 给一段 prompt，拿一段回答。不能中途放行、不能多轮
+        tags: [one-shot]
+    command: ["C:\\\\path\\\\to\\\\hermes-agent\\\\.venv\\\\Scripts\\\\hermes.exe"]
+    prompt_via: arg                    # stdin（默认）或 arg
+    prompt_flag: ["-z"]                # arg 模式：插在 prompt 前面的固定参数
+    cwd: "C:\\\\Users\\\\you"
+    timeout_s: 300

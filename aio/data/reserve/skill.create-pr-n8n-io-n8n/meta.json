@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "create-pr-n8n-io-n8n",
+  "description": "Creates GitHub pull requests with properly formatted titles that pass the check-pr-title CI validation. Use when creating PRs, submitting changes for review, or when the user says /pr or asks to creat",
+  "repo": "n8n-io/n8n",
+  "path": ".claude/skills/create-pr/SKILL.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 170998,
+  "source": "github.com/n8n-io/n8n",
+  "source_url": "https://github.com/n8n-io/n8n/blob/main/.claude/skills/create-pr/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

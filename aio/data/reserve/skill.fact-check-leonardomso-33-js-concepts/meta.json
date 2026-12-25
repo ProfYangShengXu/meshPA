@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "fact-check-leonardomso-33-js-concepts",
+  "description": "Verify technical accuracy of JavaScript concept pages by checking code examples, MDN/ECMAScript compliance, and external resources to prevent misinformation",
+  "repo": "leonardomso/33-js-concepts",
+  "path": ".claude/skills/fact-check/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "leonardomso",
+  "license": "MIT",
+  "stars": 66182,
+  "source": "github.com/leonardomso/33-js-concepts",
+  "source_url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/fact-check/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

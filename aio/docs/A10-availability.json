@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-13T15:21:18Z",
+  "host": "朝天椒不吃辣",
+  "ttl_seconds": 86400,
+  "probe_seconds": 16.464,
+  "distribution": {
+    "ready": 4,
+    "unknown": 0,
+    "degraded": 0,
+    "unavailable": 11,
+    "disabled": 0
+  },
+  "entries": {
+    "tool:asr.transcribe": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.media_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:01Z",
+      "host": "朝天椒不吃辣",
+      "name": "asr.transcribe"
+    },
+    "tool:csv.write": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.data_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:01Z",
+      "host": "朝天椒不吃辣",
+      "name": "csv.write"
+    },
+    "tool:demo.echo": {
+      "availability": "ready",
+      "probe": "stdio.handshake",
+      "reason": "initialize + tools/list 成功，含 'echo'",
+      "checked_at": "2026-12-13T15:21:09Z",
+      "host": "朝天椒不吃辣",
+      "name": "demo.echo"
+    },
+    "tool:demo.word_count": {
+      "availability": "ready",
+      "probe": "stdio.handshake",
+      "reason": "initialize + tools/list 成功，含 'word_count'",
+      "checked_at": "2026-12-13T15:21:12Z",
+      "host": "朝天椒不吃辣",
+      "name": "demo.word_count"
+    },
+    "tool:echo": {
+      "availability": "ready",
+      "probe": "cli.resolve",
+      "reason": "可执行文件可解析：C:\\Users\\45140\\AppData\\Local\\Programs\\Python\\Python312\\python.exe（只验证存在，未验证具体子命令参数）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "echo"
+    },
+    "tool:file.read": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.fs_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "file.read"
+    },
+    "tool:git.diff": {
+      "availability": "ready",
+      "probe": "cli.resolve",
+      "reason": "可执行文件可解析：C:\\Program Files\\Git\\cmd\\git.EXE（只验证存在，未验证具体子命令参数）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "git.diff"
+    },
+    "tool:image.ocr": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.vision_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "image.ocr"
+    },
+    "tool:pdf.pages.split": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.pdf_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.pages.split"
+    },
+    "tool:pdf.tables.extract": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.pdf_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.tables.extract"
+    },
+    "tool:pdf.text.extract": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.pdf_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "pdf.text.extract"
+    },
+    "tool:shell.run": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.shell_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "shell.run"
+    },
+    "tool:task.extract": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.nlp_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:13Z",
+      "host": "朝天椒不吃辣",
+      "name": "task.extract"
+    },
+    "tool:web.fetch": {
+      "availability": "unavailable",
+      "probe": "http.handshake",
+      "reason": "连接失败：ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ConnectError: All connection attempts failed",
+      "checked_at": "2026-12-13T15:21:18Z",
+      "host": "朝天椒不吃辣",
+      "name": "web.fetch"
+    },
+    "tool:xlsx.read": {
+      "availability": "unavailable",
+      "probe": "stdio.module",
+      "reason": "服务模块不存在或不可导入：servers.data_server（cwd=C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp）",
+      "checked_at": "2026-12-13T15:21:18Z",
+      "host": "朝天椒不吃辣",
+      "name": "xlsx.read"
+    }
+  }
+}

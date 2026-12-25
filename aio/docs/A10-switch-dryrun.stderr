@@ -1,0 +1,1 @@
+switch: dry-run，未改动 catalog（加 --apply 才执行）

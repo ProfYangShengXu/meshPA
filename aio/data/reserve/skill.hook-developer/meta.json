@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "hook-developer",
+  "description": "Complete Claude Code hooks reference - input/output schemas, registration, testing patterns",
+  "repo": "parcadei/Continuous-Claude-v2",
+  "path": ".claude/skills/hook-developer",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "hook",
+    "developer"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1318,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/parcadei/Continuous-Claude-v2/blob/main/.claude/skills/hook-developer",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

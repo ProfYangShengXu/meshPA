@@ -1,0 +1,48 @@
+# 桥的本地调用方白名单（A15 · §4.4「执行边界」）
+#
+# 用法：
+#   contactor-gate --config callers.yaml            # 起前门（AF_UNIX → 现有 TCP 桥）
+#   contactor-gate --config callers.yaml --check    # 只校验配置并打印摘要
+#
+# 宿主那边把 endpoint 从 http://127.0.0.1:8791/ 换成 http+unix://…/bridge.sock
+# （superagent 的 ContactorExecutor 支持 `unix_socket`，见 xys-superagent 的
+#   docs/exec-boundary.zh-CN.md）。
+#
+# 判定顺序：uid → 进程名（comm 或 exe 的 basename，支持 glob）→ [token_env]。
+# 全中才放行；否则 403 + JSON-RPC -32003，**一个字节都不转给桥**（不建票）。
+# 这是**预先授权**，不是"每次调工具问人"。
+
+version: 1
+enforce: true                     # 只接受 true。没有这一行就不启动。
+                                  #   —— 安全开关不允许"忘了就全放行"。
+
+# 前门监听地址（AF_UNIX）。Linux/WSL：/run/contactor/bridge.sock
+# Windows：%LOCALAPPDATA%\contactor\bridge.sock（SO_PEERCRED 不可用时用 token，见下）
+socket: /run/contactor/bridge.sock
+socket_mode: 0o660                # 文件权限；能连上才有资格谈白名单
+
+upstream: 127.0.0.1:8791          # 现有桥的 TCP 地址（不前移它，只挡在它前面）
+audit: /var/log/contactor/callers.jsonl
+
+callers:
+  # ① 本机 dsh 宿主：以 root 或项目用户跑，进程名是 dsh（或其 node 壳）
+  - name: dsh-host
+    uid: [0, 1000]                # 以什么身份
+    process: ["dsh", "node"]      # 进程名；"dsh*" 这种 glob 也行
+    paths:                        # 它能被授权的可写根（交给执行端做只读根 + 可写 bind）
+      - /mnt/d/code/xys-superagent-prototype
+      - /mnt/c/Users/45140/OneDrive/Desktop/项目
+
+  # ② WorkBuddy：Windows 上 SO_PEERCRED 拿不到 pid，退回"进程名 + 共享 token"双因素
+  - name: workbuddy
+    uid: [1000]
+    process: ["WorkBuddy.exe"]
+    token_env: CONTACTOR_TOKEN_WORKBUDDY   # 值从环境读，绝不写在配置里
+    paths:
+      - /mnt/c/Users/45140/OneDrive/Desktop/项目
+
+# 反例（不要这么写）：
+#   enforce: false            → 启动即拒绝（PolicyError）
+#   callers: []               → 启动即拒绝；空名单不是"全放行"
+#   paths: [项目]             → 启动即拒绝；必须是绝对路径
+#   token_env 指向的环境变量没设 → 该条目拒绝（部署错误，不静默放行）

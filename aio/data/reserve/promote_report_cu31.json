@@ -1,0 +1,1195 @@
+{
+  "cu": "CU-31",
+  "reserve_total": 225,
+  "fetched_ok": 72,
+  "fetch_failed": 153,
+  "promoted_count": 70,
+  "promoted_ids": [
+    "skill:frontend-testing",
+    "skill:electron-chromium-upgrade",
+    "skill:clojure-review",
+    "skill:clojure-write",
+    "skill:typescript-review",
+    "skill:security-review",
+    "skill:neuropixels-analysis",
+    "skill:web-design-guidelines",
+    "skill:research-grants",
+    "skill:awesome-ai-agents-illacloud-illa-builder",
+    "skill:review",
+    "skill:applying-brand-guidelines",
+    "skill:frontend-patterns",
+    "skill:backend-patterns",
+    "skill:webapp-testing",
+    "skill:agent-builder",
+    "skill:scientific-slides",
+    "skill:latex-posters",
+    "skill:market-research-reports",
+    "skill:scientific-writing",
+    "skill:skill-creator",
+    "skill:sag",
+    "skill:tdd-workflow",
+    "skill:testing",
+    "skill:research-lookup",
+    "skill:clinical-decision-support",
+    "skill:summarize",
+    "skill:blogwatcher",
+    "skill:obsidian",
+    "skill:nano-pdf",
+    "skill:skill-creation-guide",
+    "skill:memory-systems",
+    "skill:archon",
+    "skill:slash-commands",
+    "skill:content-research-writer",
+    "skill:scientific-critical-thinking",
+    "skill:browser-use",
+    "skill:agent-browser",
+    "skill:tmux",
+    "skill:browser-automation",
+    "skill:baoyu-url-to-markdown",
+    "skill:baoyu-post-to-x",
+    "skill:web-browser",
+    "skill:ghidra",
+    "skill:clickhouse-io",
+    "skill:guide-yamadashy-repomix",
+    "skill:guide",
+    "skill:apple-reminders",
+    "skill:apple-notes",
+    "skill:buck2-rule-basics",
+    "skill:docetl",
+    "skill:use-facet-crates",
+    "skill:turborepo",
+    "skill:task-execution-engine",
+    "skill:mcp-builder",
+    "skill:peekaboo",
+    "skill:openhue",
+    "skill:ordercli",
+    "skill:setup-deps",
+    "skill:deploying-monitoring-stacks",
+    "skill:hosted-agents",
+    "skill:coding-agent",
+    "skill:context-compression",
+    "skill:patterns",
+    "skill:explore",
+    "skill:refactor",
+    "skill:limits-colimits",
+    "skill:agentic-workflow",
+    "skill:trace-claude-code",
+    "skill:debug-with-valgrind"
+  ],
+  "skipped_conflicts": [
+    {
+      "slug": "hypothesis-generation",
+      "reserve_id": "skill.hypothesis-generation",
+      "name": "hypothesis-generation",
+      "id": "skill:hypothesis-generation",
+      "reason": "与现有 catalog skill 撞名，跳过（不加后缀、不覆盖）",
+      "existing_status": "promoted",
+      "stars": 14334
+    },
+    {
+      "slug": "pdf",
+      "reserve_id": "skill.pdf",
+      "name": "pdf",
+      "id": "skill:pdf",
+      "reason": "未拉到正文（HTTP 404 Not Found），且 slug 与现有 catalog skill 撞名，跳过（不加后缀、不覆盖）",
+      "existing_status": "promoted",
+      "stars": 24530
+    },
+    {
+      "slug": "docx",
+      "reserve_id": "skill.docx",
+      "name": "docx",
+      "id": "skill:docx",
+      "reason": "未拉到正文（HTTP 404 Not Found），且 slug 与现有 catalog skill 撞名，跳过（不加后缀、不覆盖）",
+      "existing_status": "promoted",
+      "stars": 24530
+    },
+    {
+      "slug": "tmux",
+      "reserve_id": "skill.tmux",
+      "name": "tmux",
+      "id": "skill:tmux",
+      "reason": "与本次已转正条目撞名（重复 name），跳过（不加后缀、不覆盖）",
+      "conflicts_with": "tmux-clawdbot-clawdbot",
+      "stars": 512
+    }
+  ],
+  "failed_fetch": [
+    {
+      "slug": "create-pr-n8n-io-n8n",
+      "reserve_id": "skill.create-pr-n8n-io-n8n",
+      "url": "https://github.com/n8n-io/n8n/blob/main/.claude/skills/create-pr/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "update-docs-vercel-next-js",
+      "reserve_id": "skill.update-docs-vercel-next-js",
+      "url": "https://github.com/vercel/next.js/blob/main/.claude/skills/update-docs/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "docstring-pytorch-pytorch",
+      "reserve_id": "skill.docstring-pytorch-pytorch",
+      "url": "https://github.com/pytorch/pytorch/blob/main/.claude/skills/docstring/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "add-uint-support",
+      "reserve_id": "skill.add-uint-support",
+      "url": "https://github.com/pytorch/pytorch/blob/main/.claude/skills/add-uint-support/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-writer",
+      "reserve_id": "skill.skill-writer",
+      "url": "https://github.com/pytorch/pytorch/blob/main/.claude/skills/skill-writer/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "at-dispatch-v2",
+      "reserve_id": "skill.at-dispatch-v2",
+      "url": "https://github.com/pytorch/pytorch/blob/main/.claude/skills/at-dispatch-v2/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "home-assistant-integration-knowledge",
+      "reserve_id": "skill.home-assistant-integration-knowledge",
+      "url": "https://github.com/home-assistant/core/blob/main/.claude/skills/integrations/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "concept-workflow",
+      "reserve_id": "skill.concept-workflow",
+      "url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/concept-workflow/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "write-concept",
+      "reserve_id": "skill.write-concept",
+      "url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/write-concept/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "fact-check-leonardomso-33-js-concepts",
+      "reserve_id": "skill.fact-check-leonardomso-33-js-concepts",
+      "url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/fact-check/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "seo-review-leonardomso-33-js-concepts",
+      "reserve_id": "skill.seo-review-leonardomso-33-js-concepts",
+      "url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/seo-review/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "resource-curator",
+      "reserve_id": "skill.resource-curator",
+      "url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/resource-curator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "claude-opus-4-5-migration-anthropics-claude-code",
+      "reserve_id": "skill.claude-opus-4-5-migration-anthropics-claude-code",
+      "url": "https://github.com/anthropics/claude-code/blob/main/plugins/claude-opus-4-5-migration/skills/claude-opus-4-5-migration/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-creator",
+      "reserve_id": "skill.skill-creator",
+      "url": "https://github.com/openai/codex/blob/main/codex-rs/core/src/skills/assets/samples/skill-creator",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "frontend-design",
+      "reserve_id": "skill.frontend-design",
+      "url": "https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "unknown",
+      "reserve_id": "skill.unknown",
+      "url": "https://github.com/metabase/metabase/blob/master/.claude/skills/docs-review/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "typescript-write-metabase-metabase",
+      "reserve_id": "skill.typescript-write-metabase-metabase",
+      "url": "https://github.com/metabase/metabase/blob/main/.claude/skills/typescript-write/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "docs-write",
+      "reserve_id": "skill.docs-write",
+      "url": "https://github.com/metabase/metabase/blob/master/.claude/skills/docs-write/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "docs-review",
+      "reserve_id": "skill.docs-review",
+      "url": "https://github.com/metabase/metabase/blob/master/.claude/skills/docs-review/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "git-workflow",
+      "reserve_id": "skill.git-workflow",
+      "url": "https://github.com/agno-agi/agno/blob/main/cookbook/02_agents/skills/sample_skills/git-workflow/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "mcp-builder",
+      "reserve_id": "skill.mcp-builder",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "fetch-unresolved-comments",
+      "reserve_id": "skill.fetch-unresolved-comments",
+      "url": "https://github.com/mlflow/mlflow/blob/master/.claude/skills/fetch-unresolved-comments/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "reviewing-code-jlowin-fastmcp",
+      "reserve_id": "skill.reviewing-code-jlowin-fastmcp",
+      "url": "https://github.com/jlowin/fastmcp/blob/main/.claude/skills/code-review/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "lint-fixer",
+      "reserve_id": "skill.lint-fixer",
+      "url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/lint-fixer",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "confidence-check",
+      "reserve_id": "skill.confidence-check",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/main/.claude/skills/confidence-check/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "docs-sync",
+      "reserve_id": "skill.docs-sync",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/.codex/skills/docs-sync/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "code-quality-tursodatabase-turso",
+      "reserve_id": "skill.code-quality-tursodatabase-turso",
+      "url": "https://github.com/tursodatabase/turso/blob/main/.claude/skills/code-quality/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pr-workflow-esphome-esphome",
+      "reserve_id": "skill.pr-workflow-esphome-esphome",
+      "url": "https://github.com/esphome/esphome/blob/main/.claude/skills/pr-workflow/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pair-programming",
+      "reserve_id": "skill.pair-programming",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/pair-programming",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-code-review",
+      "reserve_id": "skill.github-code-review",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-code-review",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "reviewing-changes",
+      "reserve_id": "skill.reviewing-changes",
+      "url": "https://github.com/bitwarden/android/blob/main/development/reviewing-changes",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "digital-brain-muratcankoylan-agent-skills-fo",
+      "reserve_id": "skill.digital-brain-muratcankoylan-agent-skills-fo",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "evaluation-muratcankoylan-agent-skills-fo",
+      "reserve_id": "skill.evaluation-muratcankoylan-agent-skills-fo",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "git-epicenterhq-epicenter",
+      "reserve_id": "skill.git-epicenterhq-epicenter",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/git/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "styling",
+      "reserve_id": "skill.styling",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/styling/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "honesty",
+      "reserve_id": "skill.honesty",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/honesty/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "monorepo",
+      "reserve_id": "skill.monorepo",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/monorepo/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "positron-intake-rotation",
+      "reserve_id": "skill.positron-intake-rotation",
+      "url": "https://github.com/posit-dev/positron/blob/main/.claude/skills/positron-intake-rotation",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pr-code-review",
+      "reserve_id": "skill.pr-code-review",
+      "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/blob/main/.claude/skills/pr-code-review",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ui-component-doc",
+      "reserve_id": "skill.ui-component-doc",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/ui-component-doc/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "create-skill-file",
+      "reserve_id": "skill.create-skill-file",
+      "url": "https://github.com/labring/FastGPT/blob/main/.claude/skills/create-skill-file/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "design-principles-srbhr-resume-matcher",
+      "reserve_id": "skill.design-principles-srbhr-resume-matcher",
+      "url": "https://github.com/srbhr/Resume-Matcher/blob/main/.claude/skills/design-principles/skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "web-artifacts-builder",
+      "reserve_id": "skill.web-artifacts-builder",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "webapp-testing",
+      "reserve_id": "skill.webapp-testing",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ui-ux-pro-max-nextlevelbuilder-ui-ux-pro-max",
+      "reserve_id": "skill.ui-ux-pro-max-nextlevelbuilder-ui-ux-pro-max",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.opencode/skills/ui-ux-pro-max/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "g2-unit-testing-skills",
+      "reserve_id": "skill.g2-unit-testing-skills",
+      "url": "https://github.com/antvis/G2/blob/main/.claude/skills/g2-testing/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "g2-legend-expert",
+      "reserve_id": "skill.g2-legend-expert",
+      "url": "https://github.com/antvis/G2/blob/main/.claude/skills/g2-legend-expert/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "using-superpowers",
+      "reserve_id": "skill.using-superpowers",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/using-superpowers",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agent-builder",
+      "reserve_id": "skill.agent-builder",
+      "url": "https://github.com/shareAI-lab/learn-claude-code/blob/main/skills/agent-builder",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "xlsx-iofficeai-aionui",
+      "reserve_id": "skill.xlsx-iofficeai-aionui",
+      "url": "https://github.com/iOfficeAI/AionUi/blob/main/skills/xlsx/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pptx-iofficeai-aionui",
+      "reserve_id": "skill.pptx-iofficeai-aionui",
+      "url": "https://github.com/iOfficeAI/AionUi/blob/main/skills/pptx/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "tool-design-muratcankoylan-agent-skills-fo",
+      "reserve_id": "skill.tool-design-muratcankoylan-agent-skills-fo",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "resources-doc",
+      "reserve_id": "skill.resources-doc",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/resources-doc/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "book-doc",
+      "reserve_id": "skill.book-doc",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/book-doc/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "recipe",
+      "reserve_id": "skill.recipe",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/recipe/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "how-to",
+      "reserve_id": "skill.how-to",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/how-to/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "tutorial-medusajs-medusa",
+      "reserve_id": "skill.tutorial-medusajs-medusa",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/tutorial/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "api-ref-doc",
+      "reserve_id": "skill.api-ref-doc",
+      "url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/api-ref-doc/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pdf",
+      "reserve_id": "skill.pdf",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/pdf",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "internal-comms",
+      "reserve_id": "skill.internal-comms",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/internal-comms",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "docx",
+      "reserve_id": "skill.docx",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/docx",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "website-maintainer",
+      "reserve_id": "skill.website-maintainer",
+      "url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/website-maintainer",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "browser-extension-developer",
+      "reserve_id": "skill.browser-extension-developer",
+      "url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/browser-extension-developer",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "generate-sparkle-appcast-caldis-mos",
+      "reserve_id": "skill.generate-sparkle-appcast-caldis-mos",
+      "url": "https://github.com/Caldis/Mos/blob/main/.codex/skills/generate-sparkle-appcast/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "react-email",
+      "reserve_id": "skill.react-email",
+      "url": "https://github.com/resend/react-email/blob/main/skills/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "qiuzhi",
+      "reserve_id": "skill.qiuzhi",
+      "url": "https://github.com/itwanger/toBeBetterJavaer/blob/main/.claude/skills/qiuzhi/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "commands-udecode-plate",
+      "reserve_id": "skill.commands-udecode-plate",
+      "url": "https://github.com/udecode/plate/blob/main/.claude/commands/sync-testing-skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "g2-translation-guidelines",
+      "reserve_id": "skill.g2-translation-guidelines",
+      "url": "https://github.com/antvis/G2/blob/main/.claude/skills/g2-translation/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "doc-sync",
+      "reserve_id": "skill.doc-sync",
+      "url": "https://github.com/JetBrains/ideavim/blob/main/.claude/skills/doc-sync/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-creator-langgenius-dify",
+      "reserve_id": "skill.skill-creator-langgenius-dify",
+      "url": "https://github.com/langgenius/dify/blob/main/.agents/skills/skill-creator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-creator-tldraw-tldraw",
+      "reserve_id": "skill.skill-creator-tldraw-tldraw",
+      "url": "https://github.com/tldraw/tldraw/blob/main/.claude/skills/skill-creator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "planning-with-files-othmanadi-planning-with-files",
+      "reserve_id": "skill.planning-with-files-othmanadi-planning-with-files",
+      "url": "https://github.com/OthmanAdi/planning-with-files/blob/main/.codex/skills/planning-with-files/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-creator-iofficeai-aionui",
+      "reserve_id": "skill.skill-creator-iofficeai-aionui",
+      "url": "https://github.com/iOfficeAI/AionUi/blob/main/skills/skill-creator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "swarm-advanced",
+      "reserve_id": "skill.swarm-advanced",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/swarm-advanced",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "histolab",
+      "reserve_id": "skill.histolab",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/histolab/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "paper-2-web-k-dense-ai-claude-scientific-s",
+      "reserve_id": "skill.paper-2-web-k-dense-ai-claude-scientific-s",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/paper-2-web/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "denario",
+      "reserve_id": "skill.denario",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/denario/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "scientific-slides-k-dense-ai-claude-scientific-s",
+      "reserve_id": "skill.scientific-slides-k-dense-ai-claude-scientific-s",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/scientific-slides/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "context-hunter",
+      "reserve_id": "skill.context-hunter",
+      "url": "https://github.com/MrLesk/Backlog.md/blob/main/.codex/skills/context-hunter/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "research",
+      "reserve_id": "skill.research",
+      "url": "https://github.com/kingkongshot/prompts/blob/main/skills/research",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "codeagent",
+      "reserve_id": "skill.codeagent",
+      "url": "https://github.com/cexll/myclaude/blob/master/skills/codeagent",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "codex",
+      "reserve_id": "skill.codex",
+      "url": "https://github.com/cexll/myclaude/blob/master/skills/codex",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "math-to-manim",
+      "reserve_id": "skill.math-to-manim",
+      "url": "https://github.com/HarleyCoops/Math-To-Manim/blob/main/.claude/plugins/math-to-manim/skills/math-to-manim",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-creator-hashintel-hash",
+      "reserve_id": "skill.skill-creator-hashintel-hash",
+      "url": "https://github.com/hashintel/hash/blob/main/.claude/skills/skill-creator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "hook-developer",
+      "reserve_id": "skill.hook-developer",
+      "url": "https://github.com/parcadei/Continuous-Claude-v2/blob/main/.claude/skills/hook-developer",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "microsoft-code-reference",
+      "reserve_id": "skill.microsoft-code-reference",
+      "url": "https://github.com/MicrosoftDocs/mcp/blob/main/skills/microsoft-code-reference",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "create-skill",
+      "reserve_id": "skill.create-skill",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "dart-build",
+      "reserve_id": "skill.dart-build",
+      "url": "https://github.com/dartsim/dart/blob/main/.codex/skills/dart-build/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-workflow-automation",
+      "reserve_id": "skill.github-workflow-automation",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-workflow-automation",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-project-management",
+      "reserve_id": "skill.github-project-management",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-project-management",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "hooks-automation",
+      "reserve_id": "skill.hooks-automation",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/hooks-automation",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "flow-nexus-swarm",
+      "reserve_id": "skill.flow-nexus-swarm",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/flow-nexus-swarm",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agent-browser-baptistearno-typebot-io",
+      "reserve_id": "skill.agent-browser-baptistearno-typebot-io",
+      "url": "https://github.com/baptisteArno/typebot.io/blob/main/.agents/skills/agent-browser/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "browser-danielmiessler-personal-ai-inf",
+      "reserve_id": "skill.browser-danielmiessler-personal-ai-inf",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Releases/v2.3/.claude/skills/Browser/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "web-e2e",
+      "reserve_id": "skill.web-e2e",
+      "url": "https://github.com/Uniswap/interface/blob/main/.claude/skills/web-e2e",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "dev-browser",
+      "reserve_id": "skill.dev-browser",
+      "url": "https://github.com/SawyerHood/dev-browser/blob/main/skills/dev-browser",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "claude-docs-consultant",
+      "reserve_id": "skill.claude-docs-consultant",
+      "url": "https://github.com/centminmod/my-claude-code-setup",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "firecrawl-scrape",
+      "reserve_id": "skill.firecrawl-scrape",
+      "url": "https://github.com/parcadei/Continuous-Claude-v2/blob/main/.claude/skills/firecrawl-scrape",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "chrome-devtools",
+      "reserve_id": "skill.chrome-devtools",
+      "url": "https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/chrome-devtools",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "linear-todo-sync",
+      "reserve_id": "skill.linear-todo-sync",
+      "url": "https://github.com/qdhenry/Claude-Command-Suite/blob/main/design/linear-todo-sync",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "react-headless-dev",
+      "reserve_id": "skill.react-headless-dev",
+      "url": "https://github.com/daangn/seed-design",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "activitypub-testing",
+      "reserve_id": "skill.activitypub-testing",
+      "url": "https://github.com/Automattic/wordpress-activitypub",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "notebooklm",
+      "reserve_id": "skill.notebooklm",
+      "url": "https://github.com/PleasePrompto/notebooklm-skill/blob/main/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-assistant",
+      "reserve_id": "skill.github-assistant",
+      "url": "https://github.com/khaphanspace/gonhanh.org/blob/main/.claude/skills/github-assistant",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "imsg-clawdbot-clawdbot",
+      "reserve_id": "skill.imsg-clawdbot-clawdbot",
+      "url": "https://github.com/clawdbot/clawdbot/blob/main/skills/imsg/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "canvas",
+      "reserve_id": "skill.canvas",
+      "url": "https://github.com/clawdbot/clawdbot/blob/main/skills/canvas/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "material-component-doc",
+      "reserve_id": "skill.material-component-doc",
+      "url": "https://github.com/bytedance/flowgram.ai/blob/main/data/material-component-doc",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "benchmark-kernel",
+      "reserve_id": "skill.benchmark-kernel",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "antv-l7",
+      "reserve_id": "skill.antv-l7",
+      "url": "https://github.com/antvis/L7/blob/main/skills/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-issues",
+      "reserve_id": "skill.github-issues",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/github-issues/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "positron-notebooks",
+      "reserve_id": "skill.positron-notebooks",
+      "url": "https://github.com/posit-dev/positron/blob/main/data/positron-notebooks",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "positron-issue-creator",
+      "reserve_id": "skill.positron-issue-creator",
+      "url": "https://github.com/posit-dev/positron/blob/main/data/positron-issue-creator",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ciso-assistant-bootstrap",
+      "reserve_id": "skill.ciso-assistant-bootstrap",
+      "url": "https://github.com/intuitem/ciso-assistant-community",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "system-prompts",
+      "reserve_id": "skill.system-prompts",
+      "url": "https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/agent-prompt-remember-skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "jstack",
+      "reserve_id": "skill.jstack",
+      "url": "https://github.com/xtdb/xtdb/blob/main/.claude/skills/jstack/skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ispc-lit-tests",
+      "reserve_id": "skill.ispc-lit-tests",
+      "url": "https://github.com/ispc/ispc/blob/main/data/ispc-lit-tests",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "prepare-changelog",
+      "reserve_id": "skill.prepare-changelog",
+      "url": "https://github.com/nextest-rs/nextest/blob/main/data/prepare-changelog",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "writing-registry-meta",
+      "reserve_id": "skill.writing-registry-meta",
+      "url": "https://github.com/siriwatknp/mui-treasury/blob/main/data/writing-registry-meta",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "using-base-ui-with-material-ui",
+      "reserve_id": "skill.using-base-ui-with-material-ui",
+      "url": "https://github.com/siriwatknp/mui-treasury/blob/main/data/using-base-ui-with-material-ui",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "codex-cli",
+      "reserve_id": "skill.codex-cli",
+      "url": "https://github.com/kingkongshot/prompts/blob/main/skills/codex-cli",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "reproduce-reduce-regress",
+      "reserve_id": "skill.reproduce-reduce-regress",
+      "url": "https://github.com/facet-rs/facet",
+      "http_status": null,
+      "reason": "invalid_url: 不是 GitHub blob 链接，未猜路径"
+    },
+    {
+      "slug": "skill-creator-prowler-cloud-prowler",
+      "reserve_id": "skill.skill-creator-prowler-cloud-prowler",
+      "url": "https://github.com/prowler-cloud/prowler/blob/main/skills/skill-creator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "road-map",
+      "reserve_id": "skill.road-map",
+      "url": "https://github.com/fuzhengwei/CodeGuide/blob/main/docs/md/road-map/agent-skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "github-release-management",
+      "reserve_id": "skill.github-release-management",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/github-release-management",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ralph",
+      "reserve_id": "skill.ralph",
+      "url": "https://github.com/civitai/civitai/blob/main/.claude/skills/ralph/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "route-tester",
+      "reserve_id": "skill.route-tester",
+      "url": "https://github.com/diet103/claude-code-infrastructure-showcase/blob/main/.claude/skills/route-tester",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "backend-dev-guidelines",
+      "reserve_id": "skill.backend-dev-guidelines",
+      "url": "https://github.com/diet103/claude-code-infrastructure-showcase/blob/main/.claude/skills/backend-dev-guidelines",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "frontend-dev-guidelines",
+      "reserve_id": "skill.frontend-dev-guidelines",
+      "url": "https://github.com/diet103/claude-code-infrastructure-showcase/blob/main/.claude/skills/frontend-dev-guidelines",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "workflows",
+      "reserve_id": "skill.workflows",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Releases/v2.4/.claude/skills/CreateSkill/Workflows/UpdateSkill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "council",
+      "reserve_id": "skill.council",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Packs/pai-council-skill/src/skills/Council/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pptx-danielmiessler-personal-ai-inf",
+      "reserve_id": "skill.pptx-danielmiessler-personal-ai-inf",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Releases/v2.4/.claude/skills/Documents/Pptx/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "privateinvestigator",
+      "reserve_id": "skill.privateinvestigator",
+      "url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/blob/main/Packs/pai-privateinvestigator-skill/src/skills/PrivateInvestigator/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "yaml-pipeline-transfer",
+      "reserve_id": "skill.yaml-pipeline-transfer",
+      "url": "https://github.com/TencentBlueKing/bk-ci/blob/main/ai/skills/yaml-pipeline-transfer/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "mcp-setup-yeachan-heo-oh-my-claudecode",
+      "reserve_id": "skill.mcp-setup-yeachan-heo-oh-my-claudecode",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/mcp-setup/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ultrawork",
+      "reserve_id": "skill.ultrawork",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ultrawork/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "ecomode",
+      "reserve_id": "skill.ecomode",
+      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ecomode/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "web-frameworks",
+      "reserve_id": "skill.web-frameworks",
+      "url": "https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-frameworks",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "langchain-core-workflow-a",
+      "reserve_id": "skill.langchain-core-workflow-a",
+      "url": "https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/plugins/saas-packs/langchain-pack/skills/langchain-core-workflow-a/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agent-memory-yamadashy-repomix",
+      "reserve_id": "skill.agent-memory-yamadashy-repomix",
+      "url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/agent-memory/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agent-memory",
+      "reserve_id": "skill.agent-memory",
+      "url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/agent-memory",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "skill-builder",
+      "reserve_id": "skill.skill-builder",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/skill-builder",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "swarm-orchestration",
+      "reserve_id": "skill.swarm-orchestration",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/swarm-orchestration",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "reasoningbank-intelligence",
+      "reserve_id": "skill.reasoningbank-intelligence",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/reasoningbank-intelligence",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agentdb-vector-search",
+      "reserve_id": "skill.agentdb-vector-search",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/agentdb-vector-search",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "agentdb-memory-patterns",
+      "reserve_id": "skill.agentdb-memory-patterns",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/agentdb-memory-patterns",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "sparc-methodology",
+      "reserve_id": "skill.sparc-methodology",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/sparc-methodology",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "hive-mind-advanced",
+      "reserve_id": "skill.hive-mind-advanced",
+      "url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/hive-mind-advanced",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "workflow",
+      "reserve_id": "skill.workflow",
+      "url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/workflow/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "sherpa-langwatch-langwatch",
+      "reserve_id": "skill.sherpa-langwatch-langwatch",
+      "url": "https://github.com/langwatch/langwatch/blob/main/.claude/skills/sherpa/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "commands-useautumn-autumn",
+      "reserve_id": "skill.commands-useautumn-autumn",
+      "url": "https://github.com/useautumn/autumn/blob/main/.claude/commands/write-agent-skill.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pr-draft-summary-openai-openai-agents-js",
+      "reserve_id": "skill.pr-draft-summary-openai-openai-agents-js",
+      "url": "https://github.com/openai/openai-agents-js/blob/main/.codex/skills/pr-draft-summary/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "pnpm-upgrade",
+      "reserve_id": "skill.pnpm-upgrade",
+      "url": "https://github.com/openai/openai-agents-js/blob/main/.codex/skills/pnpm-upgrade/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    },
+    {
+      "slug": "code-change-verification",
+      "reserve_id": "skill.code-change-verification",
+      "url": "https://github.com/openai/openai-agents-js/blob/main/.codex/skills/code-change-verification/SKILL.md",
+      "http_status": 404,
+      "reason": "HTTP 404 Not Found"
+    }
+  ],
+  "local_skill_rows_updated": 300,
+  "local_promoted_skill_rows_updated": 297,
+  "catalog_skill_total": 370,
+  "catalog_skill_promoted": 367,
+  "catalog_total": 412
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "tutorial-medusajs-medusa",
+  "description": "You are an expert technical writer specializing in comprehensive, multi-step tutorials for the Medusa ecommerce platform.",
+  "repo": "medusajs/medusa",
+  "path": ".claude/skills/tutorial/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 31827,
+  "source": "github.com/medusajs/medusa",
+  "source_url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/tutorial/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

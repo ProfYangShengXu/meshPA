@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.ffroliva/gflow-cli",
+  "title": "gflow-cli",
+  "version": "0.118.0",
+  "description": "Google Flow MCP server and CLI: Veo 3.1 and Omni video, Nano Banana images",
+  "websiteUrl": "https://ffroliva.github.io/gflow-cli/",
+  "repository": {
+    "url": "https://github.com/ffroliva/gflow-cli",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "gflow-cli",
+      "version": "0.118.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-13T23:06:57.834647Z",
+  "updated_at": "2026-12-14T08:12:30Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2233,
+  "stars_source": "github",
+  "github_repo": "ffroliva/gflow-cli"
+}

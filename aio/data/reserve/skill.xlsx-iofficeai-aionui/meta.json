@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "xlsx-iofficeai-aionui",
+  "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv",
+  "repo": "iOfficeAI/AionUi",
+  "path": "skills/xlsx/SKILL.md",
+  "branch": "main",
+  "category": "documents",
+  "tags": [],
+  "author": "iOfficeAI",
+  "license": "Apache-2.0",
+  "stars": 10065,
+  "source": "github.com/iOfficeAI/AionUi",
+  "source_url": "https://github.com/iOfficeAI/AionUi/blob/main/skills/xlsx/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "openhue",
+  "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 ",
+  "repo": "clawdbot/clawdbot",
+  "path": "skills/openhue",
+  "branch": "main",
+  "category": "platform",
+  "tags": [],
+  "author": "clawdbot",
+  "license": "MIT",
+  "stars": 7675,
+  "source": "",
+  "source_url": "https://github.com/clawdbot/clawdbot/blob/main/skills/openhue/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

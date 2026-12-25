@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "ui-component-doc",
+  "description": "You are an expert technical writer specializing in UI component library documentation for the Medusa UI design system.",
+  "repo": "medusajs/medusa",
+  "path": ".claude/skills/ui-component-doc/SKILL.md",
+  "branch": "main",
+  "category": "testing",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 31827,
+  "source": "github.com/medusajs/medusa",
+  "source_url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/ui-component-doc/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

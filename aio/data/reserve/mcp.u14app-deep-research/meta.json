@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "u14app/deep-research",
+  "title": "",
+  "version": "",
+  "description": "Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/u14app/deep-research",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-06-18T14:43:29Z",
+  "updated_at": "2026-06-18T14:43:29Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4696,
+  "stars_source": "github",
+  "github_repo": "u14app/deep-research"
+}

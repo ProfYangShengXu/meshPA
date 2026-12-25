@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "jm33-m0/emp3r0r",
+  "title": "",
+  "version": "",
+  "description": "Stealthy, Linux-first multi-operator C2 with a self-healing mesh, in-memory execution,  AI-driven MCP assistant, and autonomous evasion loop.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/jm33-m0/emp3r0r",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T08:06:35Z",
+  "updated_at": "2026-12-13T08:06:35Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2279,
+  "stars_source": "github",
+  "github_repo": "jm33-m0/emp3r0r"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "web-frameworks",
+  "description": "Build modern full-stack web applications with Next.js (App Router, Server Components, RSC, PPR, SSR, SSG, ISR), Turborepo (monorepo management, task pipelines, remote caching, parallel execution), and",
+  "repo": "mrgoonie/claudekit-skills",
+  "path": ".claude/skills/web-frameworks",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "web",
+    "frameworks"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1108,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-frameworks",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

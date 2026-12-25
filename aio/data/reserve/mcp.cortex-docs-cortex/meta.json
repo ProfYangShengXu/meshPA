@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "cortex-docs/cortex",
+  "title": "",
+  "version": "",
+  "description": "Cortex - Generates interactive API documentation, typed SDKs, and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC, OpenRPC, and Markdown.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/cortex-docs/cortex",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-10-06T05:58:39Z",
+  "updated_at": "2026-10-06T05:58:39Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3283,
+  "stars_source": "github",
+  "github_repo": "cortex-docs/cortex"
+}

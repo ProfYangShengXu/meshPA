@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "frontend-testing-langgenius-dify",
+  "description": "Generate Vitest + React Testing Library tests for Dify frontend components, hooks, and utilities. Triggers on testing, spec files, coverage, Vitest, RTL, unit tests, integration tests, or write/review",
+  "repo": "langgenius/dify",
+  "path": ".agents/skills/frontend-testing/SKILL.md",
+  "branch": "main",
+  "category": "testing",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 127079,
+  "source": "github.com/langgenius/dify",
+  "source_url": "https://github.com/langgenius/dify/blob/main/.agents/skills/frontend-testing/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

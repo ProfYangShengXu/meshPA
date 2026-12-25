@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "nukeop/nuclear",
+  "title": "",
+  "version": "",
+  "description": "Streaming music player that finds free music for you",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/nukeop/nuclear",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T01:13:35Z",
+  "updated_at": "2026-12-13T01:13:35Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 19165,
+  "stars_source": "github",
+  "github_repo": "nukeop/nuclear"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "writing-registry-meta",
+  "description": "Use this skill when writing meta file for MUI Treasury registry.",
+  "repo": "siriwatknp/mui-treasury",
+  "path": "data/writing-registry-meta",
+  "branch": "main",
+  "category": "data",
+  "tags": [
+    "writing",
+    "registry",
+    "meta"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 2424,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/siriwatknp/mui-treasury/blob/main/data/writing-registry-meta",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

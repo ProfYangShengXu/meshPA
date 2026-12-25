@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "metatool-ai/metamcp",
+  "title": "",
+  "version": "",
+  "description": "MCP Aggregator, Orchestrator, Middleware, Gateway in one docker",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/metatool-ai/metamcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-11-12T03:16:39Z",
+  "updated_at": "2026-11-12T03:16:39Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2761,
+  "stars_source": "github",
+  "github_repo": "metatool-ai/metamcp"
+}

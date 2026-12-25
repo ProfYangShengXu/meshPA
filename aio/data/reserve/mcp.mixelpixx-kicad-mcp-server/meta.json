@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "mixelpixx/KiCAD-MCP-Server",
+  "title": "",
+  "version": "",
+  "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-07T00:50:32Z",
+  "updated_at": "2026-12-07T00:50:32Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3936,
+  "stars_source": "github",
+  "github_repo": "mixelpixx/KiCAD-MCP-Server"
+}

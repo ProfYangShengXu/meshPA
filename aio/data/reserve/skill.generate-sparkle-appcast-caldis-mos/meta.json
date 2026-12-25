@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "generate-sparkle-appcast-caldis-mos",
+  "description": "Generate Mos Sparkle appcast.xml from the latest build zip and recent git changes (since a given commit), then sync to docs/ for publishing.",
+  "repo": "Caldis/Mos",
+  "path": ".codex/skills/generate-sparkle-appcast/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 18515,
+  "source": "github.com/Caldis/Mos",
+  "source_url": "https://github.com/Caldis/Mos/blob/main/.codex/skills/generate-sparkle-appcast/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

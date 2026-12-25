@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "turborepo-vercel-turborepo",
+  "description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines,\ndependsOn, caching, remote cache, the \"turbo\" CLI, --filter, --affected, CI optimization, environment\nvariables, inte",
+  "repo": "vercel/turborepo",
+  "path": "skills/turborepo/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 29619,
+  "source": "github.com/vercel/turborepo",
+  "source_url": "https://github.com/vercel/turborepo/blob/main/skills/turborepo/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

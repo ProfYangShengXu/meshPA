@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "skill-creator-prowler-cloud-prowler",
+  "description": "Creates new AI agent skills following the Agent Skills spec. Trigger: When user asks to create a new skill, add agent instructions, or document patterns for AI.\n",
+  "repo": "prowler-cloud/prowler",
+  "path": "skills/skill-creator/SKILL.md",
+  "branch": "main",
+  "category": "testing",
+  "tags": [],
+  "author": "prowler-cloud",
+  "license": "Apache-2.0",
+  "stars": 12795,
+  "source": "github.com/prowler-cloud/prowler",
+  "source_url": "https://github.com/prowler-cloud/prowler/blob/main/skills/skill-creator/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

@@ -1,0 +1,818 @@
+{
+  "coder": [
+    {
+      "id": "skill:statistical-analysis",
+      "score": 12
+    },
+    {
+      "id": "skill:scripted-code-patching",
+      "score": 7
+    },
+    {
+      "id": "skill:llm-selfhost-costing",
+      "score": 6
+    },
+    {
+      "id": "skill:windows-file-write",
+      "score": 6
+    },
+    {
+      "id": "skill:repo-cognition-indexing",
+      "score": 5
+    },
+    {
+      "id": "skill:android-malware-apk-analysis",
+      "score": 4
+    },
+    {
+      "id": "skill:code-rendered-video",
+      "score": 4
+    },
+    {
+      "id": "skill:git-repo-mirroring",
+      "score": 4
+    },
+    {
+      "id": "skill:github",
+      "score": 4
+    },
+    {
+      "id": "skill:github-repo-index-pipeline",
+      "score": 4
+    },
+    {
+      "id": "skill:github-repo-management",
+      "score": 4
+    },
+    {
+      "id": "skill:oil-ui",
+      "score": 4
+    },
+    {
+      "id": "skill:open-source-publishing",
+      "score": 4
+    },
+    {
+      "id": "skill:personal-site-authoring",
+      "score": 4
+    },
+    {
+      "id": "skill:portfolio-site-authoring",
+      "score": 4
+    },
+    {
+      "id": "skill:research-code-reproduction",
+      "score": 4
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 4
+    },
+    {
+      "id": "skill:systematic-debugging",
+      "score": 4
+    },
+    {
+      "id": "skill:wsl-deployment",
+      "score": 4
+    },
+    {
+      "id": "skill:aie3672-course",
+      "score": 3
+    },
+    {
+      "id": "skill:code-cognition-index",
+      "score": 3
+    },
+    {
+      "id": "skill:codebase-forensics",
+      "score": 3
+    },
+    {
+      "id": "skill:coding-agent-task-specs",
+      "score": 3
+    },
+    {
+      "id": "skill:multimodal-api-integration",
+      "score": 3
+    },
+    {
+      "id": "skill:paper-code-reproduction",
+      "score": 3
+    }
+  ],
+  "reviewer": [
+    {
+      "id": "skill:aie3672-course",
+      "score": 4
+    },
+    {
+      "id": "skill:game-system-design-review",
+      "score": 4
+    },
+    {
+      "id": "skill:poster-art-direction",
+      "score": 4
+    },
+    {
+      "id": "skill:qq-bot-agent-bridge",
+      "score": 4
+    },
+    {
+      "id": "skill:statistical-analysis",
+      "score": 4
+    },
+    {
+      "id": "skill:advisory-review-gate",
+      "score": 3
+    },
+    {
+      "id": "skill:capability-wiring-audit",
+      "score": 3
+    },
+    {
+      "id": "skill:ci-review-gates",
+      "score": 3
+    },
+    {
+      "id": "skill:graded-submission-engineering",
+      "score": 3
+    },
+    {
+      "id": "skill:impeccable",
+      "score": 3
+    },
+    {
+      "id": "skill:local-live-page-review",
+      "score": 3
+    },
+    {
+      "id": "skill:presentation-deck-craft",
+      "score": 3
+    },
+    {
+      "id": "skill:acceptance-criteria-design",
+      "score": 2
+    },
+    {
+      "id": "skill:agent-learning-library",
+      "score": 2
+    },
+    {
+      "id": "skill:agent-task-regime-design",
+      "score": 2
+    },
+    {
+      "id": "skill:architecture-doc-writing",
+      "score": 2
+    },
+    {
+      "id": "skill:bb6-contract-authoring",
+      "score": 2
+    },
+    {
+      "id": "skill:bb6-source-contribution",
+      "score": 2
+    },
+    {
+      "id": "skill:code-rendered-images",
+      "score": 2
+    },
+    {
+      "id": "skill:code-rendered-video",
+      "score": 2
+    },
+    {
+      "id": "skill:coding-agent-task-specs",
+      "score": 2
+    },
+    {
+      "id": "skill:design-doc-convergence",
+      "score": 2
+    },
+    {
+      "id": "skill:docx",
+      "score": 2
+    },
+    {
+      "id": "skill:dsh-plugin-delegation",
+      "score": 2
+    },
+    {
+      "id": "skill:frontend-design-curriculum",
+      "score": 2
+    }
+  ],
+  "designer": [
+    {
+      "id": "skill:impeccable",
+      "score": 27
+    },
+    {
+      "id": "skill:experimental-design",
+      "score": 17
+    },
+    {
+      "id": "skill:oil-ui",
+      "score": 16
+    },
+    {
+      "id": "skill:pretext",
+      "score": 10
+    },
+    {
+      "id": "skill:typographic-layout-engine",
+      "score": 10
+    },
+    {
+      "id": "skill:collage",
+      "score": 6
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 6
+    },
+    {
+      "id": "skill:visual-design-scoring",
+      "score": 6
+    },
+    {
+      "id": "skill:landing-page-frontend-design",
+      "score": 5
+    },
+    {
+      "id": "skill:pixel-art",
+      "score": 5
+    },
+    {
+      "id": "skill:pixelfx",
+      "score": 5
+    },
+    {
+      "id": "skill:procedural-pixel-assets",
+      "score": 5
+    },
+    {
+      "id": "skill:text-in-shape-layout",
+      "score": 5
+    },
+    {
+      "id": "skill:frontend-design-curriculum",
+      "score": 4
+    },
+    {
+      "id": "skill:pixel-art-postprocess",
+      "score": 4
+    },
+    {
+      "id": "skill:poster-art-direction",
+      "score": 4
+    },
+    {
+      "id": "skill:programmatic-typographic-video",
+      "score": 4
+    },
+    {
+      "id": "skill:site-restyle-overlay",
+      "score": 4
+    },
+    {
+      "id": "skill:ui-mock-delivery-loop",
+      "score": 4
+    },
+    {
+      "id": "skill:architecture-design",
+      "score": 3
+    },
+    {
+      "id": "skill:code-rendered-video",
+      "score": 3
+    },
+    {
+      "id": "skill:design-doc-convergence",
+      "score": 3
+    },
+    {
+      "id": "skill:design-md",
+      "score": 3
+    },
+    {
+      "id": "skill:extraction-schema-design",
+      "score": 3
+    },
+    {
+      "id": "skill:hybrid-retrieval-design",
+      "score": 3
+    }
+  ],
+  "writer": [
+    {
+      "id": "skill:chinese-docx-deliverables",
+      "score": 13
+    },
+    {
+      "id": "skill:architecture-doc-writing",
+      "score": 8
+    },
+    {
+      "id": "skill:resume-tailoring",
+      "score": 8
+    },
+    {
+      "id": "skill:aie3672-course",
+      "score": 6
+    },
+    {
+      "id": "skill:docx",
+      "score": 6
+    },
+    {
+      "id": "skill:print-pdf-from-markdown",
+      "score": 6
+    },
+    {
+      "id": "skill:readme-writing",
+      "score": 6
+    },
+    {
+      "id": "skill:shared-architecture-baseline",
+      "score": 6
+    },
+    {
+      "id": "skill:windows-file-write",
+      "score": 6
+    },
+    {
+      "id": "skill:a4-print-pdf",
+      "score": 5
+    },
+    {
+      "id": "skill:design-doc-convergence",
+      "score": 5
+    },
+    {
+      "id": "skill:ocr-and-documents",
+      "score": 5
+    },
+    {
+      "id": "skill:delegated-agent-governance",
+      "score": 4
+    },
+    {
+      "id": "skill:impeccable",
+      "score": 4
+    },
+    {
+      "id": "skill:knowledge-base-crafting",
+      "score": 4
+    },
+    {
+      "id": "skill:paper-deep-read-prep",
+      "score": 4
+    },
+    {
+      "id": "skill:statistical-analysis",
+      "score": 4
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 4
+    },
+    {
+      "id": "skill:terminology-and-prior-discipline",
+      "score": 4
+    },
+    {
+      "id": "skill:design-md",
+      "score": 3
+    },
+    {
+      "id": "skill:document-to-action-items",
+      "score": 3
+    },
+    {
+      "id": "skill:presentation-deck-authoring",
+      "score": 3
+    },
+    {
+      "id": "skill:presentation-deck-design",
+      "score": 3
+    },
+    {
+      "id": "skill:print-pdf-deliverables",
+      "score": 3
+    },
+    {
+      "id": "skill:procedure-doc-verification",
+      "score": 3
+    }
+  ],
+  "researcher": [
+    {
+      "id": "skill:experimental-design",
+      "score": 9
+    },
+    {
+      "id": "skill:paper-code-reproduction",
+      "score": 8
+    },
+    {
+      "id": "skill:statistical-analysis",
+      "score": 8
+    },
+    {
+      "id": "skill:paper-corpus-reproduction",
+      "score": 7
+    },
+    {
+      "id": "skill:research-corpus-and-repro-env",
+      "score": 6
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 6
+    },
+    {
+      "id": "skill:arxiv",
+      "score": 5
+    },
+    {
+      "id": "skill:knowledge-base-crafting",
+      "score": 5
+    },
+    {
+      "id": "skill:grounded-citations",
+      "score": 3
+    },
+    {
+      "id": "skill:hypothesis-generation",
+      "score": 3
+    },
+    {
+      "id": "skill:research-code-reproduction",
+      "score": 3
+    },
+    {
+      "id": "skill:agent-learning-library",
+      "score": 2
+    },
+    {
+      "id": "skill:document-to-action-items",
+      "score": 2
+    },
+    {
+      "id": "skill:paper-deep-read-prep",
+      "score": 2
+    },
+    {
+      "id": "skill:study-material-production",
+      "score": 2
+    },
+    {
+      "id": "skill:technical-claim-review",
+      "score": 2
+    },
+    {
+      "id": "skill:agent-experiment-probe-design",
+      "score": 1
+    },
+    {
+      "id": "skill:agent-harness-and-memory",
+      "score": 1
+    },
+    {
+      "id": "skill:auto-demo-video",
+      "score": 1
+    },
+    {
+      "id": "skill:chinese-wordplay-corpus",
+      "score": 1
+    },
+    {
+      "id": "skill:eval-data-platform-backend",
+      "score": 1
+    },
+    {
+      "id": "skill:printable-exam-paper",
+      "score": 1
+    },
+    {
+      "id": "skill:printable-study-materials",
+      "score": 1
+    },
+    {
+      "id": "skill:stm32-lab-toolchain",
+      "score": 1
+    },
+    {
+      "id": "skill:style-pair-dataset-design",
+      "score": 1
+    }
+  ],
+  "crawler": [
+    {
+      "id": "skill:browser-form-automation",
+      "score": 6
+    },
+    {
+      "id": "skill:agent-browser-engine",
+      "score": 5
+    },
+    {
+      "id": "skill:shader-demo-authoring",
+      "score": 4
+    },
+    {
+      "id": "skill:campus-portal-automation",
+      "score": 3
+    },
+    {
+      "id": "skill:cuhk-bb-warden",
+      "score": 3
+    },
+    {
+      "id": "skill:dsh-web-service",
+      "score": 3
+    },
+    {
+      "id": "skill:extraction-schema-design",
+      "score": 3
+    },
+    {
+      "id": "skill:portfolio-site-craft",
+      "score": 3
+    },
+    {
+      "id": "skill:site-restyle-overlay",
+      "score": 3
+    },
+    {
+      "id": "skill:sso-gated-service-bridge",
+      "score": 3
+    },
+    {
+      "id": "skill:sso-service-api-probing",
+      "score": 3
+    },
+    {
+      "id": "skill:web-content-acquisition",
+      "score": 3
+    },
+    {
+      "id": "skill:cuhk-school-automation",
+      "score": 2
+    },
+    {
+      "id": "skill:document-to-action-items",
+      "score": 2
+    },
+    {
+      "id": "skill:github-repo-index-pipeline",
+      "score": 2
+    },
+    {
+      "id": "skill:huggingface-hub",
+      "score": 2
+    },
+    {
+      "id": "skill:impeccable",
+      "score": 2
+    },
+    {
+      "id": "skill:knowledge-base-crafting",
+      "score": 2
+    },
+    {
+      "id": "skill:live-ui-review",
+      "score": 2
+    },
+    {
+      "id": "skill:ocr-and-documents",
+      "score": 2
+    },
+    {
+      "id": "skill:openai-compatible-model-gateway",
+      "score": 2
+    },
+    {
+      "id": "skill:pixelcore",
+      "score": 2
+    },
+    {
+      "id": "skill:pretext",
+      "score": 2
+    },
+    {
+      "id": "skill:realtime-browser-installation",
+      "score": 2
+    },
+    {
+      "id": "skill:webgl-shader-demo-authoring",
+      "score": 2
+    }
+  ],
+  "analyst": [
+    {
+      "id": "skill:statistical-analysis",
+      "score": 14
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 13
+    },
+    {
+      "id": "skill:sqlite-forensics",
+      "score": 11
+    },
+    {
+      "id": "skill:experimental-design",
+      "score": 10
+    },
+    {
+      "id": "skill:sqlite-store-forensics",
+      "score": 9
+    },
+    {
+      "id": "skill:public-data-anomaly-analysis",
+      "score": 7
+    },
+    {
+      "id": "skill:sqlite-db-forensics",
+      "score": 7
+    },
+    {
+      "id": "skill:aie3672-course",
+      "score": 6
+    },
+    {
+      "id": "skill:procurement-anomaly-analysis",
+      "score": 6
+    },
+    {
+      "id": "skill:public-data-anomaly-screening",
+      "score": 6
+    },
+    {
+      "id": "skill:ocr-and-documents",
+      "score": 5
+    },
+    {
+      "id": "skill:ricequant",
+      "score": 5
+    },
+    {
+      "id": "skill:scanned-book-ocr",
+      "score": 5
+    },
+    {
+      "id": "skill:android-malware-apk-analysis",
+      "score": 4
+    },
+    {
+      "id": "skill:pdf",
+      "score": 4
+    },
+    {
+      "id": "skill:a4-print-pdf",
+      "score": 3
+    },
+    {
+      "id": "skill:image-color-analysis",
+      "score": 3
+    },
+    {
+      "id": "skill:print-pdf-deliverables",
+      "score": 3
+    },
+    {
+      "id": "skill:print-pdf-from-markdown",
+      "score": 3
+    },
+    {
+      "id": "skill:record-graph-anomaly-audit",
+      "score": 3
+    },
+    {
+      "id": "skill:selection-quality-evaluation",
+      "score": 3
+    },
+    {
+      "id": "skill:sqlite-state-store-forensics",
+      "score": 3
+    },
+    {
+      "id": "skill:style-pair-dataset-design",
+      "score": 3
+    },
+    {
+      "id": "skill:vrs-data-pipeline",
+      "score": 3
+    },
+    {
+      "id": "skill:agent-facing-ontology",
+      "score": 2
+    }
+  ],
+  "ops": [
+    {
+      "id": "skill:wsl-deployment",
+      "score": 23
+    },
+    {
+      "id": "skill:vps-service-exposure",
+      "score": 9
+    },
+    {
+      "id": "skill:vps-tunnel-and-proxy-ops",
+      "score": 9
+    },
+    {
+      "id": "skill:windows-file-write",
+      "score": 8
+    },
+    {
+      "id": "skill:geo-blocked-large-install",
+      "score": 7
+    },
+    {
+      "id": "skill:vps-self-hosting",
+      "score": 7
+    },
+    {
+      "id": "skill:vps-tunnels-and-proxies",
+      "score": 5
+    },
+    {
+      "id": "skill:campus-portal-automation",
+      "score": 4
+    },
+    {
+      "id": "skill:windows-host-triage",
+      "score": 4
+    },
+    {
+      "id": "skill:agent-learning-library",
+      "score": 3
+    },
+    {
+      "id": "skill:android-apk-triage",
+      "score": 3
+    },
+    {
+      "id": "skill:grounded-citations",
+      "score": 3
+    },
+    {
+      "id": "skill:llm-selfhost-costing",
+      "score": 3
+    },
+    {
+      "id": "skill:windows-admin-automation",
+      "score": 3
+    },
+    {
+      "id": "skill:windows-system-maintenance",
+      "score": 3
+    },
+    {
+      "id": "skill:acceptance-criteria-design",
+      "score": 2
+    },
+    {
+      "id": "skill:aoci-cognition-index",
+      "score": 2
+    },
+    {
+      "id": "skill:architecture-diagram",
+      "score": 2
+    },
+    {
+      "id": "skill:card-game-system-design",
+      "score": 2
+    },
+    {
+      "id": "skill:ci-review-gates",
+      "score": 2
+    },
+    {
+      "id": "skill:cuhk-bb-warden",
+      "score": 2
+    },
+    {
+      "id": "skill:document-to-action-items",
+      "score": 2
+    },
+    {
+      "id": "skill:drawing-training-system",
+      "score": 2
+    },
+    {
+      "id": "skill:dsh-web-service",
+      "score": 2
+    },
+    {
+      "id": "skill:email-inbox-triage",
+      "score": 2
+    }
+  ]
+}

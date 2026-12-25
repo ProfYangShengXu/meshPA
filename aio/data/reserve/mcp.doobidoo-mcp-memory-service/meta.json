@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "doobidoo/mcp-memory-service",
+  "title": "",
+  "version": "",
+  "description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/doobidoo/mcp-memory-service",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T15:13:09Z",
+  "updated_at": "2026-12-13T15:13:09Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2208,
+  "stars_source": "github",
+  "github_repo": "doobidoo/mcp-memory-service"
+}

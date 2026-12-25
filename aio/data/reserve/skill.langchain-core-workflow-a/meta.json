@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "langchain-core-workflow-a",
+  "description": "Build LangChain chains and prompts for structured LLM workflows.\nUse when creating prompt templates, building LCEL chains,\nor implementing sequential processing pipelines.\nTrigger with phrases like \"l",
+  "repo": "jeremylongshore/claude-code-plugins-plus-skills",
+  "path": "plugins/saas-packs/langchain-pack/skills/langchain-core-workflow-a/SKILL.md",
+  "branch": "main",
+  "category": "security",
+  "tags": [],
+  "author": "jeremylongshore",
+  "license": "MIT",
+  "stars": 1061,
+  "source": "github.com/jeremylongshore/claude-code-plugins-plus-skills",
+  "source_url": "https://github.com/jeremylongshore/claude-code-plugins-plus-skills/blob/main/plugins/saas-packs/langchain-pack/skills/langchain-core-workflow-a/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

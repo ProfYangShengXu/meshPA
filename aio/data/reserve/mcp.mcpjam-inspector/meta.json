@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "MCPJam/inspector",
+  "title": "",
+  "version": "",
+  "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/MCPJam/inspector",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:41:07Z",
+  "updated_at": "2026-12-14T11:41:07Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2381,
+  "stars_source": "github",
+  "github_repo": "MCPJam/inspector"
+}

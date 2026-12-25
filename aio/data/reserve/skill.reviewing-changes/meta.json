@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "reviewing-changes",
+  "description": "Comprehensive code reviews for Bitwarden Android. Detects change type (dependency update, bug fix, feature, UI, refactoring, infrastructure) and applies appropriate review depth. Validates MVVM patter",
+  "repo": "bitwarden/android",
+  "path": "development/reviewing-changes",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "reviewing",
+    "changes"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 8073,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/bitwarden/android/blob/main/development/reviewing-changes",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

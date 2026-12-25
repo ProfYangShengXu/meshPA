@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "frontend-dev-guidelines",
+  "description": "Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MUI v7 styling, TanSta",
+  "repo": "diet103/claude-code-infrastructure-showcase",
+  "path": ".claude/skills/frontend-dev-guidelines",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "frontend",
+    "dev",
+    "guidelines"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 6654,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/diet103/claude-code-infrastructure-showcase/blob/main/.claude/skills/frontend-dev-guidelines",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

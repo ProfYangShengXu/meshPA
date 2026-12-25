@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "tool-design-muratcankoylan-agent-skills-fo",
+  "description": "This skill should be used when the user asks to \"design agent tools\", \"create tool descriptions\", \"reduce tool complexity\", \"implement MCP tools\", or mentions tool consolidation, architectural reducti",
+  "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "path": "data/tool-design-muratcankoylan-agent-skills-fo",
+  "branch": "main",
+  "category": "data",
+  "tags": [],
+  "author": "muratcankoylan",
+  "license": "MIT",
+  "stars": 7753,
+  "source": "github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

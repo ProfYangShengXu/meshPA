@@ -1,0 +1,50 @@
+{"descriptions": ["需要把 PDF 中的表格转成结构化数据并保留表头"], "target": ["pdf.tables.extract"], "kind": "easy"}
+{"descriptions": ["需要从文字版 PDF 中抽取正文文本并保留段落顺序"], "target": ["pdf.text.extract"], "kind": "easy"}
+{"descriptions": ["需要把二维数据写成 CSV 文件并指定列顺序"], "target": ["csv.write"], "kind": "easy"}
+{"descriptions": ["需要读取 xlsx 工作表中的行与列数据"], "target": ["xlsx.read"], "kind": "easy"}
+{"descriptions": ["需要把会议录音或音频文件转成文字"], "target": ["asr.transcribe"], "kind": "easy"}
+{"descriptions": ["需要从会议记录或长文本中抽取待办事项"], "target": ["task.extract"], "kind": "easy"}
+{"descriptions": ["需要识别图片中的文字，且图片不是 PDF"], "target": ["image.ocr"], "kind": "easy"}
+{"descriptions": ["需要抓取一个网页的正文或原始 HTML"], "target": ["web.fetch"], "kind": "easy"}
+{"descriptions": ["需要读取本地文本文件内容并按编码解码"], "target": ["file.read"], "kind": "easy"}
+{"descriptions": ["需要在本机执行一条命令并取回标准输出"], "target": ["shell.run"], "kind": "easy"}
+{"descriptions": ["把扫描件里的字认出来并整理成文本"], "target": ["image.ocr", "scanned-book-ocr"], "kind": "synonym"}
+{"descriptions": ["语音文件转写成文字稿再整理"], "target": ["asr.transcribe", "video-transcription"], "kind": "synonym"}
+{"descriptions": ["网页内容抽取成纯文本保存"], "target": ["web.fetch", "web-content-acquisition"], "kind": "synonym"}
+{"descriptions": ["把表格数据导出成 csv 文件"], "target": ["csv.write", "pdf.tables.extract"], "kind": "synonym"}
+{"descriptions": ["从聊天记录里提取待办事项清单"], "target": ["task.extract"], "kind": "synonym"}
+{"descriptions": ["需要识别图片里的文字内容"], "target": ["image.ocr"], "kind": "synonym"}
+{"descriptions": ["需要查看 git 仓库的代码差异"], "target": ["git.diff"], "kind": "synonym"}
+{"descriptions": ["需要读取 txt 文本文件内容"], "target": ["file.read"], "kind": "synonym"}
+{"descriptions": ["统计这段文本的词数"], "target": ["demo.word_count"], "kind": "synonym"}
+{"descriptions": ["跑一条命令并查看输出结果"], "target": ["shell.run"], "kind": "synonym"}
+{"descriptions": ["把会议录音转成文字，再抽取待办事项"], "target": ["asr.transcribe", "task.extract"], "kind": "multi"}
+{"descriptions": ["把 PDF 表格转成 csv 并清洗列名"], "target": ["pdf.tables.extract", "csv.write"], "kind": "multi"}
+{"descriptions": ["扫描 PDF 先 OCR 再抽取文本"], "target": ["scanned-book-ocr", "pdf"], "kind": "multi"}
+{"descriptions": ["读取 xlsx 后写成 csv 文件"], "target": ["csv.write", "xlsx.read"], "kind": "multi"}
+{"descriptions": ["PDF 拆页后逐页抽取文字"], "target": ["pdf.text.extract", "scanned-book-ocr"], "kind": "multi"}
+{"descriptions": ["录音转写后统计文本词数"], "target": ["demo.word_count", "asr.transcribe"], "kind": "multi"}
+{"descriptions": ["网页抓下来后提取待办事项"], "target": ["task.extract", "browser-form-automation"], "kind": "multi"}
+{"descriptions": ["图片 OCR 后写进 CSV 文件"], "target": ["image.ocr", "csv.write"], "kind": "multi"}
+{"descriptions": ["下载网页并把正文存成文件"], "target": ["web.fetch", "pdf.text.extract"], "kind": "multi"}
+{"descriptions": ["执行命令并把输出写进文件"], "target": ["shell.run", "scripted-code-patching"], "kind": "multi"}
+{"descriptions": ["在 Kubernetes 里删一个 pod"], "target": [], "kind": "absent"}
+{"descriptions": ["今天天气怎么样呀"], "target": [], "kind": "absent"}
+{"descriptions": ["帮我订一张去北京的机票"], "target": [], "kind": "absent"}
+{"descriptions": ["查一下这只股票的价格"], "target": [], "kind": "absent"}
+{"descriptions": ["把这段话翻译成日语"], "target": [], "kind": "absent"}
+{"descriptions": ["播放一首周杰伦的歌"], "target": [], "kind": "absent"}
+{"descriptions": ["给我的手机发一条短信"], "target": [], "kind": "absent"}
+{"descriptions": ["编译这个 C++ 项目并运行"], "target": [], "kind": "absent"}
+{"descriptions": ["在淘宝上买一箱牛奶"], "target": [], "kind": "absent"}
+{"descriptions": ["预约明天上午的牙医"], "target": [], "kind": "absent"}
+{"descriptions": ["需要一份 PDF 处理的完整流程和注意事项"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.tables.extract"}
+{"descriptions": ["想了解 PDF 表单填写的规范和步骤"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.tables.extract"}
+{"descriptions": ["需要处理扫描版 PDF 书的完整流程"], "target": ["skill:scanned-book-ocr"], "kind": "skill_vs_tool", "also_acceptable": "tool:image.ocr"}
+{"descriptions": ["需要一份 A4 打印排版的完整操作流程"], "target": ["skill:a4-print-pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.text.extract"}
+{"descriptions": ["PDF 合并、拆页、填表的通用做法"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.pages.split"}
+{"descriptions": ["文档 OCR 的推荐流程和脚本"], "target": ["skill:scanned-book-ocr"], "kind": "skill_vs_tool", "also_acceptable": "tool:image.ocr"}
+{"descriptions": ["扫描件文字提取的完整工作流"], "target": ["skill:scanned-book-ocr"], "kind": "skill_vs_tool", "also_acceptable": "tool:image.ocr"}
+{"descriptions": ["PDF 表单设计的规范和检查清单"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.tables.extract"}
+{"descriptions": ["把 PDF 转成可编辑文档的最佳实践"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.text.extract"}
+{"descriptions": ["需要一份 PDF 处理的检查清单和操作步骤"], "target": ["skill:pdf"], "kind": "skill_vs_tool", "also_acceptable": "tool:pdf.pages.split"}

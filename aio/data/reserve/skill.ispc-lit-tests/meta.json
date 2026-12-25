@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "ispc-lit-tests",
+  "description": "Best practices for creating ISPC lit tests. Use when writing regression tests, verifying code generation, or checking compiler diagnostics.",
+  "repo": "ispc/ispc",
+  "path": "data/ispc-lit-tests",
+  "branch": "main",
+  "category": "data",
+  "tags": [
+    "ispc",
+    "lit",
+    "tests"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 2810,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/ispc/ispc/blob/main/data/ispc-lit-tests",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

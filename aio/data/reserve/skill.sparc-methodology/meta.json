@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "sparc-methodology",
+  "description": "SPARC (Specification, Pseudocode, Architecture, Refinement, Completion) comprehensive development methodology with multi-agent orchestration",
+  "repo": "ruvnet/claude-flow",
+  "path": ".claude/skills/sparc-methodology",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "sparc",
+    "methodology"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 9856,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/sparc-methodology",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

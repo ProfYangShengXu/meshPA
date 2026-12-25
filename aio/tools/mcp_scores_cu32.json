@@ -1,0 +1,2271 @@
+{
+  "cu": "CU-32",
+  "candidate_count": 52,
+  "keywords_file": "tools/role_keywords_mcp_cu32.json",
+  "scoring": {
+    "kw": "title+name 命中×3 + description 命中×1",
+    "star_term": "min(5.0, log10(1 + stars))",
+    "score": "kw + star_term",
+    "max_roles_per_mcp": 2
+  },
+  "probed_cu29_ids": [
+    "mcp.app.pascal-editor",
+    "mcp.com.apify-apify-mcp-server",
+    "mcp.io.github.activepieces-activepieces",
+    "mcp.io.github.amruthpillai-reactive-resume",
+    "mcp.io.github.awslabs-mcp-server-for-oscal",
+    "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+    "mcp.io.github.d4vinci-scrapling",
+    "mcp.io.github.deusdata-codebase-memory-mcp",
+    "mcp.io.github.firecrawl-firecrawl-mcp-server",
+    "mcp.io.github.kajisho5-ffmpeg-skill",
+    "mcp.io.github.marker-inc-korea-autorag",
+    "mcp.io.github.mobile-next-mobile-mcp",
+    "mcp.io.github.mutonby-openshorts",
+    "mcp.io.github.open-metadata-openmetadata-mcp",
+    "mcp.io.github.oraios-serena",
+    "mcp.io.github.ruvnet-ruflo",
+    "mcp.io.github.spree-ecommerce-b2b-marketplace",
+    "mcp.io.github.upstash-context7",
+    "mcp.io.github.xerj-org-xerj",
+    "mcp.io.github.zhouxiaoka-autoclip-mcp"
+  ],
+  "new_candidates_ranked": [
+    "mcp.io.github.haris-musa-excel-mcp-server",
+    "mcp.io.github.bytebase-dbhub",
+    "mcp.io.github.54yyyu-zotero-mcp",
+    "mcp.io.github.vitali87-code-graph-rag",
+    "mcp.io.github.atilaahmettaner-tradingmcp",
+    "mcp.io.github.ivanmurzak-unity-mcp",
+    "mcp.io.github.vybenetwork-solana-mcp-vybe",
+    "mcp.io.github.cocoindex-io-cocoindex-code",
+    "mcp.io.github.blazickjp-arxiv-mcp-server",
+    "mcp.io.github.jerbouma-financetoolkit",
+    "mcp.io.github.llmsresearch-paperbanana",
+    "mcp.dev.remocn-remocn",
+    "mcp.io.github.get-concord-ai-concord-mcp",
+    "mcp.io.github.chrisryugj-kordoc",
+    "mcp.io.github.chrisryugj-korean-law-mcp",
+    "mcp.io.github.jgravelle-jcodemunch-mcp",
+    "mcp.io.github.brightdata-brightdata-mcp",
+    "mcp.io.github.zereight-gitlab-mcp",
+    "mcp.ai.klavis-strata",
+    "mcp.io.github.knockoutez-wigolo",
+    "mcp.io.github.goodnight000-api-anything",
+    "mcp.io.github.software-mansion-argent",
+    "mcp.io.github.ffroliva-gflow-cli",
+    "mcp.io.github.speedyapply-jobspy",
+    "mcp.ai.vexa-vexa",
+    "mcp.io.github.letsfg-letsfg",
+    "mcp.io.github.zhuyansen-new-term-radar"
+  ],
+  "selected_new_probe_ids": [
+    "mcp.io.github.haris-musa-excel-mcp-server",
+    "mcp.io.github.bytebase-dbhub",
+    "mcp.io.github.54yyyu-zotero-mcp",
+    "mcp.io.github.vitali87-code-graph-rag",
+    "mcp.io.github.atilaahmettaner-tradingmcp",
+    "mcp.io.github.ivanmurzak-unity-mcp",
+    "mcp.io.github.vybenetwork-solana-mcp-vybe",
+    "mcp.io.github.cocoindex-io-cocoindex-code",
+    "mcp.io.github.blazickjp-arxiv-mcp-server",
+    "mcp.io.github.jerbouma-financetoolkit",
+    "mcp.io.github.llmsresearch-paperbanana",
+    "mcp.dev.remocn-remocn",
+    "mcp.io.github.get-concord-ai-concord-mcp",
+    "mcp.io.github.chrisryugj-kordoc",
+    "mcp.io.github.chrisryugj-korean-law-mcp",
+    "mcp.io.github.jgravelle-jcodemunch-mcp",
+    "mcp.io.github.brightdata-brightdata-mcp",
+    "mcp.io.github.zereight-gitlab-mcp",
+    "mcp.ai.klavis-strata",
+    "mcp.io.github.knockoutez-wigolo"
+  ],
+  "excluded_unsupported_ids": [
+    "mcp.io.github.skyhook-io-radar",
+    "mcp.io.github.github-github-mcp-server",
+    "mcp.io.github.can4hou6joeng4-boss-agent-cli",
+    "mcp.io.github.modelscope-funasr-mcp",
+    "mcp.io.github.txn2-kubefwd"
+  ],
+  "rows": [
+    {
+      "id": "mcp.io.github.deusdata-codebase-memory-mcp",
+      "stars": 50008,
+      "star_term": 4.699048,
+      "title": "Codebase Memory",
+      "roles": [
+        "coder",
+        "hermes"
+      ],
+      "best_role": "coder",
+      "best_score": 19.699048,
+      "per_role": {
+        "coder": {
+          "kw": 15,
+          "star_term": 4.699048,
+          "score": 19.699048
+        },
+        "researcher": {
+          "kw": 1,
+          "star_term": 4.699048,
+          "score": 5.699048
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 4.699048,
+          "score": 5.699048
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 4.699048,
+          "score": 5.699048
+        },
+        "hermes": {
+          "kw": 10,
+          "star_term": 4.699048,
+          "score": 14.699048
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "codebase-memory"
+    },
+    {
+      "id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+      "stars": 10026,
+      "star_term": 4.001171,
+      "title": "MCP Server for OSCAL",
+      "roles": [
+        "hermes",
+        "reviewer"
+      ],
+      "best_role": "hermes",
+      "best_score": 18.001171,
+      "per_role": {
+        "reviewer": {
+          "kw": 9,
+          "star_term": 4.001171,
+          "score": 13.001171
+        },
+        "ops": {
+          "kw": 6,
+          "star_term": 4.001171,
+          "score": 10.001171
+        },
+        "hermes": {
+          "kw": 14,
+          "star_term": 4.001171,
+          "score": 18.001171
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "oscal"
+    },
+    {
+      "id": "mcp.io.github.firecrawl-firecrawl-mcp-server",
+      "stars": 8063,
+      "star_term": 3.906551,
+      "title": "Firecrawl MCP Server",
+      "roles": [
+        "hermes",
+        "crawler"
+      ],
+      "best_role": "hermes",
+      "best_score": 17.906551,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.906551,
+          "score": 4.906551
+        },
+        "crawler": {
+          "kw": 13,
+          "star_term": 3.906551,
+          "score": 16.906551
+        },
+        "ops": {
+          "kw": 7,
+          "star_term": 3.906551,
+          "score": 10.906551
+        },
+        "hermes": {
+          "kw": 14,
+          "star_term": 3.906551,
+          "score": 17.906551
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "firecrawl"
+    },
+    {
+      "id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+      "stars": 63607,
+      "star_term": 4.803512,
+      "title": "",
+      "roles": [
+        "crawler",
+        "hermes"
+      ],
+      "best_role": "crawler",
+      "best_score": 15.803512,
+      "per_role": {
+        "crawler": {
+          "kw": 11,
+          "star_term": 4.803512,
+          "score": 15.803512
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 4.803512,
+          "score": 5.803512
+        },
+        "hermes": {
+          "kw": 5,
+          "star_term": 4.803512,
+          "score": 9.803512
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "chrome-devtools"
+    },
+    {
+      "id": "mcp.io.github.haris-musa-excel-mcp-server",
+      "stars": 4420,
+      "star_term": 3.645521,
+      "title": "Excel MCP Server",
+      "roles": [
+        "hermes",
+        "analyst"
+      ],
+      "best_role": "hermes",
+      "best_score": 15.645521,
+      "per_role": {
+        "analyst": {
+          "kw": 10,
+          "star_term": 3.645521,
+          "score": 13.645521
+        },
+        "ops": {
+          "kw": 6,
+          "star_term": 3.645521,
+          "score": 9.645521
+        },
+        "hermes": {
+          "kw": 12,
+          "star_term": 3.645521,
+          "score": 15.645521
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.bytebase-dbhub",
+      "stars": 4133,
+      "star_term": 3.61637,
+      "title": "DBHub",
+      "roles": [
+        "analyst",
+        "hermes"
+      ],
+      "best_role": "analyst",
+      "best_score": 14.61637,
+      "per_role": {
+        "analyst": {
+          "kw": 11,
+          "star_term": 3.61637,
+          "score": 14.61637
+        },
+        "ops": {
+          "kw": 2,
+          "star_term": 3.61637,
+          "score": 5.61637
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 3.61637,
+          "score": 6.61637
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.d4vinci-scrapling",
+      "stars": 109386,
+      "star_term": 5.0,
+      "title": "Scrapling MCP Server",
+      "roles": [
+        "crawler",
+        "hermes"
+      ],
+      "best_role": "crawler",
+      "best_score": 14.0,
+      "per_role": {
+        "crawler": {
+          "kw": 9,
+          "star_term": 5.0,
+          "score": 14.0
+        },
+        "ops": {
+          "kw": 4,
+          "star_term": 5.0,
+          "score": 9.0
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 5.0,
+          "score": 11.0
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "scrapling"
+    },
+    {
+      "id": "mcp.io.github.54yyyu-zotero-mcp",
+      "stars": 6423,
+      "star_term": 3.807806,
+      "title": "Zotero MCP",
+      "roles": [
+        "researcher",
+        "hermes"
+      ],
+      "best_role": "researcher",
+      "best_score": 13.807806,
+      "per_role": {
+        "researcher": {
+          "kw": 10,
+          "star_term": 3.807806,
+          "score": 13.807806
+        },
+        "crawler": {
+          "kw": 1,
+          "star_term": 3.807806,
+          "score": 4.807806
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 3.807806,
+          "score": 9.807806
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.vitali87-code-graph-rag",
+      "stars": 5481,
+      "star_term": 3.738939,
+      "title": "Code-Graph-RAG",
+      "roles": [
+        "coder",
+        "researcher"
+      ],
+      "best_role": "coder",
+      "best_score": 12.738939,
+      "per_role": {
+        "coder": {
+          "kw": 9,
+          "star_term": 3.738939,
+          "score": 12.738939
+        },
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.738939,
+          "score": 4.738939
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 3.738939,
+          "score": 4.738939
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.atilaahmettaner-tradingmcp",
+      "stars": 5414,
+      "star_term": 3.733598,
+      "title": "TradingMCP",
+      "roles": [
+        "analyst",
+        "hermes"
+      ],
+      "best_role": "analyst",
+      "best_score": 12.733598,
+      "per_role": {
+        "analyst": {
+          "kw": 9,
+          "star_term": 3.733598,
+          "score": 12.733598
+        },
+        "hermes": {
+          "kw": 1,
+          "star_term": 3.733598,
+          "score": 4.733598
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.ivanmurzak-unity-mcp",
+      "stars": 4843,
+      "star_term": 3.685204,
+      "title": "AI Game Developer: MCP for Unity, Unreal and Godot",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 12.685204,
+      "per_role": {
+        "coder": {
+          "kw": 3,
+          "star_term": 3.685204,
+          "score": 6.685204
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 3.685204,
+          "score": 4.685204
+        },
+        "hermes": {
+          "kw": 9,
+          "star_term": 3.685204,
+          "score": 12.685204
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.amruthpillai-reactive-resume",
+      "stars": 46602,
+      "star_term": 4.668414,
+      "title": "Reactive Resume",
+      "roles": [
+        "writer",
+        "hermes"
+      ],
+      "best_role": "writer",
+      "best_score": 12.668414,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 4.668414,
+          "score": 5.668414
+        },
+        "writer": {
+          "kw": 8,
+          "star_term": 4.668414,
+          "score": 12.668414
+        },
+        "hermes": {
+          "kw": 2,
+          "star_term": 4.668414,
+          "score": 6.668414
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "reactive-resume"
+    },
+    {
+      "id": "mcp.io.github.skyhook-io-radar",
+      "stars": 4436,
+      "star_term": 3.647089,
+      "title": "Radar Kubernetes MCP Server",
+      "roles": [
+        "ops",
+        "hermes"
+      ],
+      "best_role": "ops",
+      "best_score": 12.647089,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.647089,
+          "score": 4.647089
+        },
+        "ops": {
+          "kw": 9,
+          "star_term": 3.647089,
+          "score": 12.647089
+        },
+        "hermes": {
+          "kw": 8,
+          "star_term": 3.647089,
+          "score": 11.647089
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.github-github-mcp-server",
+      "stars": 35268,
+      "star_term": 4.547393,
+      "title": "",
+      "roles": [
+        "hermes",
+        "ops"
+      ],
+      "best_role": "hermes",
+      "best_score": 12.547393,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 4.547393,
+          "score": 5.547393
+        },
+        "ops": {
+          "kw": 3,
+          "star_term": 4.547393,
+          "score": 7.547393
+        },
+        "hermes": {
+          "kw": 8,
+          "star_term": 4.547393,
+          "score": 12.547393
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+      "stars": 3482,
+      "star_term": 3.541953,
+      "title": "Solana MCP by Vybe",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 12.541953,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.541953,
+          "score": 4.541953
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 3.541953,
+          "score": 4.541953
+        },
+        "hermes": {
+          "kw": 9,
+          "star_term": 3.541953,
+          "score": 12.541953
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.cocoindex-io-cocoindex-code",
+      "stars": 3009,
+      "star_term": 3.478566,
+      "title": "CocoIndex Code",
+      "roles": [
+        "coder",
+        "researcher"
+      ],
+      "best_role": "coder",
+      "best_score": 12.478566,
+      "per_role": {
+        "coder": {
+          "kw": 9,
+          "star_term": 3.478566,
+          "score": 12.478566
+        },
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.478566,
+          "score": 4.478566
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.upstash-context7",
+      "stars": 66385,
+      "star_term": 4.822077,
+      "title": "Context7",
+      "roles": [
+        "hermes",
+        "researcher"
+      ],
+      "best_role": "hermes",
+      "best_score": 11.822077,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 4.822077,
+          "score": 5.822077
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 4.822077,
+          "score": 5.822077
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 4.822077,
+          "score": 11.822077
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "context7"
+    },
+    {
+      "id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+      "stars": 3340,
+      "star_term": 3.523876,
+      "title": "",
+      "roles": [
+        "researcher",
+        "hermes"
+      ],
+      "best_role": "researcher",
+      "best_score": 11.523876,
+      "per_role": {
+        "researcher": {
+          "kw": 8,
+          "star_term": 3.523876,
+          "score": 11.523876
+        },
+        "crawler": {
+          "kw": 1,
+          "star_term": 3.523876,
+          "score": 4.523876
+        },
+        "ops": {
+          "kw": 3,
+          "star_term": 3.523876,
+          "score": 6.523876
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 3.523876,
+          "score": 4.523876
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 3.523876,
+          "score": 10.523876
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.oraios-serena",
+      "stars": 32225,
+      "star_term": 4.508206,
+      "title": "Serena MCP: the IDE for your agent",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 11.508206,
+      "per_role": {
+        "coder": {
+          "kw": 4,
+          "star_term": 4.508206,
+          "score": 8.508206
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 4.508206,
+          "score": 11.508206
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "serena"
+    },
+    {
+      "id": "mcp.io.github.can4hou6joeng4-boss-agent-cli",
+      "stars": 2363,
+      "star_term": 3.373647,
+      "title": "boss-agent-cli",
+      "roles": [
+        "hermes",
+        "researcher"
+      ],
+      "best_role": "hermes",
+      "best_score": 11.373647,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.373647,
+          "score": 4.373647
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 3.373647,
+          "score": 4.373647
+        },
+        "hermes": {
+          "kw": 8,
+          "star_term": 3.373647,
+          "score": 11.373647
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.com.apify-apify-mcp-server",
+      "stars": 20732,
+      "star_term": 4.316662,
+      "title": "",
+      "roles": [
+        "crawler",
+        "hermes"
+      ],
+      "best_role": "crawler",
+      "best_score": 11.316662,
+      "per_role": {
+        "crawler": {
+          "kw": 7,
+          "star_term": 4.316662,
+          "score": 11.316662
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 4.316662,
+          "score": 5.316662
+        },
+        "ops": {
+          "kw": 3,
+          "star_term": 4.316662,
+          "score": 7.316662
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 4.316662,
+          "score": 11.316662
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "apify"
+    },
+    {
+      "id": "mcp.io.github.kajisho5-ffmpeg-skill",
+      "stars": 16606,
+      "star_term": 4.220291,
+      "title": "ffmpeg-skill",
+      "roles": [
+        "hermes"
+      ],
+      "best_role": "hermes",
+      "best_score": 11.220291,
+      "per_role": {
+        "hermes": {
+          "kw": 7,
+          "star_term": 4.220291,
+          "score": 11.220291
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "ffmpeg-skill"
+    },
+    {
+      "id": "mcp.io.github.spree-ecommerce-b2b-marketplace",
+      "stars": 15891,
+      "star_term": 4.201179,
+      "title": "Spree Commerce: open-source B2B and marketplace ecommerce",
+      "roles": [
+        "analyst",
+        "hermes"
+      ],
+      "best_role": "analyst",
+      "best_score": 11.201179,
+      "per_role": {
+        "analyst": {
+          "kw": 7,
+          "star_term": 4.201179,
+          "score": 11.201179
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 4.201179,
+          "score": 5.201179
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 4.201179,
+          "score": 7.201179
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "spree"
+    },
+    {
+      "id": "mcp.io.github.ruvnet-ruflo",
+      "stars": 84293,
+      "star_term": 4.925797,
+      "title": "Ruflo",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 10.925797,
+      "per_role": {
+        "coder": {
+          "kw": 2,
+          "star_term": 4.925797,
+          "score": 6.925797
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 4.925797,
+          "score": 10.925797
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "ruflo"
+    },
+    {
+      "id": "mcp.io.github.jerbouma-financetoolkit",
+      "stars": 5628,
+      "star_term": 3.750431,
+      "title": "Finance Toolkit",
+      "roles": [
+        "analyst",
+        "hermes"
+      ],
+      "best_role": "analyst",
+      "best_score": 10.750431,
+      "per_role": {
+        "analyst": {
+          "kw": 7,
+          "star_term": 3.750431,
+          "score": 10.750431
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 3.750431,
+          "score": 6.750431
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.llmsresearch-paperbanana",
+      "stars": 2535,
+      "star_term": 3.404149,
+      "title": "PaperBanana",
+      "roles": [
+        "researcher",
+        "hermes"
+      ],
+      "best_role": "researcher",
+      "best_score": 10.404149,
+      "per_role": {
+        "designer": {
+          "kw": 1,
+          "star_term": 3.404149,
+          "score": 4.404149
+        },
+        "researcher": {
+          "kw": 7,
+          "star_term": 3.404149,
+          "score": 10.404149
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 3.404149,
+          "score": 4.404149
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 3.404149,
+          "score": 4.404149
+        },
+        "hermes": {
+          "kw": 5,
+          "star_term": 3.404149,
+          "score": 8.404149
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.dev.remocn-remocn",
+      "stars": 2190,
+      "star_term": 3.340642,
+      "title": "Remocn: Remotion MCP server",
+      "roles": [
+        "hermes",
+        "ops"
+      ],
+      "best_role": "hermes",
+      "best_score": 10.340642,
+      "per_role": {
+        "designer": {
+          "kw": 1,
+          "star_term": 3.340642,
+          "score": 4.340642
+        },
+        "researcher": {
+          "kw": 2,
+          "star_term": 3.340642,
+          "score": 5.340642
+        },
+        "ops": {
+          "kw": 3,
+          "star_term": 3.340642,
+          "score": 6.340642
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 3.340642,
+          "score": 4.340642
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 3.340642,
+          "score": 10.340642
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.get-concord-ai-concord-mcp",
+      "stars": 2159,
+      "star_term": 3.334454,
+      "title": "Concord MCP",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 10.334454,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.334454,
+          "score": 4.334454
+        },
+        "hermes": {
+          "kw": 7,
+          "star_term": 3.334454,
+          "score": 10.334454
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.chrisryugj-kordoc",
+      "stars": 3326,
+      "star_term": 3.522053,
+      "title": "kordoc",
+      "roles": [
+        "writer",
+        "researcher"
+      ],
+      "best_role": "writer",
+      "best_score": 9.522053,
+      "per_role": {
+        "designer": {
+          "kw": 1,
+          "star_term": 3.522053,
+          "score": 4.522053
+        },
+        "researcher": {
+          "kw": 2,
+          "star_term": 3.522053,
+          "score": 5.522053
+        },
+        "writer": {
+          "kw": 6,
+          "star_term": 3.522053,
+          "score": 9.522053
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.chrisryugj-korean-law-mcp",
+      "stars": 3001,
+      "star_term": 3.477411,
+      "title": "Korean Law MCP",
+      "roles": [
+        "hermes",
+        "researcher"
+      ],
+      "best_role": "hermes",
+      "best_score": 9.477411,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.477411,
+          "score": 4.477411
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 3.477411,
+          "score": 9.477411
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.jgravelle-jcodemunch-mcp",
+      "stars": 2901,
+      "star_term": 3.462697,
+      "title": "jCodemunch MCP",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 9.462697,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.462697,
+          "score": 4.462697
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 3.462697,
+          "score": 9.462697
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.brightdata-brightdata-mcp",
+      "stars": 2805,
+      "star_term": 3.448088,
+      "title": "",
+      "roles": [
+        "hermes",
+        "crawler"
+      ],
+      "best_role": "hermes",
+      "best_score": 9.448088,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.448088,
+          "score": 4.448088
+        },
+        "crawler": {
+          "kw": 4,
+          "star_term": 3.448088,
+          "score": 7.448088
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 3.448088,
+          "score": 4.448088
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 3.448088,
+          "score": 4.448088
+        },
+        "hermes": {
+          "kw": 6,
+          "star_term": 3.448088,
+          "score": 9.448088
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.open-metadata-openmetadata-mcp",
+      "stars": 16029,
+      "star_term": 4.204934,
+      "title": "OpenMetadata",
+      "roles": [
+        "hermes",
+        "researcher"
+      ],
+      "best_role": "hermes",
+      "best_score": 9.204934,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 4.204934,
+          "score": 5.204934
+        },
+        "analyst": {
+          "kw": 1,
+          "star_term": 4.204934,
+          "score": 5.204934
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 4.204934,
+          "score": 5.204934
+        },
+        "hermes": {
+          "kw": 5,
+          "star_term": 4.204934,
+          "score": 9.204934
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "openmetadata"
+    },
+    {
+      "id": "mcp.app.pascal-editor",
+      "stars": 26218,
+      "star_term": 4.418616,
+      "title": "Pascal 3D Editor",
+      "roles": [
+        "designer",
+        "hermes"
+      ],
+      "best_role": "designer",
+      "best_score": 8.418616,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 4.418616,
+          "score": 5.418616
+        },
+        "reviewer": {
+          "kw": 1,
+          "star_term": 4.418616,
+          "score": 5.418616
+        },
+        "designer": {
+          "kw": 4,
+          "star_term": 4.418616,
+          "score": 8.418616
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 4.418616,
+          "score": 5.418616
+        },
+        "hermes": {
+          "kw": 2,
+          "star_term": 4.418616,
+          "score": 6.418616
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "pascal-editor"
+    },
+    {
+      "id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+      "stars": 24141,
+      "star_term": 4.382773,
+      "title": "AutoClip",
+      "roles": [
+        "hermes",
+        "writer"
+      ],
+      "best_role": "hermes",
+      "best_score": 8.382773,
+      "per_role": {
+        "writer": {
+          "kw": 1,
+          "star_term": 4.382773,
+          "score": 5.382773
+        },
+        "hermes": {
+          "kw": 4,
+          "star_term": 4.382773,
+          "score": 8.382773
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "ok",
+      "slug_cu29": "autoclip"
+    },
+    {
+      "id": "mcp.io.github.zereight-gitlab-mcp",
+      "stars": 2153,
+      "star_term": 3.333246,
+      "title": "",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 8.333246,
+      "per_role": {
+        "coder": {
+          "kw": 4,
+          "star_term": 3.333246,
+          "score": 7.333246
+        },
+        "ops": {
+          "kw": 2,
+          "star_term": 3.333246,
+          "score": 5.333246
+        },
+        "hermes": {
+          "kw": 5,
+          "star_term": 3.333246,
+          "score": 8.333246
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.mobile-next-mobile-mcp",
+      "stars": 11339,
+      "star_term": 4.054613,
+      "title": "",
+      "roles": [
+        "hermes",
+        "designer"
+      ],
+      "best_role": "hermes",
+      "best_score": 8.054613,
+      "per_role": {
+        "designer": {
+          "kw": 1,
+          "star_term": 4.054613,
+          "score": 5.054613
+        },
+        "hermes": {
+          "kw": 4,
+          "star_term": 4.054613,
+          "score": 8.054613
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "mobile"
+    },
+    {
+      "id": "mcp.io.github.modelscope-funasr-mcp",
+      "stars": 21304,
+      "star_term": 4.328482,
+      "title": "FunASR",
+      "roles": [
+        "hermes"
+      ],
+      "best_role": "hermes",
+      "best_score": 7.328482,
+      "per_role": {
+        "hermes": {
+          "kw": 3,
+          "star_term": 4.328482,
+          "score": 7.328482
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.ai.klavis-strata",
+      "stars": 5824,
+      "star_term": 3.765296,
+      "title": "",
+      "roles": [
+        "hermes",
+        "ops"
+      ],
+      "best_role": "hermes",
+      "best_score": 6.765296,
+      "per_role": {
+        "ops": {
+          "kw": 1,
+          "star_term": 3.765296,
+          "score": 4.765296
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 3.765296,
+          "score": 6.765296
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.knockoutez-wigolo",
+      "stars": 5624,
+      "star_term": 3.750123,
+      "title": "",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 6.750123,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.750123,
+          "score": 4.750123
+        },
+        "crawler": {
+          "kw": 1,
+          "star_term": 3.750123,
+          "score": 4.750123
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 3.750123,
+          "score": 4.750123
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 3.750123,
+          "score": 6.750123
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.goodnight000-api-anything",
+      "stars": 4457,
+      "star_term": 3.64914,
+      "title": "API Anything",
+      "roles": [
+        "crawler"
+      ],
+      "best_role": "crawler",
+      "best_score": 6.64914,
+      "per_role": {
+        "crawler": {
+          "kw": 3,
+          "star_term": 3.64914,
+          "score": 6.64914
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.software-mansion-argent",
+      "stars": 3369,
+      "star_term": 3.52763,
+      "title": "Argent",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 6.52763,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.52763,
+          "score": 4.52763
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 3.52763,
+          "score": 4.52763
+        },
+        "hermes": {
+          "kw": 3,
+          "star_term": 3.52763,
+          "score": 6.52763
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.xerj-org-xerj",
+      "stars": 27217,
+      "star_term": 4.434856,
+      "title": "XERJ",
+      "roles": [
+        "researcher",
+        "coder"
+      ],
+      "best_role": "researcher",
+      "best_score": 6.434856,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 4.434856,
+          "score": 5.434856
+        },
+        "researcher": {
+          "kw": 2,
+          "star_term": 4.434856,
+          "score": 6.434856
+        },
+        "writer": {
+          "kw": 1,
+          "star_term": 4.434856,
+          "score": 5.434856
+        },
+        "hermes": {
+          "kw": 1,
+          "star_term": 4.434856,
+          "score": 5.434856
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "xerj"
+    },
+    {
+      "id": "mcp.io.github.activepieces-activepieces",
+      "stars": 26087,
+      "star_term": 4.416441,
+      "title": "Activepieces",
+      "roles": [
+        "hermes",
+        "coder"
+      ],
+      "best_role": "hermes",
+      "best_score": 6.416441,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 4.416441,
+          "score": 5.416441
+        },
+        "crawler": {
+          "kw": 1,
+          "star_term": 4.416441,
+          "score": 5.416441
+        },
+        "hermes": {
+          "kw": 2,
+          "star_term": 4.416441,
+          "score": 6.416441
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "activepieces"
+    },
+    {
+      "id": "mcp.io.github.marker-inc-korea-autorag",
+      "stars": 6983,
+      "star_term": 3.844104,
+      "title": "AutoRAG / Dazzi",
+      "roles": [
+        "researcher"
+      ],
+      "best_role": "researcher",
+      "best_score": 5.844104,
+      "per_role": {
+        "researcher": {
+          "kw": 2,
+          "star_term": 3.844104,
+          "score": 5.844104
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "autorag"
+    },
+    {
+      "id": "mcp.io.github.txn2-kubefwd",
+      "stars": 4188,
+      "star_term": 3.62211,
+      "title": "",
+      "roles": [
+        "ops",
+        "coder"
+      ],
+      "best_role": "ops",
+      "best_score": 5.62211,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.62211,
+          "score": 4.62211
+        },
+        "ops": {
+          "kw": 2,
+          "star_term": 3.62211,
+          "score": 5.62211
+        }
+      },
+      "supported_transport": false,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.ffroliva-gflow-cli",
+      "stars": 2233,
+      "star_term": 3.349083,
+      "title": "gflow-cli",
+      "roles": [
+        "hermes",
+        "designer"
+      ],
+      "best_role": "hermes",
+      "best_score": 5.349083,
+      "per_role": {
+        "designer": {
+          "kw": 1,
+          "star_term": 3.349083,
+          "score": 4.349083
+        },
+        "ops": {
+          "kw": 1,
+          "star_term": 3.349083,
+          "score": 4.349083
+        },
+        "hermes": {
+          "kw": 2,
+          "star_term": 3.349083,
+          "score": 5.349083
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.speedyapply-jobspy",
+      "stars": 5036,
+      "star_term": 3.702172,
+      "title": "JobSpy",
+      "roles": [
+        "researcher"
+      ],
+      "best_role": "researcher",
+      "best_score": 4.702172,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.702172,
+          "score": 4.702172
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.ai.vexa-vexa",
+      "stars": 3083,
+      "star_term": 3.489114,
+      "title": "Vexa",
+      "roles": [
+        "hermes"
+      ],
+      "best_role": "hermes",
+      "best_score": 4.489114,
+      "per_role": {
+        "hermes": {
+          "kw": 1,
+          "star_term": 3.489114,
+          "score": 4.489114
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.letsfg-letsfg",
+      "stars": 2334,
+      "star_term": 3.368287,
+      "title": "LetsFG — Flights & Hotels",
+      "roles": [
+        "researcher"
+      ],
+      "best_role": "researcher",
+      "best_score": 4.368287,
+      "per_role": {
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.368287,
+          "score": 4.368287
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.zhuyansen-new-term-radar",
+      "stars": 2285,
+      "star_term": 3.359076,
+      "title": "New-Term Radar",
+      "roles": [
+        "coder",
+        "researcher"
+      ],
+      "best_role": "coder",
+      "best_score": 4.359076,
+      "per_role": {
+        "coder": {
+          "kw": 1,
+          "star_term": 3.359076,
+          "score": 4.359076
+        },
+        "researcher": {
+          "kw": 1,
+          "star_term": 3.359076,
+          "score": 4.359076
+        }
+      },
+      "supported_transport": true,
+      "probe_status_cu29": "unprobed",
+      "slug_cu29": ""
+    },
+    {
+      "id": "mcp.io.github.mutonby-openshorts",
+      "stars": 10555,
+      "star_term": 4.023499,
+      "title": "",
+      "roles": [],
+      "best_role": "",
+      "best_score": 0.0,
+      "per_role": {},
+      "supported_transport": true,
+      "probe_status_cu29": "failed",
+      "slug_cu29": "openshorts"
+    }
+  ],
+  "role_scores": {
+    "coder": [
+      {
+        "id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "kw": 15,
+        "star_term": 4.699048,
+        "score": 19.699048
+      },
+      {
+        "id": "mcp.io.github.vitali87-code-graph-rag",
+        "kw": 9,
+        "star_term": 3.738939,
+        "score": 12.738939
+      },
+      {
+        "id": "mcp.io.github.cocoindex-io-cocoindex-code",
+        "kw": 9,
+        "star_term": 3.478566,
+        "score": 12.478566
+      },
+      {
+        "id": "mcp.io.github.oraios-serena",
+        "kw": 4,
+        "star_term": 4.508206,
+        "score": 8.508206
+      },
+      {
+        "id": "mcp.io.github.zereight-gitlab-mcp",
+        "kw": 4,
+        "star_term": 3.333246,
+        "score": 7.333246
+      },
+      {
+        "id": "mcp.io.github.ruvnet-ruflo",
+        "kw": 2,
+        "star_term": 4.925797,
+        "score": 6.925797
+      },
+      {
+        "id": "mcp.io.github.ivanmurzak-unity-mcp",
+        "kw": 3,
+        "star_term": 3.685204,
+        "score": 6.685204
+      },
+      {
+        "id": "mcp.io.github.xerj-org-xerj",
+        "kw": 1,
+        "star_term": 4.434856,
+        "score": 5.434856
+      },
+      {
+        "id": "mcp.io.github.activepieces-activepieces",
+        "kw": 1,
+        "star_term": 4.416441,
+        "score": 5.416441
+      },
+      {
+        "id": "mcp.io.github.knockoutez-wigolo",
+        "kw": 1,
+        "star_term": 3.750123,
+        "score": 4.750123
+      },
+      {
+        "id": "mcp.io.github.txn2-kubefwd",
+        "kw": 1,
+        "star_term": 3.62211,
+        "score": 4.62211
+      },
+      {
+        "id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+        "kw": 1,
+        "star_term": 3.541953,
+        "score": 4.541953
+      },
+      {
+        "id": "mcp.io.github.software-mansion-argent",
+        "kw": 1,
+        "star_term": 3.52763,
+        "score": 4.52763
+      },
+      {
+        "id": "mcp.io.github.jgravelle-jcodemunch-mcp",
+        "kw": 1,
+        "star_term": 3.462697,
+        "score": 4.462697
+      },
+      {
+        "id": "mcp.io.github.zhuyansen-new-term-radar",
+        "kw": 1,
+        "star_term": 3.359076,
+        "score": 4.359076
+      },
+      {
+        "id": "mcp.io.github.get-concord-ai-concord-mcp",
+        "kw": 1,
+        "star_term": 3.334454,
+        "score": 4.334454
+      }
+    ],
+    "reviewer": [
+      {
+        "id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "kw": 9,
+        "star_term": 4.001171,
+        "score": 13.001171
+      }
+    ],
+    "designer": [
+      {
+        "id": "mcp.app.pascal-editor",
+        "kw": 4,
+        "star_term": 4.418616,
+        "score": 8.418616
+      },
+      {
+        "id": "mcp.io.github.mobile-next-mobile-mcp",
+        "kw": 1,
+        "star_term": 4.054613,
+        "score": 5.054613
+      },
+      {
+        "id": "mcp.io.github.ffroliva-gflow-cli",
+        "kw": 1,
+        "star_term": 3.349083,
+        "score": 4.349083
+      }
+    ],
+    "researcher": [
+      {
+        "id": "mcp.io.github.54yyyu-zotero-mcp",
+        "kw": 10,
+        "star_term": 3.807806,
+        "score": 13.807806
+      },
+      {
+        "id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "kw": 8,
+        "star_term": 3.523876,
+        "score": 11.523876
+      },
+      {
+        "id": "mcp.io.github.llmsresearch-paperbanana",
+        "kw": 7,
+        "star_term": 3.404149,
+        "score": 10.404149
+      },
+      {
+        "id": "mcp.io.github.xerj-org-xerj",
+        "kw": 2,
+        "star_term": 4.434856,
+        "score": 6.434856
+      },
+      {
+        "id": "mcp.io.github.marker-inc-korea-autorag",
+        "kw": 2,
+        "star_term": 3.844104,
+        "score": 5.844104
+      },
+      {
+        "id": "mcp.io.github.upstash-context7",
+        "kw": 1,
+        "star_term": 4.822077,
+        "score": 5.822077
+      },
+      {
+        "id": "mcp.io.github.chrisryugj-kordoc",
+        "kw": 2,
+        "star_term": 3.522053,
+        "score": 5.522053
+      },
+      {
+        "id": "mcp.io.github.open-metadata-openmetadata-mcp",
+        "kw": 1,
+        "star_term": 4.204934,
+        "score": 5.204934
+      },
+      {
+        "id": "mcp.io.github.vitali87-code-graph-rag",
+        "kw": 1,
+        "star_term": 3.738939,
+        "score": 4.738939
+      },
+      {
+        "id": "mcp.io.github.speedyapply-jobspy",
+        "kw": 1,
+        "star_term": 3.702172,
+        "score": 4.702172
+      },
+      {
+        "id": "mcp.io.github.cocoindex-io-cocoindex-code",
+        "kw": 1,
+        "star_term": 3.478566,
+        "score": 4.478566
+      },
+      {
+        "id": "mcp.io.github.chrisryugj-korean-law-mcp",
+        "kw": 1,
+        "star_term": 3.477411,
+        "score": 4.477411
+      },
+      {
+        "id": "mcp.io.github.can4hou6joeng4-boss-agent-cli",
+        "kw": 1,
+        "star_term": 3.373647,
+        "score": 4.373647
+      },
+      {
+        "id": "mcp.io.github.letsfg-letsfg",
+        "kw": 1,
+        "star_term": 3.368287,
+        "score": 4.368287
+      },
+      {
+        "id": "mcp.io.github.zhuyansen-new-term-radar",
+        "kw": 1,
+        "star_term": 3.359076,
+        "score": 4.359076
+      }
+    ],
+    "crawler": [
+      {
+        "id": "mcp.io.github.firecrawl-firecrawl-mcp-server",
+        "kw": 13,
+        "star_term": 3.906551,
+        "score": 16.906551
+      },
+      {
+        "id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+        "kw": 11,
+        "star_term": 4.803512,
+        "score": 15.803512
+      },
+      {
+        "id": "mcp.io.github.d4vinci-scrapling",
+        "kw": 9,
+        "star_term": 5.0,
+        "score": 14.0
+      },
+      {
+        "id": "mcp.com.apify-apify-mcp-server",
+        "kw": 7,
+        "star_term": 4.316662,
+        "score": 11.316662
+      },
+      {
+        "id": "mcp.io.github.brightdata-brightdata-mcp",
+        "kw": 4,
+        "star_term": 3.448088,
+        "score": 7.448088
+      },
+      {
+        "id": "mcp.io.github.goodnight000-api-anything",
+        "kw": 3,
+        "star_term": 3.64914,
+        "score": 6.64914
+      }
+    ],
+    "analyst": [
+      {
+        "id": "mcp.io.github.bytebase-dbhub",
+        "kw": 11,
+        "star_term": 3.61637,
+        "score": 14.61637
+      },
+      {
+        "id": "mcp.io.github.haris-musa-excel-mcp-server",
+        "kw": 10,
+        "star_term": 3.645521,
+        "score": 13.645521
+      },
+      {
+        "id": "mcp.io.github.atilaahmettaner-tradingmcp",
+        "kw": 9,
+        "star_term": 3.733598,
+        "score": 12.733598
+      },
+      {
+        "id": "mcp.io.github.spree-ecommerce-b2b-marketplace",
+        "kw": 7,
+        "star_term": 4.201179,
+        "score": 11.201179
+      },
+      {
+        "id": "mcp.io.github.jerbouma-financetoolkit",
+        "kw": 7,
+        "star_term": 3.750431,
+        "score": 10.750431
+      }
+    ],
+    "ops": [
+      {
+        "id": "mcp.io.github.skyhook-io-radar",
+        "kw": 9,
+        "star_term": 3.647089,
+        "score": 12.647089
+      },
+      {
+        "id": "mcp.io.github.github-github-mcp-server",
+        "kw": 3,
+        "star_term": 4.547393,
+        "score": 7.547393
+      },
+      {
+        "id": "mcp.dev.remocn-remocn",
+        "kw": 3,
+        "star_term": 3.340642,
+        "score": 6.340642
+      },
+      {
+        "id": "mcp.io.github.txn2-kubefwd",
+        "kw": 2,
+        "star_term": 3.62211,
+        "score": 5.62211
+      },
+      {
+        "id": "mcp.ai.klavis-strata",
+        "kw": 1,
+        "star_term": 3.765296,
+        "score": 4.765296
+      }
+    ],
+    "writer": [
+      {
+        "id": "mcp.io.github.amruthpillai-reactive-resume",
+        "kw": 8,
+        "star_term": 4.668414,
+        "score": 12.668414
+      },
+      {
+        "id": "mcp.io.github.chrisryugj-kordoc",
+        "kw": 6,
+        "star_term": 3.522053,
+        "score": 9.522053
+      },
+      {
+        "id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+        "kw": 1,
+        "star_term": 4.382773,
+        "score": 5.382773
+      }
+    ],
+    "hermes": [
+      {
+        "id": "mcp.io.github.awslabs-mcp-server-for-oscal",
+        "kw": 14,
+        "star_term": 4.001171,
+        "score": 18.001171
+      },
+      {
+        "id": "mcp.io.github.firecrawl-firecrawl-mcp-server",
+        "kw": 14,
+        "star_term": 3.906551,
+        "score": 17.906551
+      },
+      {
+        "id": "mcp.io.github.haris-musa-excel-mcp-server",
+        "kw": 12,
+        "star_term": 3.645521,
+        "score": 15.645521
+      },
+      {
+        "id": "mcp.io.github.deusdata-codebase-memory-mcp",
+        "kw": 10,
+        "star_term": 4.699048,
+        "score": 14.699048
+      },
+      {
+        "id": "mcp.io.github.ivanmurzak-unity-mcp",
+        "kw": 9,
+        "star_term": 3.685204,
+        "score": 12.685204
+      },
+      {
+        "id": "mcp.io.github.github-github-mcp-server",
+        "kw": 8,
+        "star_term": 4.547393,
+        "score": 12.547393
+      },
+      {
+        "id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+        "kw": 9,
+        "star_term": 3.541953,
+        "score": 12.541953
+      },
+      {
+        "id": "mcp.io.github.upstash-context7",
+        "kw": 7,
+        "star_term": 4.822077,
+        "score": 11.822077
+      },
+      {
+        "id": "mcp.io.github.skyhook-io-radar",
+        "kw": 8,
+        "star_term": 3.647089,
+        "score": 11.647089
+      },
+      {
+        "id": "mcp.io.github.oraios-serena",
+        "kw": 7,
+        "star_term": 4.508206,
+        "score": 11.508206
+      },
+      {
+        "id": "mcp.io.github.can4hou6joeng4-boss-agent-cli",
+        "kw": 8,
+        "star_term": 3.373647,
+        "score": 11.373647
+      },
+      {
+        "id": "mcp.com.apify-apify-mcp-server",
+        "kw": 7,
+        "star_term": 4.316662,
+        "score": 11.316662
+      },
+      {
+        "id": "mcp.io.github.kajisho5-ffmpeg-skill",
+        "kw": 7,
+        "star_term": 4.220291,
+        "score": 11.220291
+      },
+      {
+        "id": "mcp.io.github.d4vinci-scrapling",
+        "kw": 6,
+        "star_term": 5.0,
+        "score": 11.0
+      },
+      {
+        "id": "mcp.io.github.ruvnet-ruflo",
+        "kw": 6,
+        "star_term": 4.925797,
+        "score": 10.925797
+      },
+      {
+        "id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+        "kw": 7,
+        "star_term": 3.523876,
+        "score": 10.523876
+      },
+      {
+        "id": "mcp.dev.remocn-remocn",
+        "kw": 7,
+        "star_term": 3.340642,
+        "score": 10.340642
+      },
+      {
+        "id": "mcp.io.github.get-concord-ai-concord-mcp",
+        "kw": 7,
+        "star_term": 3.334454,
+        "score": 10.334454
+      },
+      {
+        "id": "mcp.io.github.54yyyu-zotero-mcp",
+        "kw": 6,
+        "star_term": 3.807806,
+        "score": 9.807806
+      },
+      {
+        "id": "mcp.io.github.chromedevtools-chrome-devtools-mcp",
+        "kw": 5,
+        "star_term": 4.803512,
+        "score": 9.803512
+      },
+      {
+        "id": "mcp.io.github.chrisryugj-korean-law-mcp",
+        "kw": 6,
+        "star_term": 3.477411,
+        "score": 9.477411
+      },
+      {
+        "id": "mcp.io.github.jgravelle-jcodemunch-mcp",
+        "kw": 6,
+        "star_term": 3.462697,
+        "score": 9.462697
+      },
+      {
+        "id": "mcp.io.github.brightdata-brightdata-mcp",
+        "kw": 6,
+        "star_term": 3.448088,
+        "score": 9.448088
+      },
+      {
+        "id": "mcp.io.github.open-metadata-openmetadata-mcp",
+        "kw": 5,
+        "star_term": 4.204934,
+        "score": 9.204934
+      },
+      {
+        "id": "mcp.io.github.llmsresearch-paperbanana",
+        "kw": 5,
+        "star_term": 3.404149,
+        "score": 8.404149
+      },
+      {
+        "id": "mcp.io.github.zhouxiaoka-autoclip-mcp",
+        "kw": 4,
+        "star_term": 4.382773,
+        "score": 8.382773
+      },
+      {
+        "id": "mcp.io.github.zereight-gitlab-mcp",
+        "kw": 5,
+        "star_term": 3.333246,
+        "score": 8.333246
+      },
+      {
+        "id": "mcp.io.github.mobile-next-mobile-mcp",
+        "kw": 4,
+        "star_term": 4.054613,
+        "score": 8.054613
+      },
+      {
+        "id": "mcp.io.github.modelscope-funasr-mcp",
+        "kw": 3,
+        "star_term": 4.328482,
+        "score": 7.328482
+      },
+      {
+        "id": "mcp.io.github.spree-ecommerce-b2b-marketplace",
+        "kw": 3,
+        "star_term": 4.201179,
+        "score": 7.201179
+      },
+      {
+        "id": "mcp.ai.klavis-strata",
+        "kw": 3,
+        "star_term": 3.765296,
+        "score": 6.765296
+      },
+      {
+        "id": "mcp.io.github.jerbouma-financetoolkit",
+        "kw": 3,
+        "star_term": 3.750431,
+        "score": 6.750431
+      },
+      {
+        "id": "mcp.io.github.knockoutez-wigolo",
+        "kw": 3,
+        "star_term": 3.750123,
+        "score": 6.750123
+      },
+      {
+        "id": "mcp.io.github.amruthpillai-reactive-resume",
+        "kw": 2,
+        "star_term": 4.668414,
+        "score": 6.668414
+      },
+      {
+        "id": "mcp.io.github.bytebase-dbhub",
+        "kw": 3,
+        "star_term": 3.61637,
+        "score": 6.61637
+      },
+      {
+        "id": "mcp.io.github.software-mansion-argent",
+        "kw": 3,
+        "star_term": 3.52763,
+        "score": 6.52763
+      },
+      {
+        "id": "mcp.app.pascal-editor",
+        "kw": 2,
+        "star_term": 4.418616,
+        "score": 6.418616
+      },
+      {
+        "id": "mcp.io.github.activepieces-activepieces",
+        "kw": 2,
+        "star_term": 4.416441,
+        "score": 6.416441
+      },
+      {
+        "id": "mcp.io.github.ffroliva-gflow-cli",
+        "kw": 2,
+        "star_term": 3.349083,
+        "score": 5.349083
+      },
+      {
+        "id": "mcp.io.github.atilaahmettaner-tradingmcp",
+        "kw": 1,
+        "star_term": 3.733598,
+        "score": 4.733598
+      },
+      {
+        "id": "mcp.ai.vexa-vexa",
+        "kw": 1,
+        "star_term": 3.489114,
+        "score": 4.489114
+      }
+    ]
+  }
+}

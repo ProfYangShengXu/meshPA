@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "design-principles-srbhr-resume-matcher",
+  "description": "Swiss International Style for Resume Matcher. Invoke ONLY when designing new UI components or modifying existing component styles.",
+  "repo": "srbhr/Resume-Matcher",
+  "path": ".claude/skills/design-principles/skill.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 25765,
+  "source": "github.com/srbhr/Resume-Matcher",
+  "source_url": "https://github.com/srbhr/Resume-Matcher/blob/main/.claude/skills/design-principles/skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

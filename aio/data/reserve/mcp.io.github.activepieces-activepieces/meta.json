@@ -1,0 +1,26 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.activepieces/activepieces",
+  "title": "Activepieces",
+  "version": "1.0.0",
+  "description": "Build and run agents and automations across hundreds of apps using natural language.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/activepieces/activepieces",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cloud.activepieces.com/mcp/platform"
+    }
+  ],
+  "packages": [],
+  "registry_status": "active",
+  "published_at": "2026-10-06T10:41:46.70598Z",
+  "updated_at": "2026-12-14T11:32:08Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 26087,
+  "stars_source": "github",
+  "github_repo": "activepieces/activepieces"
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "mcp-server",
+  "name": "dev.remocn/remocn",
+  "title": "Remocn: Remotion MCP server",
+  "version": "1.0.0",
+  "description": "Hosted MCP for Remotion videos: search Remocn components, read docs, plan a video, preview it.",
+  "websiteUrl": "https://remocn.dev/docs/getting-started/mcp-server",
+  "repository": {
+    "url": "https://github.com/Remocn/remocn",
+    "source": "github",
+    "id": "1204316823"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://remocn.dev/mcp"
+    }
+  ],
+  "packages": [],
+  "registry_status": "active",
+  "published_at": "2026-11-10T15:10:54.443557Z",
+  "updated_at": "2026-12-14T07:47:45Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2190,
+  "stars_source": "github",
+  "github_repo": "Remocn/remocn"
+}

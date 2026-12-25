@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "1Panel-dev/MaxKB",
+  "title": "",
+  "version": "",
+  "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/1Panel-dev/MaxKB",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:05:29Z",
+  "updated_at": "2026-12-14T11:05:29Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 23306,
+  "stars_source": "github",
+  "github_repo": "1Panel-dev/MaxKB"
+}

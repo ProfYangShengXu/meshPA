@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "scientific-critical-thinking-sonofmagic-weapp-tailwindcss",
+  "description": "Evaluate research rigor. Assess methodology, experimental design, statistical validity, biases, confounding, evidence quality (GRADE, Cochrane ROB), for critical analysis of scientific claims.",
+  "repo": "sonofmagic/weapp-tailwindcss",
+  "path": ".codex/skills/scientific-critical-thinking/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 1729,
+  "source": "github.com/sonofmagic/weapp-tailwindcss",
+  "source_url": "https://github.com/sonofmagic/weapp-tailwindcss/blob/main/.codex/skills/scientific-critical-thinking/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

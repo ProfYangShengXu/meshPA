@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "bytedance/UI-TARS-desktop",
+  "title": "",
+  "version": "",
+  "description": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/bytedance/UI-TARS-desktop",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-10-09T01:29:53Z",
+  "updated_at": "2026-10-09T01:29:53Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 39593,
+  "stars_source": "github",
+  "github_repo": "bytedance/UI-TARS-desktop"
+}

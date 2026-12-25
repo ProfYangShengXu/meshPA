@@ -1,0 +1,29 @@
+retrieval:
+  k: 3
+  k_rrf: 60
+  max_descriptions: 3
+  dense_model: bge-small-zh-v1.5
+  # 只读本地权重，不联网下载。换机器时把第一项指向自己的模型目录即可。
+  dense_model_paths:
+    - data/models/bge-small-zh-v1.5
+    - C:/Users/45140/Desktop/code/memory-bridge/models/bge-small-zh-v1.5
+    - /mnt/c/Users/45140/Desktop/code/memory-bridge/models/bge-small-zh-v1.5
+  # [待调] 用 tests/eval/50.jsonl 校准；bge 下 0.50 能把 absent 与 partial 分开。
+  dense_threshold_ok: 0.62
+  dense_threshold_partial: 0.60
+  proper_noun_weight: 0.5
+  group_collapse_min: 3
+  dedupe_similarity: 0.92
+  bm25_weights:
+    name: 3
+    use_when: 1
+    param: 2
+  token_budget: 400
+  skill_weight: 1.02
+  tool_weight: 1.0
+
+skills:
+  # 只读；ingest 不会写这个目录。
+  roots:
+    - C:/Users/45140/AppData/Local/hermes/skills
+    - /mnt/c/Users/45140/AppData/Local/hermes/skills

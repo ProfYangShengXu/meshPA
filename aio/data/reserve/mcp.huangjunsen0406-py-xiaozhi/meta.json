@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "huangjunsen0406/py-xiaozhi",
+  "title": "",
+  "version": "",
+  "description": "Open-source AI assistant ecosystem with MCP integrations, multimodal workflows, IoT support, and cross-platform voice interaction.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/huangjunsen0406/py-xiaozhi",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-11T06:40:52Z",
+  "updated_at": "2026-12-11T06:40:52Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3579,
+  "stars_source": "github",
+  "github_repo": "huangjunsen0406/py-xiaozhi"
+}

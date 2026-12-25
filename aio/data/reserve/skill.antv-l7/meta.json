@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "antv-l7",
+  "description": "Comprehensive guide for AntV L7 geospatial visualization library. Use when users need to:\n(1) Create interactive maps with WebGL rendering\n(2) Visualize geographic data (points, lines, polygons, heatm",
+  "repo": "antvis/L7",
+  "path": "skills/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 3959,
+  "source": "github.com/antvis/L7",
+  "source_url": "https://github.com/antvis/L7/blob/main/skills/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

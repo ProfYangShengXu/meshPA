@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "system-prompts",
+  "description": "name: 'Agent Prompt: Remember skill'",
+  "repo": "Piebald-AI/claude-code-system-prompts",
+  "path": "system-prompts/agent-prompt-remember-skill.md",
+  "branch": "main",
+  "category": "data",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 3438,
+  "source": "github.com/Piebald-AI/claude-code-system-prompts",
+  "source_url": "https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/agent-prompt-remember-skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

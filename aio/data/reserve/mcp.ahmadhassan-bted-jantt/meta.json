@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "AhmadHassan-BTed/Jantt",
+  "title": "",
+  "version": "",
+  "description": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vue, Svelte, Python, and MCP.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/AhmadHassan-BTed/Jantt",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T23:15:48Z",
+  "updated_at": "2026-12-13T23:15:48Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 6232,
+  "stars_source": "github",
+  "github_repo": "AhmadHassan-BTed/Jantt"
+}

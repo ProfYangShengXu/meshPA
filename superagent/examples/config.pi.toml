@@ -1,0 +1,58 @@
+# pi 作为执行器：一次性 CLI + 每条会话一个 MCP 条目。
+#
+# 与 examples/config.toml 的差别只有两处：
+#   1. [executor] 换成 pi（-p --mode json 出结构化事件，不写会话）；
+#   2. 多了 [mcp_entries]：superagent 在 handoff 时把「本会话的身份」写成
+#      pi 读得到的一条 aio-<session> 条目，settle 时删掉。
+#
+# 跑之前把 repo / python / objects / config 四个路径换成自己机器上的绝对路径：
+#   python3 -m xys_superagent.app.cli run --config examples/config.pi.toml --max-passes 1
+
+[app]
+database = "/tmp/xys_superagent_pi.db"
+poll_interval_s = 2.0
+batch_size = 10
+stall_after_s = 1800
+retry_base_s = 2.0
+
+[policy]
+allowed_people = ["me"]
+agent_name = "xys_superagent"
+allowed_actions = ["read", "write", "test"]
+max_rounds = 3
+allowed_scope_roots = ["/mnt"]
+default_scope_paths = ["/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp"]
+
+[sources.local]
+kind = "file"
+path = "/mnt/.tf-work/events.jsonl"
+workspace = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp"
+
+[executor]
+kind = "pi"
+# 本文件按「superagent 自己跑在 WSL 里」写：直接用 bash 起 pi。
+# 如果 superagent 跑在 Windows 侧，把 command 换成
+#   ["wsl","-d","Ubuntu","-u","root","--","bash","-lc","exec /opt/pi/pi ..."]
+# kind="pi"：adapter 会边跑边抽干 stdout（pi 的 JSONL 输出能到 130KB，
+# 不抽干会写满 64KB 管道而死锁），并把 turn_end 翻成 summary + usage。
+# 工单摘要由 CliExecutor 放进 $XYS_SUMMARY，pi 的 prompt 是位置参数。
+mode = "json"
+command = [
+  "bash", "-lc",
+  'exec /opt/pi/pi -p --mode json --no-session --provider deepseek --model deepseek-v4-flash "$XYS_SUMMARY"',
+]
+timeout_s = 900
+
+[profiles]
+objects = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/capability_objects.toml"
+catalog = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/skills/index/catalog.json"
+default = "coding"
+
+# 一条会话一个条目：名字 aio-<session>，命令里 --profile <id>@<rev> 由 host 冻结。
+# 不写这一节 = 这个执行器没有 MCP 面，什么都不发（旧行为）。
+[mcp_entries]
+config = "/root/.pi/agent/mcp.json"
+repo = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp"
+python = "/mnt/c/Users/45140/AppData/Local/Programs/Python/Python312/python.exe"
+objects = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/capability_objects.toml"
+ttl = 7200

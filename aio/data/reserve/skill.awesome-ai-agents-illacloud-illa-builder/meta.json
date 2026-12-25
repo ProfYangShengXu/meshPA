@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "awesome-ai-agents-illacloud-illa-builder",
+  "description": "The chat will provide safety guides, equipment suggestions, reviews, and techniques, with context-driven summary and multimedia tools to enhance understanding.",
+  "repo": "illacloud/illa-builder",
+  "path": "hacktoberfest2023/awesome-ai-agents/Drill-Skill.md",
+  "branch": "main",
+  "category": "data",
+  "tags": [],
+  "author": "illacloud",
+  "license": "Apache-2.0",
+  "stars": 12356,
+  "source": "github.com/illacloud/illa-builder",
+  "source_url": "https://github.com/illacloud/illa-builder/blob/main/hacktoberfest2023/awesome-ai-agents/Drill-Skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

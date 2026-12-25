@@ -1,0 +1,30 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.modelscope/funasr-mcp",
+  "title": "FunASR",
+  "version": "0.1.2",
+  "description": "Transcribe local audio with FunASR and SenseVoice using private, on-device inference.",
+  "websiteUrl": "https://github.com/modelscope/FunASR/tree/main/examples/mcp_server",
+  "repository": {
+    "url": "https://github.com/modelscope/FunASR",
+    "source": "github",
+    "id": "569959091",
+    "subfolder": "examples/mcp_server"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/modelscope/funasr-mcp:0.1.2",
+      "version": null,
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-07-26T12:13:35.527546Z",
+  "updated_at": "2026-12-14T11:13:18Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 21304,
+  "stars_source": "github",
+  "github_repo": "modelscope/FunASR"
+}

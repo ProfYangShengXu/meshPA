@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "qiuzhi",
+  "description": "指导Claude按照二哥的风格撰写求职类文章，包括公司薪资爆料、年终奖盘点、求职攻略、offer选择建议等内容。",
+  "repo": "itwanger/toBeBetterJavaer",
+  "path": ".claude/skills/qiuzhi/SKILL.md",
+  "branch": "main",
+  "category": "writing",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 16619,
+  "source": "github.com/itwanger/toBeBetterJavaer",
+  "source_url": "https://github.com/itwanger/toBeBetterJavaer/blob/main/.claude/skills/qiuzhi/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

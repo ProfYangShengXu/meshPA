@@ -1,0 +1,29 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.cocoindex-io/cocoindex-code",
+  "title": "CocoIndex Code",
+  "version": "0.2.44",
+  "description": "Semantic code search over a local repository, with AST-based chunks and incremental re-indexing.",
+  "websiteUrl": "https://github.com/cocoindex-io/cocoindex-code#mcp-server",
+  "repository": {
+    "url": "https://github.com/cocoindex-io/cocoindex-code",
+    "source": "github",
+    "id": "1146989733"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "cocoindex-code",
+      "version": "0.2.44",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-11-25T17:42:33.137797Z",
+  "updated_at": "2026-12-10T23:24:04Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3009,
+  "stars_source": "github",
+  "github_repo": "cocoindex-io/cocoindex-code"
+}

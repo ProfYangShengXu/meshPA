@@ -1,0 +1,16 @@
+id	name	availability	probe	reason
+tool:asr.transcribe	asr.transcribe	unavailable	stdio.module	服务模块不存在或不可导入：servers.media_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:csv.write	csv.write	unavailable	stdio.module	服务模块不存在或不可导入：servers.data_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:demo.echo	demo.echo	ready	stdio.handshake	initialize + tools/list 成功，含 'echo'
+tool:demo.word_count	demo.word_count	ready	stdio.handshake	initialize + tools/list 成功，含 'word_count'
+tool:echo	echo	ready	cli.resolve	可执行文件可解析：C:\Users\45140\AppData\Local\Programs\Python\Python312\python.exe（只验证存在，未验证具体子命令参数）
+tool:file.read	file.read	unavailable	stdio.module	服务模块不存在或不可导入：servers.fs_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:git.diff	git.diff	ready	cli.resolve	可执行文件可解析：C:\Program Files\Git\cmd\git.EXE（只验证存在，未验证具体子命令参数）
+tool:image.ocr	image.ocr	unavailable	stdio.module	服务模块不存在或不可导入：servers.vision_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:pdf.pages.split	pdf.pages.split	unavailable	stdio.module	服务模块不存在或不可导入：servers.pdf_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:pdf.tables.extract	pdf.tables.extract	unavailable	stdio.module	服务模块不存在或不可导入：servers.pdf_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:pdf.text.extract	pdf.text.extract	unavailable	stdio.module	服务模块不存在或不可导入：servers.pdf_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:shell.run	shell.run	unavailable	stdio.module	服务模块不存在或不可导入：servers.shell_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:task.extract	task.extract	unavailable	stdio.module	服务模块不存在或不可导入：servers.nlp_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）
+tool:web.fetch	web.fetch	unavailable	http.handshake	连接失败：ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ConnectError: All connection attempts failed
+tool:xlsx.read	xlsx.read	unavailable	stdio.module	服务模块不存在或不可导入：servers.data_server（cwd=C:\Users\45140\OneDrive\Desktop\code\All_in_one_mcp）

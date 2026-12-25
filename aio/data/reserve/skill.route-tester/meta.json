@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "route-tester",
+  "description": "Test authenticated routes in the your project using cookie-based authentication. Use this skill when testing API endpoints, validating route functionality, or debugging authentication issues. Includes",
+  "repo": "diet103/claude-code-infrastructure-showcase",
+  "path": ".claude/skills/route-tester",
+  "branch": "main",
+  "category": "testing",
+  "tags": [
+    "route",
+    "tester"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 6654,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/diet103/claude-code-infrastructure-showcase/blob/main/.claude/skills/route-tester",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

@@ -1,0 +1,55 @@
+### 1) dry-run（默认，不写 catalog）
+{
+  "catalog": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\catalog.jsonl",
+  "before_count": 15,
+  "after_count": 15,
+  "added": [],
+  "removed": [],
+  "duplicates": [],
+  "before_digest": "463a20fbef9a4e41c779ec657aff0098f3b0266647b2dfa140843e4aa19c0126",
+  "candidate_digest": "c677ebb2ca129335ee14d0190f5709ee777bba68969de642c6e940eff8bb7c5d",
+  "candidate_bytes": 8565
+}
+switch: dry-run，未改动 catalog（加 --apply 才执行）
+
+### 2) apply（备份前一版 + 原子替换 + 重载核对）
+{
+  "catalog": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\catalog.jsonl",
+  "snapshot": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\snapshots\\catalog-20261213T152534Z-463a20fb.jsonl",
+  "manifest": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\snapshots\\catalog-20261213T152534Z-463a20fb.manifest.json",
+  "before_digest": "463a20fbef9a4e41c779ec657aff0098f3b0266647b2dfa140843e4aa19c0126",
+  "after_digest": "c677ebb2ca129335ee14d0190f5709ee777bba68969de642c6e940eff8bb7c5d",
+  "before_count": 15,
+  "after_count": 15,
+  "reloaded_count": 15,
+  "added": [],
+  "removed": []
+}
+
+### 3) 快照与 manifest
+total 16
+-rwxrwxrwx 1 user user 9432 Dec 13 23:25 catalog-20261213T152534Z-463a20fb.jsonl
+-rwxrwxrwx 1 user user  544 Dec 13 23:25 catalog-20261213T152534Z-463a20fb.manifest.json
+--- manifest ---
+{
+  "created_at": "2026-12-13T15:25:34Z",
+  "catalog": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\catalog.jsonl",
+  "snapshot": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\snapshots\\catalog-20261213T152534Z-463a20fb.jsonl",
+  "before_digest": "463a20fbef9a4e41c779ec657aff0098f3b0266647b2dfa140843e4aa19c0126",
+  "before_count": 15,
+  "candidate_digest": "c677ebb2ca129335ee14d0190f5709ee777bba68969de642c6e940eff8bb7c5d",
+  "after_count": 15,
+  "added": [],
+  "removed": [],
+  "allow_remove": false
+}
+
+### 4) rollback 到前一版
+{
+  "catalog": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\catalog.jsonl",
+  "snapshot": "C:\\Users\\45140\\AppData\\Local\\Temp\\a10_switch_demo\\snapshots\\catalog-20261213T152534Z-463a20fb.jsonl",
+  "digest": "463a20fbef9a4e41c779ec657aff0098f3b0266647b2dfa140843e4aa19c0126"
+}
+
+### 5) 回滚后摘要
+463a20fbef9a4e41c779ec657aff0098f3b0266647b2dfa140843e4aa19c0126  /mnt/c/Users/45140/AppData/Local/Temp/a10_switch_demo/catalog.jsonl

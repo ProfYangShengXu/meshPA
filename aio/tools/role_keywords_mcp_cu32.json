@@ -1,0 +1,52 @@
+{
+  "cu": "CU-32",
+  "note": "MCP 角色词表：ASCII 词按词首前缀匹配（前面不能紧跟 [a-z0-9]），中文按子串；title+name 命中计 ×3，description 命中计 ×1。",
+  "weights": {"title_name": 3, "description": 1},
+  "keywords": {
+    "coder": [
+      "code", "coding", "codebase", "git", "repo", "repository", "refactor",
+      "debug", "shell", "test", "testing", "program", "develop", "build",
+      "compile", "patch", "script", "ide", "sdk"
+    ],
+    "reviewer": [
+      "review", "audit", "security", "lint", "compliance", "vulnerab",
+      "risk", "policy", "verify", "check", "inspect", "assess", "oscal"
+    ],
+    "designer": [
+      "figma", "design", "ui", "ux", "pixel", "screenshot", "image",
+      "graphic", "layout", "visual", "diagram", "draw", "render", "art",
+      "canvas", "3d", "preview", "mock", "theme", "style"
+    ],
+    "researcher": [
+      "paper", "arxiv", "research", "search", "doc", "documentation",
+      "zotero", "citation", "literature", "academic", "scholar", "science",
+      "scientific", "study", "knowledge", "reference", "lookup", "library"
+    ],
+    "crawler": [
+      "scrape", "scrap", "crawl", "browser", "fetch", "web", "website",
+      "url", "site", "page", "navigate", "extract", "download", "chrome",
+      "devtools", "firecrawl", "automation"
+    ],
+    "analyst": [
+      "sql", "database", "db", "query", "chart", "sheet", "excel", "table",
+      "pivot", "data", "analytics", "analysis", "statistic", "finance",
+      "financial", "stock", "trading", "market", "report", "csv", "postgres",
+      "mysql", "sqlite"
+    ],
+    "ops": [
+      "docker", "k8s", "kubernetes", "deploy", "ssh", "monitor", "devops",
+      "container", "cluster", "infra", "server", "cloud", "gitops", "port",
+      "network", "nginx", "system", "terminal", "pipeline", "helm"
+    ],
+    "writer": [
+      "markdown", "doc", "document", "slide", "translate", "write", "writing",
+      "blog", "content", "report", "resume", "note", "text", "pdf", "docx",
+      "caption", "subtitle", "summariz", "copy", "email", "article"
+    ],
+    "hermes": [
+      "skill", "memory", "agent", "mcp", "swarm", "team", "workflow",
+      "automation", "hook", "context", "tool", "plugin", "assistant", "llm",
+      "orchestrat", "multi-agent", "server"
+    ]
+  }
+}

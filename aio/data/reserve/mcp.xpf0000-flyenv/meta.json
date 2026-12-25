@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "xpf0000/FlyEnv",
+  "title": "",
+  "version": "",
+  "description": "Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/xpf0000/FlyEnv",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-07T15:57:44Z",
+  "updated_at": "2026-12-07T15:57:44Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3418,
+  "stars_source": "github",
+  "github_repo": "xpf0000/FlyEnv"
+}

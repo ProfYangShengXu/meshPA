@@ -1,0 +1,34 @@
+{
+  "kind": "mcp-server",
+  "name": "app.pascal/editor",
+  "title": "Pascal 3D Editor",
+  "version": "1.1.6",
+  "description": "Create, inspect, validate, and save editable 3D building scenes with Pascal's MCP server.",
+  "websiteUrl": "https://editor.pascal.app/docs/developers/mcp",
+  "repository": {
+    "url": "https://github.com/pascalorg/editor",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://editor.pascal.app/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@pascal-app/mcp",
+      "version": "1.1.6",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-11-17T19:02:06.289448Z",
+  "updated_at": "2026-12-14T10:39:12Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 26218,
+  "stars_source": "github",
+  "github_repo": "pascalorg/editor"
+}

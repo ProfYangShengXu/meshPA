@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "patterns-langroid-langroid",
+  "description": "Design patterns for the Langroid multi-agent LLM framework. Covers",
+  "repo": "langroid/langroid",
+  "path": "plugins/langroid/skills/patterns/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 3849,
+  "source": "github.com/langroid/langroid",
+  "source_url": "https://github.com/langroid/langroid/blob/main/plugins/langroid/skills/patterns/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

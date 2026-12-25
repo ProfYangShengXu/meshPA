@@ -1,0 +1,10 @@
+tools ['search', 'call']
+call_schema_props ['arguments', 'catalog_digest', 'file_path', 'name', 'skill_digest']
+search.match ok
+search.pilot.skill_digest sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f
+search.pilot.catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733
+call.isError False
+call.sha256 5aff8674231ec5a8cbce87f931622edab71d34ff8be5b91ffb09bcb1f33332f3
+call.has_v2_note True
+expired.isError True
+expired.text {"code":"VERSION_EXPIRED","detail":{"skill_id":"framer-project-automation","requested":"sha256:0000000000000000000000000000000000000000000000000000000000000000","available":["sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f"],"reason":"该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733"},"message":"该技能版本已失效：请求 sha256:0000000000000000000000000000000000000000000000000000000000000000，可用 ['sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f']。原始版本已不可读取，请重新 search 选择后再调用。"}

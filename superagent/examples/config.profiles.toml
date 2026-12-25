@@ -1,0 +1,48 @@
+# §19 runtime demo: one dsh-shaped instance, three sessions, three profiles.
+#
+#   python3 -m xys_superagent.app.cli run --config examples/config.profiles.toml --max-passes 4
+#
+# The executor is a long-lived session host (one pid).  A ticket names its
+# profile/agent; superagent freezes profile revision + catalog digest into a
+# CapabilityBinding and passes it to the session.  The gateway filters search
+# and call with that binding.
+
+[app]
+database = "/mnt/.tf-work/profiles.db"
+poll_interval_s = 0.2
+batch_size = 10
+stall_after_s = 1800
+retry_base_s = 0.2
+host = "superagent"
+
+[policy]
+allowed_people = ["alice", "bob"]
+allowed_bots = ["ci-bot"]
+agent_name = "xys_superagent"
+allowed_actions = ["read", "write", "commit", "test"]
+max_rounds = 2
+allowed_scope_roots = ["/mnt"]
+default_scope_paths = ["."]
+default_executor = "dsh"
+
+[sources.local]
+kind = "file"
+path = "/mnt/.tf-work/events.jsonl"
+workspace = "/mnt/.tf-work"
+
+[executor]
+kind = "session"
+instance_id = "dsh-1"
+command = [
+  "python3",
+  "/mnt/d/code/xys-superagent-prototype/scripts/dsh_session_host.py",
+  "--mcp-root", "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp",
+  "--capabilities", "/mnt/d/code/xys-superagent-prototype/capabilities.toml",
+  "--instance-id", "dsh-1",
+]
+cwd = "/mnt/d/code/xys-superagent-prototype"
+
+[profiles]
+objects = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/capability_objects.toml"
+catalog = "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/skills/index/catalog.json"
+default = "coding"

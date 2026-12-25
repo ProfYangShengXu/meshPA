@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "clojure-write",
+  "description": "Guide Clojure and ClojureScript development using REPL-driven workflow, coding conventions, and best practices. Use when writing, developing, or refactoring Clojure/ClojureScript code.",
+  "repo": "metabase/metabase",
+  "path": ".claude/skills/clojure-write",
+  "branch": "master",
+  "category": "development",
+  "tags": [
+    "clojure",
+    "write"
+  ],
+  "author": "metabase",
+  "license": "NOASSERTION",
+  "stars": 44733,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/metabase/metabase/blob/master/.claude/skills/clojure-write/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "pair-programming",
+  "description": "AI-assisted pair programming with multiple modes (driver/navigator/switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and learning se",
+  "repo": "ruvnet/claude-flow",
+  "path": ".claude/skills/pair-programming",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "pair",
+    "programming"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 9856,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/ruvnet/claude-flow/blob/main/.claude/skills/pair-programming",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

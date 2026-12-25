@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "ghidra",
+  "description": "Reverse engineer binaries using Ghidra's headless analyzer. Decompile executables, extract functions, strings, symbols, and analyze call graphs without GUI.",
+  "repo": "mitsuhiko/agent-stuff",
+  "path": "skills/ghidra",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "ghidra"
+  ],
+  "author": "mitsuhiko",
+  "license": "Apache-2.0",
+  "stars": 512,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/mitsuhiko/agent-stuff/blob/main/skills/ghidra/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

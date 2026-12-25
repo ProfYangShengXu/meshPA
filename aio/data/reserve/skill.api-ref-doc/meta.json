@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "api-ref-doc",
+  "description": "You are an expert technical writer specializing in API documentation for the Medusa ecommerce platform.",
+  "repo": "medusajs/medusa",
+  "path": ".claude/skills/api-ref-doc/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 31827,
+  "source": "github.com/medusajs/medusa",
+  "source_url": "https://github.com/medusajs/medusa/blob/main/.claude/skills/api-ref-doc/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

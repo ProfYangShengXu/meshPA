@@ -1,0 +1,224 @@
+## 0. 环境与试点技能事实
+Python 3.12.3
+hermes .usage.json / framer-project-automation: {'use_count': 0, 'view_count': 0, 'last_used_at': None, 'last_viewed_at': None, 'state': 'active'}
+hermes source digest:
+sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362
+
+## 1. T-A11-1 旧任务仍拿 v1（v2 已发布）
+call exit=0
+f7105e9df51af4bcd6d3e94c97c61385a1566100e54071ea34ff43f586da3c25  docs/A11-v1-body.txt
+f7105e9df51af4bcd6d3e94c97c61385a1566100e54071ea34ff43f586da3c25  docs/A11-old-task-v1-body.txt
+旧任务正文里 v2 注记出现次数: 0
+新任务（重新 search 后）拿 v2:
+call exit=0
+5aff8674231ec5a8cbce87f931622edab71d34ff8be5b91ffb09bcb1f33332f3  docs/A11-new-task-v2-body.txt
+v2 注记出现次数: 1
+
+## 2. T-A11-2 不存在的 digest / 未带 digest / 不存在的 catalog
+{"code": "VERSION_EXPIRED", "detail": {"skill_id": "framer-project-automation", "requested": "sha256:0000000000000000000000000000000000000000000000000000000000000000", "available": ["sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f"], "reason": "该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733"}}
+unknown digest exit=2
+{"code": "VERSION_EXPIRED", "detail": {"skill_id": "framer-project-automation", "requested": "", "available": ["sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362", "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f"], "reason": "原版本不在发布目录里，禁止静默回退到最新版本"}}
+missing digest exit=2
+{"code": "VERSION_EXPIRED", "detail": {"skill_id": "framer-project-automation", "requested": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f", "available": [], "reason": "catalog_digest sha256:1111111111111111111111111111111111111111111111111111111111111111 不在发布索引里"}}
+unknown catalog exit=2
+
+## 3. T-A11-3 dsh 经 MCP stdio 加载（Hermes 本地 use_count=0）
+tools ['search', 'call']
+call_schema_props ['arguments', 'catalog_digest', 'file_path', 'name', 'skill_digest']
+search.match ok
+search.pilot.skill_digest sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f
+search.pilot.catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733
+call.isError False
+call.sha256 5aff8674231ec5a8cbce87f931622edab71d34ff8be5b91ffb09bcb1f33332f3
+call.has_v2_note True
+expired.isError True
+expired.text {"code":"VERSION_EXPIRED","detail":{"skill_id":"framer-project-automation","requested":"sha256:0000000000000000000000000000000000000000000000000000000000000000","available":["sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f"],"reason":"该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733"},"message":"该技能版本已失效：请求 sha256:0000000000000000000000000000000000000000000000000000000000000000，可用 ['sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f']。原始版本已不可读取，请重新 search 选择后再调用。"}
+mcp probe exit=0
+追加宿主验收 outcome -> evt_40004bf89ec74133
+{
+  "detail": "dsh 侧验收通过",
+  "event_id": "evt_2981a0b55f3a4df3",
+  "outcome": "accepted",
+  "ref_event_id": "evt_40004bf89ec74133",
+  "ts": "2026-12-13T15:57:38Z",
+  "type": "outcome"
+}
+
+加载事件（loading + outcome）:
+{
+  "events": [
+    {
+      "caller": "old-task",
+      "catalog_digest": "sha256:89cce1fbf3692c56711d99460c97094cba33cff2c4b26e8d1a1ec87ae356b9dd",
+      "detail": "",
+      "event_id": "evt_09595330362045b3",
+      "file_path": "SKILL.md",
+      "result": "ok",
+      "session": "old-task-001",
+      "skill_digest": "sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:31Z",
+      "type": "loading"
+    },
+    {
+      "caller": "new-task",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "",
+      "event_id": "evt_ea77617bb501439d",
+      "file_path": "SKILL.md",
+      "result": "ok",
+      "session": "new-task-001",
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:32Z",
+      "type": "loading"
+    },
+    {
+      "caller": "task",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "event_id": "evt_79c0fe79dfaa495b",
+      "file_path": "SKILL.md",
+      "result": "error:VERSION_EXPIRED",
+      "session": "",
+      "skill_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:33Z",
+      "type": "loading"
+    },
+    {
+      "caller": "task",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "原版本不在发布目录里，禁止静默回退到最新版本",
+      "event_id": "evt_0f9c5dc12e7d474f",
+      "file_path": "SKILL.md",
+      "result": "error:VERSION_EXPIRED",
+      "session": "",
+      "skill_digest": "",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:34Z",
+      "type": "loading"
+    },
+    {
+      "caller": "task",
+      "catalog_digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "detail": "catalog_digest sha256:1111111111111111111111111111111111111111111111111111111111111111 不在发布索引里",
+      "event_id": "evt_e47fdbd824984dda",
+      "file_path": "SKILL.md",
+      "result": "error:VERSION_EXPIRED",
+      "session": "",
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:36Z",
+      "type": "loading"
+    },
+    {
+      "caller": "dsh",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "",
+      "event_id": "evt_40004bf89ec74133",
+      "file_path": "SKILL.md",
+      "result": "ok",
+      "session": "dsh-a11-mcp-001",
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:37Z",
+      "type": "loading"
+    },
+    {
+      "caller": "dsh",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "event_id": "evt_cac956cf8aaf4e65",
+      "file_path": "SKILL.md",
+      "result": "error:VERSION_EXPIRED",
+      "session": "dsh-a11-mcp-001",
+      "skill_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:37Z",
+      "type": "loading"
+    },
+    {
+      "caller": "dsh",
+      "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+      "detail": "原版本不在发布目录里，禁止静默回退到最新版本",
+      "event_id": "evt_335281becb7d4b92",
+      "file_path": "SKILL.md",
+      "result": "error:VERSION_EXPIRED",
+      "session": "dsh-a11-mcp-001",
+      "skill_digest": "",
+      "skill_id": "framer-project-automation",
+      "ts": "2026-12-13T15:57:37Z",
+      "type": "loading"
+    }
+  ]
+}
+
+使用统计与归档判据（hermes_usage=0）:
+{
+  "archive": false,
+  "hermes_usage": 0,
+  "reason": "有 3 次共享加载（caller={'old-task': 1, 'new-task': 1, 'dsh': 1}，本地账 0），不得因本地统计盲区被误归档",
+  "usage": {
+    "callers": {
+      "dsh": 1,
+      "new-task": 1,
+      "old-task": 1
+    },
+    "event_ids": [
+      "evt_09595330362045b3",
+      "evt_ea77617bb501439d",
+      "evt_40004bf89ec74133"
+    ],
+    "last_loaded_at": "2026-12-13T15:57:37Z",
+    "loads": 3,
+    "skill_id": "framer-project-automation"
+  }
+}
+
+## 4. 发布索引与摘要
+{
+  "catalog_digest": "sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733",
+  "entries": [
+    {
+      "base_digest": "sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362",
+      "display_version": "git:fde23dd1",
+      "evidence": [
+        "docs/A11-验收输出.txt"
+      ],
+      "hosts": [
+        "dsh",
+        "hermes"
+      ],
+      "published_at": "2026-12-13T15:56:17Z",
+      "scope": [
+        "read:SKILL.md",
+        "read:references/framer-mcp-api.md"
+      ],
+      "skill_digest": "sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f",
+      "skill_id": "framer-project-automation",
+      "source": "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/data/skills/published/framer-project-automation/sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362"
+    }
+  ],
+  "format": 1,
+  "published_at": "2026-12-13T15:56:17Z"
+}
+
+快照只读位（v1）:
+data/skills/published/framer-project-automation/sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362:
+total 8
+-r-xr-xr-x 1 user user 5125 Nov 23 17:46 SKILL.md
+drwxrwxrwx 1 user user 4096 Dec 13 23:56 references
+
+data/skills/published/framer-project-automation/sha256:37b6aa2789ca41ebf7486b63802336cd7b26ec871c81952789366def18ffe362/references:
+total 8
+-r-xr-xr-x 1 user user 5300 Nov 23 17:46 framer-mcp-api.md
+快照只读位（v2）:
+data/skills/published/framer-project-automation/sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f:
+total 8
+-r-xr-xr-x 1 user user 5300 Dec 13 23:56 SKILL.md
+drwxrwxrwx 1 user user 4096 Dec 13 23:56 references
+
+data/skills/published/framer-project-automation/sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f/references:
+total 8
+-r-xr-xr-x 1 user user 5300 Nov 23 17:46 framer-mcp-api.md

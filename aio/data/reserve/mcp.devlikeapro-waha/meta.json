@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "devlikeapro/waha",
+  "title": "",
+  "version": "",
+  "description": "WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/devlikeapro/waha",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-10T12:01:01Z",
+  "updated_at": "2026-12-10T12:01:01Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 8085,
+  "stars_source": "github",
+  "github_repo": "devlikeapro/waha"
+}

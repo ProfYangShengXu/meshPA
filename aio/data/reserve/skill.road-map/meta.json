@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "road-map",
+  "description": "<br/>博客：https://bugstack.cn",
+  "repo": "fuzhengwei/CodeGuide",
+  "path": "docs/md/road-map/agent-skill.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 11808,
+  "source": "github.com/fuzhengwei/CodeGuide",
+  "source_url": "https://github.com/fuzhengwei/CodeGuide/blob/main/docs/md/road-map/agent-skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "ops"
+}

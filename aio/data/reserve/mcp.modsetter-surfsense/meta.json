@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "MODSetter/SurfSense",
+  "title": "",
+  "version": "",
+  "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/MODSetter/SurfSense",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-11T07:05:13Z",
+  "updated_at": "2026-12-11T07:05:13Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 17502,
+  "stars_source": "github",
+  "github_repo": "MODSetter/SurfSense"
+}

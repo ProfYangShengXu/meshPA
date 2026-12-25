@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "digital-brain-muratcankoylan-agent-skills-fo",
+  "description": "This skill should be used when the user asks to \"write a post\", \"check my voice\", \"look up contact\", \"prepare for meeting\", \"weekly review\", \"track goals\", or mentions personal brand, content creation",
+  "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "path": "development/digital-brain-muratcankoylan-agent-skills-fo",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "muratcankoylan",
+  "license": "MIT",
+  "stars": 7753,
+  "source": "github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

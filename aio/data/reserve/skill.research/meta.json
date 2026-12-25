@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "research",
+  "description": "Research libraries, APIs, and patterns using searchGitHub and Exa tools. Finds real-world implementations and saves structured reports to docs/research/. Use when investigating technologies, debugging",
+  "repo": "kingkongshot/prompts",
+  "path": "skills/research",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "research"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 2303,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/kingkongshot/prompts/blob/main/skills/research",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

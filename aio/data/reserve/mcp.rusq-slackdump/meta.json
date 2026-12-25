@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "rusq/slackdump",
+  "title": "",
+  "version": "",
+  "description": "Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/rusq/slackdump",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T04:04:14Z",
+  "updated_at": "2026-12-13T04:04:14Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2903,
+  "stars_source": "github",
+  "github_repo": "rusq/slackdump"
+}

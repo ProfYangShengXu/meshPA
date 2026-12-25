@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "at-dispatch-v2",
+  "description": "Convert PyTorch AT_DISPATCH macros to AT_DISPATCH_V2 format in ATen C++ code. Use when porting AT_DISPATCH_ALL_TYPES_AND*, AT_DISPATCH_FLOATING_TYPES*, or other dispatch macros to the new v2 API. For ",
+  "repo": "pytorch/pytorch",
+  "path": ".claude/skills/at-dispatch-v2",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "dispatch"
+  ],
+  "author": "pytorch",
+  "license": "NOASSERTION",
+  "stars": 95362,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/pytorch/pytorch/blob/main/.claude/skills/at-dispatch-v2/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

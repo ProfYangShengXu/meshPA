@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "mcp-use/mcp-use",
+  "title": "",
+  "version": "",
+  "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/mcp-use/mcp-use",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-11T21:47:34Z",
+  "updated_at": "2026-12-11T21:47:34Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 11074,
+  "stars_source": "github",
+  "github_repo": "mcp-use/mcp-use"
+}

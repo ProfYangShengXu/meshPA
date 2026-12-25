@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "codeagent",
+  "description": "Execute codeagent-wrapper for multi-backend AI code tasks. Supports Codex, Claude, and Gemini backends with file references (@syntax) and structured output.",
+  "repo": "cexll/myclaude",
+  "path": "skills/codeagent",
+  "branch": "master",
+  "category": "development",
+  "tags": [
+    "codeagent"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1535,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/cexll/myclaude/blob/master/skills/codeagent",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

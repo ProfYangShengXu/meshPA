@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "pr-code-review",
+  "description": "Comprehensive code review for GitHub pull requests using parallel agents. Checks bugs, CLAUDE.md compliance, git history, previous PR patterns, and code comments. Use when reviewing PRs, doing code re",
+  "repo": "EvolvingLMMs-Lab/lmms-eval",
+  "path": ".claude/skills/pr-code-review",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "code",
+    "review"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 3514,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/blob/main/.claude/skills/pr-code-review",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

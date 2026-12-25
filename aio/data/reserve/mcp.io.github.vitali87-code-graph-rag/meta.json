@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.vitali87/code-graph-rag",
+  "title": "Code-Graph-RAG",
+  "version": "0.7.239",
+  "description": "Knowledge-graph RAG for multi-language codebases: index, query and edit code in natural language.",
+  "websiteUrl": "https://code-graph-rag.com",
+  "repository": {
+    "url": "https://github.com/vitali87/code-graph-rag",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "code-graph-rag",
+      "version": "0.7.239",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-09T07:47:21.076911Z",
+  "updated_at": "2026-12-14T01:38:25Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5481,
+  "stars_source": "github",
+  "github_repo": "vitali87/code-graph-rag"
+}

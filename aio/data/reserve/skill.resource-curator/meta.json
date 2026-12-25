@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "resource-curator",
+  "description": "Find, evaluate, and maintain high-quality external resources for JavaScript concept documentation, including auditing for broken and outdated links",
+  "repo": "leonardomso/33-js-concepts",
+  "path": ".claude/skills/resource-curator/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "leonardomso",
+  "license": "MIT",
+  "stars": 66182,
+  "source": "github.com/leonardomso/33-js-concepts",
+  "source_url": "https://github.com/leonardomso/33-js-concepts/blob/main/.claude/skills/resource-curator/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

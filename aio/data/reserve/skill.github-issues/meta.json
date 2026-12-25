@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "github-issues",
+  "description": "GitHub issue comment guidelines for community interaction. Use when responding to GitHub issues, bug reports, feature requests, or any GitHub discussion.",
+  "repo": "EpicenterHQ/epicenter",
+  "path": "skills/github-issues",
+  "branch": "main",
+  "category": "testing",
+  "tags": [
+    "github",
+    "issues"
+  ],
+  "author": "EpicenterHQ",
+  "license": "NOASSERTION",
+  "stars": 3797,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/github-issues/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

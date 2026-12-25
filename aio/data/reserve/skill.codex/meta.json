@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "codex",
+  "description": "Execute Codex CLI for code analysis, refactoring, and automated code changes. Use when you need to delegate complex code tasks to Codex AI with file references (@syntax) and structured output.",
+  "repo": "cexll/myclaude",
+  "path": "skills/codex",
+  "branch": "master",
+  "category": "development",
+  "tags": [
+    "codex"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1535,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/cexll/myclaude/blob/master/skills/codex",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

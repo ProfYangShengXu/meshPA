@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "Joooook/12306-mcp",
+  "title": "",
+  "version": "",
+  "description": "This is a 12306 ticket search server based on the Model Context Protocol (MCP).",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/Joooook/12306-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-09T09:18:52Z",
+  "updated_at": "2026-12-09T09:18:52Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2565,
+  "stars_source": "github",
+  "github_repo": "Joooook/12306-mcp"
+}

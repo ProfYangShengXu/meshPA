@@ -1,0 +1,157 @@
+.........................FF..F......FF......                             [100%]
+=================================== FAILURES ===================================
+________________________ test_skill_candidate_has_tools ________________________
+
+gateway = <app.main.Gateway object at 0x7384bc04e2d0>
+
+    def test_skill_candidate_has_tools(gateway):
+        outcome = gateway.search("需要从 PDF 里抽文字、合并、拆页、填表", k=3)
+        assert outcome.failure is None
+        skills = [c for c in outcome.data["candidates"] if c["kind"] == "skill"]
+>       assert skills, outcome.data
+E       AssertionError: {'match': 'ok', 'candidates': [{'id': 'tool:pdf.text.extract', 'kind': 'tool', 'name': 'pdf.text.extract', 'use_when':...: 'pdf.tables.extract', 'use_when': '需要把 PDF 中的表格转成结构化数据（csv 或 xls…', ...}], 'gap': None, 'query_id': 'q_0a9b7916fe89'}
+E       assert []
+
+tests/test_contract.py:52: AssertionError
+_______________________________ test_call_skill ________________________________
+
+gateway = <app.main.Gateway object at 0x7384bc04e2d0>
+project_root = PosixPath('/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp')
+
+    def test_call_skill(gateway, project_root):
+        outcome = gateway.call("skill:pdf")
+>       assert outcome.ok, outcome.failure
+E       AssertionError: Failure(code='INVALID_ARGS', detail={'field': 'file_path', 'expected': 'skill 目录内的相对路径', 'got': '', 'hint': ['skill 文件...140/OneDrive/Desktop/code/All_in_one_mcp/C:\\Users\\45140\\AppData\\Local\\hermes\\skills/productivity/pdf/SKILL.md']})
+E       assert False
+E        +  where False = CallOutcome(ok=False, output='', content=None, failure=Failure(code='INVALID_ARGS', detail={'field': 'file_path', 'exp...40/OneDrive/Desktop/code/All_in_one_mcp/C:\\Users\\45140\\AppData\\Local\\hermes\\skills/productivity/pdf/SKILL.md']})).ok
+
+tests/test_contract.py:59: AssertionError
+_____________________________ test_call_mcp_stdio ______________________________
+
+gateway = <app.main.Gateway object at 0x7384bc04e2d0>
+
+    def test_call_mcp_stdio(gateway):
+        outcome = gateway.call("tool:demo.echo", {"text": "via stdio 原样回来"})
+>       assert outcome.ok, outcome.failure
+E       AssertionError: Failure(code='EXEC_FAILED', detail={'stage': 'connect', 'stderr_head': 'ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)', 'retryable': False})
+E       assert False
+E        +  where False = CallOutcome(ok=False, output='', content=None, failure=Failure(code='EXEC_FAILED', detail={'stage': 'connect', 'stderr_head': 'ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)', 'retryable': False})).ok
+
+tests/test_contract.py:86: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/tests/fixtures/echo_mcp_server.py", line 18, in <module>
+    @server.list_tools()
+     ^^^^^^^^^^^^^^^^^
+AttributeError: 'Server' object has no attribute 'list_tools'
+__________________________ test_mcp_stdio_end_to_end ___________________________
+  + Exception Group Traceback (most recent call last):
+  |   File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/tests/test_contract.py", line 176, in test_mcp_stdio_end_to_end
+  |     asyncio.run(_run())
+  |   File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+  |     return runner.run(main)
+  |            ^^^^^^^^^^^^^^^^
+  |   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+  |     return self._loop.run_until_complete(task)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+  |     return future.result()
+  |            ^^^^^^^^^^^^^^^
+  |   File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/tests/test_contract.py", line 160, in _run
+  |     async with stdio_client(params) as (read_stream, write_stream):
+  |   File "/usr/lib/python3.12/contextlib.py", line 231, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "/mnt/.a11venv/lib/python3.12/site-packages/mcp/client/stdio.py", line 201, in stdio_client
+  |     async with anyio.create_task_group() as tg:
+  |   File "/mnt/.a11venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 871, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/tests/test_contract.py", line 161, in _run
+    |     async with ClientSession(read_stream, write_stream) as session:
+    |   File "/mnt/.a11venv/lib/python3.12/site-packages/mcp/client/session.py", line 514, in __aexit__
+    |     result = await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/mnt/.a11venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 871, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/tests/test_contract.py", line 162, in _run
+      |     await session.initialize()
+      |   File "/mnt/.a11venv/lib/python3.12/site-packages/mcp/client/session.py", line 654, in initialize
+      |     result = await self.send_request(
+      |              ^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "/mnt/.a11venv/lib/python3.12/site-packages/mcp/client/session.py", line 586, in send_request
+      |     raw = await self._dispatcher.send_raw_request(method, data.get("params"), opts)
+      |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "/mnt/.a11venv/lib/python3.12/site-packages/mcp/shared/jsonrpc_dispatcher.py", line 461, in send_raw_request
+      |     raise MCPError(code=outcome.code, message=outcome.message, data=outcome.data)
+      | mcp.shared.exceptions.MCPError: Connection closed
+      +------------------------------------
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/app/main.py", line 626, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/app/main.py", line 621, in main
+    serve_stdio(gateway)
+  File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/server/mcp_server.py", line 187, in serve_stdio
+    server = create_server(gateway)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/45140/OneDrive/Desktop/code/All_in_one_mcp/server/mcp_server.py", line 116, in create_server
+    @server.list_tools()
+     ^^^^^^^^^^^^^^^^^
+AttributeError: 'Server' object has no attribute 'list_tools'
+________________________________ test_recall_50 ________________________________
+
+gateway = <app.main.Gateway object at 0x7384bc04e2d0>
+
+    def test_recall_50(gateway):
+        rows = [json.loads(line) for line in EVAL.read_text(encoding="utf-8").splitlines() if line.strip()]
+        assert len(rows) == 50
+        stats: dict[str, list[bool]] = {}
+        for row in rows:
+            kind = row["kind"]
+            data = _top3(gateway, row["descriptions"])
+            names = [c["name"] for c in data["candidates"]]
+            target = [t.split(":", 1)[-1] for t in row["target"]]
+            if kind == "absent":
+                ok = data["match"] == "none"
+            elif kind == "easy":
+                ok = bool(names) and names[0] == target[0]
+            elif kind == "synonym":
+                ok = bool(set(target) & set(names))
+            elif kind == "multi":
+                ok = all(t in names for t in target)
+            elif kind == "skill_vs_tool":
+                ok = bool(data["candidates"]) and data["candidates"][0]["kind"] == "skill" and names[0] == target[0]
+            else:
+                ok = False
+            stats.setdefault(kind, []).append(ok)
+    
+        easy = sum(stats["easy"]) / len(stats["easy"])
+        synonym = sum(stats["synonym"]) / len(stats["synonym"])
+        multi = sum(stats["multi"]) / len(stats["multi"])
+        absent = sum(stats["absent"]) / len(stats["absent"])
+        sk = sum(stats["skill_vs_tool"]) / len(stats["skill_vs_tool"])
+        overall = sum(sum(v) for v in stats.values()) / len(rows)
+    
+        assert easy >= 0.90, easy
+>       assert synonym >= 0.85, synonym
+E       AssertionError: 0.5
+E       assert 0.5 >= 0.85
+
+tests/test_recall.py:47: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_contract.py::test_skill_candidate_has_tools - AssertionErro...
+FAILED tests/test_contract.py::test_call_skill - AssertionError: Failure(code...
+FAILED tests/test_contract.py::test_call_mcp_stdio - AssertionError: Failure(...
+FAILED tests/test_contract.py::test_mcp_stdio_end_to_end - MCPError(-32000, '...
+FAILED tests/test_recall.py::test_recall_50 - AssertionError: 0.5
+5 failed, 39 passed in 5.92s

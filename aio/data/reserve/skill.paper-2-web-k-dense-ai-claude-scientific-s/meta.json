@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "paper-2-web-k-dense-ai-claude-scientific-s",
+  "description": "This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation videos (Paper2Video), and conference poster",
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "scientific-skills/paper-2-web/SKILL.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "K-Dense-AI",
+  "license": "MIT",
+  "stars": 6989,
+  "source": "github.com/K-Dense-AI/claude-scientific-skills",
+  "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/scientific-skills/paper-2-web/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

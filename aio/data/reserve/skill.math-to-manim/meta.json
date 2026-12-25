@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "math-to-manim",
+  "description": "Create Epic Math and Physics Animations & Study Notes From Text and Images.",
+  "repo": "HarleyCoops/Math-To-Manim",
+  "path": ".claude/plugins/math-to-manim/skills/math-to-manim",
+  "branch": "main",
+  "category": "creative",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 1505,
+  "source": "",
+  "source_url": "https://github.com/HarleyCoops/Math-To-Manim/blob/main/.claude/plugins/math-to-manim/skills/math-to-manim",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "researcher"
+}

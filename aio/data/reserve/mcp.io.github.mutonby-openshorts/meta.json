@@ -1,0 +1,26 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.mutonby/openshorts",
+  "title": "",
+  "version": "1.0.0",
+  "description": "Turn long videos into viral vertical shorts and publish them to TikTok, Instagram and YouTube.",
+  "websiteUrl": "https://www.openshorts.app/mcp",
+  "repository": {
+    "url": "https://github.com/mutonby/openshorts",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.openshorts.app/mcp"
+    }
+  ],
+  "packages": [],
+  "registry_status": "active",
+  "published_at": "2026-08-03T21:53:18.304862Z",
+  "updated_at": "2026-12-14T10:54:51Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 10555,
+  "stars_source": "github",
+  "github_repo": "mutonby/openshorts"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "guide",
+  "description": "Repomix bietet einen sofort einsatzbereiten Repomix Explorer Skill, der KI-Codierungsassistenten ermöglicht, Codebasen mit der Repomix CLI zu analysieren und zu erkunden.",
+  "repo": "yamadashy/repomix",
+  "path": "website/client/src/de/guide/repomix-explorer-skill.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 21427,
+  "source": "github.com/yamadashy/repomix",
+  "source_url": "https://github.com/yamadashy/repomix/blob/main/website/client/src/de/guide/repomix-explorer-skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

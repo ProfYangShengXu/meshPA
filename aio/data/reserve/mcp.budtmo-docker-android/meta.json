@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "budtmo/docker-android",
+  "title": "",
+  "version": "",
+  "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/budtmo/docker-android",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T00:03:17Z",
+  "updated_at": "2026-12-14T00:03:17Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 16292,
+  "stars_source": "github",
+  "github_repo": "budtmo/docker-android"
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.54yyyu/zotero-mcp",
+  "title": "Zotero MCP",
+  "version": "0.18.0",
+  "description": "Search, read, annotate, and add to your Zotero research library, local or web.",
+  "websiteUrl": "https://stevenyuyy.com/zotero-mcp/",
+  "repository": {
+    "url": "https://github.com/54yyyu/zotero-mcp",
+    "source": "github",
+    "id": "953089294"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "zotero-mcp-server",
+      "version": "0.18.0",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-12-09T22:56:31.913771Z",
+  "updated_at": "2026-12-12T22:56:52Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 6423,
+  "stars_source": "github",
+  "github_repo": "54yyyu/zotero-mcp"
+}

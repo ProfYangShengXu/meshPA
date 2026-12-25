@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "buck2-rule-basics-facebook-buck2",
+  "description": "Guide users through writing their first Buck2 rule to learn fundamental concepts including rules, actions, targets, configurations, analysis, and select(). Use this skill when users want to learn Buck",
+  "repo": "facebook/buck2",
+  "path": ".claude/skills/buck2-rule-basics/SKILL.md",
+  "branch": "main",
+  "category": "design",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 4229,
+  "source": "github.com/facebook/buck2",
+  "source_url": "https://github.com/facebook/buck2/blob/main/.claude/skills/buck2-rule-basics/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

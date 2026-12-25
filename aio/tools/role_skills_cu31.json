@@ -1,0 +1,818 @@
+{
+  "coder": [
+    {
+      "id": "skill:webapp-testing",
+      "score": 31.273996
+    },
+    {
+      "id": "skill:frontend-testing",
+      "score": 26.0
+    },
+    {
+      "id": "skill:tdd-workflow",
+      "score": 24.391041
+    },
+    {
+      "id": "skill:agent-browser",
+      "score": 22.005695
+    },
+    {
+      "id": "skill:clojure-write",
+      "score": 19.650638
+    },
+    {
+      "id": "skill:testing",
+      "score": 19.224119
+    },
+    {
+      "id": "skill:coding-agent",
+      "score": 18.885135
+    },
+    {
+      "id": "skill:agent-builder",
+      "score": 17.180413
+    },
+    {
+      "id": "skill:clojure-review",
+      "score": 16.650638
+    },
+    {
+      "id": "skill:typescript-review",
+      "score": 16.650638
+    },
+    {
+      "id": "skill:backend-patterns",
+      "score": 16.391041
+    },
+    {
+      "id": "skill:guide-yamadashy-repomix",
+      "score": 16.330982
+    },
+    {
+      "id": "skill:scripted-code-patching",
+      "score": 16.004321
+    },
+    {
+      "id": "skill:electron-chromium-upgrade",
+      "score": 14.0
+    },
+    {
+      "id": "skill:guide",
+      "score": 13.330982
+    },
+    {
+      "id": "skill:refactor",
+      "score": 12.530584
+    },
+    {
+      "id": "skill:baoyu-post-to-x",
+      "score": 12.375115
+    },
+    {
+      "id": "skill:deploying-monitoring-stacks",
+      "score": 12.026125
+    },
+    {
+      "id": "skill:git-repo-mirroring",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:github-repo-management",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:repo-cognition-indexing",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:frontend-patterns",
+      "score": 10.391041
+    },
+    {
+      "id": "skill:task-execution-engine",
+      "score": 10.260525
+    },
+    {
+      "id": "skill:mcp-builder",
+      "score": 10.180413
+    },
+    {
+      "id": "skill:market-research-reports",
+      "score": 10.156398
+    }
+  ],
+  "reviewer": [
+    {
+      "id": "skill:web-design-guidelines",
+      "score": 22.207284
+    },
+    {
+      "id": "skill:security-review",
+      "score": 19.391041
+    },
+    {
+      "id": "skill:clojure-review",
+      "score": 13.650638
+    },
+    {
+      "id": "skill:typescript-review",
+      "score": 13.650638
+    },
+    {
+      "id": "skill:review",
+      "score": 12.530584
+    },
+    {
+      "id": "skill:scientific-critical-thinking",
+      "score": 9.238046
+    },
+    {
+      "id": "skill:game-system-design-review",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:advisory-review-gate",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:capability-wiring-audit",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:ci-review-gates",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:local-live-page-review",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:qq-bot-agent-bridge",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:frontend-testing",
+      "score": 8.0
+    },
+    {
+      "id": "skill:frontend-patterns",
+      "score": 7.391041
+    },
+    {
+      "id": "skill:research-grants",
+      "score": 7.156398
+    },
+    {
+      "id": "skill:ordercli",
+      "score": 6.885135
+    },
+    {
+      "id": "skill:context-compression",
+      "score": 6.702086
+    },
+    {
+      "id": "skill:refactor",
+      "score": 6.530584
+    },
+    {
+      "id": "skill:graded-submission-engineering",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:academic-credit-audit",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:acceptance-criteria-design",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:agent-learning-library",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:agent-task-regime-design",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:agent-termination-policy",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:api-error-path-audit",
+      "score": 5.004321
+    }
+  ],
+  "designer": [
+    {
+      "id": "skill:impeccable",
+      "score": 42.004321
+    },
+    {
+      "id": "skill:latex-posters",
+      "score": 28.156398
+    },
+    {
+      "id": "skill:oil-ui",
+      "score": 27.004321
+    },
+    {
+      "id": "skill:typographic-layout-engine",
+      "score": 20.004321
+    },
+    {
+      "id": "skill:web-design-guidelines",
+      "score": 19.207284
+    },
+    {
+      "id": "skill:pretext",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:webapp-testing",
+      "score": 16.273996
+    },
+    {
+      "id": "skill:visual-design-scoring",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:applying-brand-guidelines",
+      "score": 13.501853
+    },
+    {
+      "id": "skill:landing-page-frontend-design",
+      "score": 12.004321
+    },
+    {
+      "id": "skill:pixel-art",
+      "score": 12.004321
+    },
+    {
+      "id": "skill:collage",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:pixelfx",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:poster-art-direction",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:procedural-pixel-assets",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:text-in-shape-layout",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:task-execution-engine",
+      "score": 10.260525
+    },
+    {
+      "id": "skill:scientific-slides",
+      "score": 10.156398
+    },
+    {
+      "id": "skill:pixel-art-postprocess",
+      "score": 10.004321
+    },
+    {
+      "id": "skill:ui-mock-delivery-loop",
+      "score": 10.004321
+    },
+    {
+      "id": "skill:sag",
+      "score": 9.885135
+    },
+    {
+      "id": "skill:print-poster-design",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:programmatic-typographic-video",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:agent-builder",
+      "score": 8.180413
+    },
+    {
+      "id": "skill:architecture-design",
+      "score": 8.004321
+    }
+  ],
+  "writer": [
+    {
+      "id": "skill:chinese-docx-deliverables",
+      "score": 24.004321
+    },
+    {
+      "id": "skill:architecture-doc-writing",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:docx",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:print-pdf-from-markdown",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:readme-writing",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:resume-tailoring",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:tdd-workflow",
+      "score": 13.391041
+    },
+    {
+      "id": "skill:clinical-decision-support",
+      "score": 13.156398
+    },
+    {
+      "id": "skill:blogwatcher",
+      "score": 12.885135
+    },
+    {
+      "id": "skill:nano-pdf",
+      "score": 12.885135
+    },
+    {
+      "id": "skill:baoyu-post-to-x",
+      "score": 12.375115
+    },
+    {
+      "id": "skill:baoyu-url-to-markdown",
+      "score": 12.375115
+    },
+    {
+      "id": "skill:content-research-writer",
+      "score": 12.361728
+    },
+    {
+      "id": "skill:scientific-writing",
+      "score": 12.156398
+    },
+    {
+      "id": "skill:windows-file-write",
+      "score": 12.004321
+    },
+    {
+      "id": "skill:a4-print-pdf",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:design-doc-convergence",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:ocr-and-documents",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:shared-architecture-baseline",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:clojure-write",
+      "score": 10.650638
+    },
+    {
+      "id": "skill:summarize",
+      "score": 9.885135
+    },
+    {
+      "id": "skill:buck2-rule-basics",
+      "score": 9.62634
+    },
+    {
+      "id": "skill:docetl",
+      "score": 8.525693
+    },
+    {
+      "id": "skill:delegated-agent-governance",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:design-md",
+      "score": 8.004321
+    }
+  ],
+  "researcher": [
+    {
+      "id": "skill:research-lookup",
+      "score": 19.156398
+    },
+    {
+      "id": "skill:scientific-writing",
+      "score": 17.156398
+    },
+    {
+      "id": "skill:experimental-design",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:paper-code-reproduction",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:paper-corpus-reproduction",
+      "score": 16.004321
+    },
+    {
+      "id": "skill:statistical-analysis",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:market-research-reports",
+      "score": 13.156398
+    },
+    {
+      "id": "skill:research-corpus-and-repro-env",
+      "score": 13.004321
+    },
+    {
+      "id": "skill:archon",
+      "score": 12.719994
+    },
+    {
+      "id": "skill:content-research-writer",
+      "score": 12.361728
+    },
+    {
+      "id": "skill:arxiv",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:knowledge-base-crafting",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:research-grants",
+      "score": 10.156398
+    },
+    {
+      "id": "skill:scientific-slides",
+      "score": 10.156398
+    },
+    {
+      "id": "skill:research-code-reproduction",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:grounded-citations",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:hypothesis-generation",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:skill-creation-guide",
+      "score": 7.260525
+    },
+    {
+      "id": "skill:memory-systems",
+      "score": 6.889526
+    },
+    {
+      "id": "skill:paper-deep-read-prep",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:study-material-production",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:agent-experiment-probe-design",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:chinese-wordplay-corpus",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:document-to-action-items",
+      "score": 5.004321
+    }
+  ],
+  "crawler": [
+    {
+      "id": "skill:agent-browser",
+      "score": 64.005695
+    },
+    {
+      "id": "skill:browser-use",
+      "score": 27.884421
+    },
+    {
+      "id": "skill:browser-automation",
+      "score": 18.844788
+    },
+    {
+      "id": "skill:web-browser",
+      "score": 15.710117
+    },
+    {
+      "id": "skill:baoyu-url-to-markdown",
+      "score": 15.375115
+    },
+    {
+      "id": "skill:browser-form-automation",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:agent-browser-engine",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:archon",
+      "score": 9.719994
+    },
+    {
+      "id": "skill:campus-portal-automation",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:dsh-web-service",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:extraction-schema-design",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:portfolio-site-craft",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:site-restyle-overlay",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:sso-gated-service-bridge",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:sso-service-api-probing",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:web-content-acquisition",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:setup-deps",
+      "score": 6.344392
+    },
+    {
+      "id": "skill:cuhk-bb-warden",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:cuhk-school-automation",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:realtime-browser-installation",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:ghidra",
+      "score": 5.710117
+    },
+    {
+      "id": "skill:cesp-lecture-automation",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:demo-video-automation",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:desktop-app-cli-automation",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:framer-project-automation",
+      "score": 5.004321
+    }
+  ],
+  "analyst": [
+    {
+      "id": "skill:neuropixels-analysis",
+      "score": 28.260525
+    },
+    {
+      "id": "skill:statistical-analysis",
+      "score": 26.004321
+    },
+    {
+      "id": "skill:sqlite-forensics",
+      "score": 23.004321
+    },
+    {
+      "id": "skill:statistical-power",
+      "score": 23.004321
+    },
+    {
+      "id": "skill:sqlite-store-forensics",
+      "score": 20.004321
+    },
+    {
+      "id": "skill:experimental-design",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:public-data-anomaly-analysis",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:sqlite-db-forensics",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:clickhouse-io",
+      "score": 16.391041
+    },
+    {
+      "id": "skill:procurement-anomaly-analysis",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:public-data-anomaly-screening",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:backend-patterns",
+      "score": 13.391041
+    },
+    {
+      "id": "skill:clinical-decision-support",
+      "score": 13.156398
+    },
+    {
+      "id": "skill:nano-pdf",
+      "score": 12.885135
+    },
+    {
+      "id": "skill:scientific-critical-thinking",
+      "score": 12.238046
+    },
+    {
+      "id": "skill:ocr-and-documents",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:scanned-book-ocr",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:sqlite-state-store-forensics",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:testing",
+      "score": 10.224119
+    },
+    {
+      "id": "skill:android-malware-apk-analysis",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:pdf",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:ricequant",
+      "score": 9.004321
+    },
+    {
+      "id": "skill:image-color-analysis",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:record-graph-anomaly-audit",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:selection-quality-evaluation",
+      "score": 8.004321
+    }
+  ],
+  "ops": [
+    {
+      "id": "skill:wsl-deployment",
+      "score": 38.004321
+    },
+    {
+      "id": "skill:vps-tunnel-and-proxy-ops",
+      "score": 20.004321
+    },
+    {
+      "id": "skill:vps-service-exposure",
+      "score": 17.004321
+    },
+    {
+      "id": "skill:deploying-monitoring-stacks",
+      "score": 15.026125
+    },
+    {
+      "id": "skill:windows-file-write",
+      "score": 15.004321
+    },
+    {
+      "id": "skill:geo-blocked-large-install",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:vps-self-hosting",
+      "score": 14.004321
+    },
+    {
+      "id": "skill:vps-tunnels-and-proxies",
+      "score": 12.004321
+    },
+    {
+      "id": "skill:windows-host-triage",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:windows-system-maintenance",
+      "score": 11.004321
+    },
+    {
+      "id": "skill:mcp-builder",
+      "score": 10.180413
+    },
+    {
+      "id": "skill:android-apk-triage",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:campus-portal-automation",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:grounded-citations",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:windows-admin-automation",
+      "score": 8.004321
+    },
+    {
+      "id": "skill:memory-systems",
+      "score": 7.889526
+    },
+    {
+      "id": "skill:turborepo",
+      "score": 7.471585
+    },
+    {
+      "id": "skill:guide",
+      "score": 7.330982
+    },
+    {
+      "id": "skill:guide-yamadashy-repomix",
+      "score": 7.330982
+    },
+    {
+      "id": "skill:slash-commands",
+      "score": 6.530584
+    },
+    {
+      "id": "skill:agent-learning-library",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:ci-review-gates",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:llm-selfhost-costing",
+      "score": 6.004321
+    },
+    {
+      "id": "skill:aoci-cognition-index",
+      "score": 5.004321
+    },
+    {
+      "id": "skill:architecture-diagram",
+      "score": 5.004321
+    }
+  ]
+}

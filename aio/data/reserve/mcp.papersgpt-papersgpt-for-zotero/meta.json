@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "papersgpt/papersgpt-for-zotero",
+  "title": "",
+  "version": "",
+  "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local. MCP server built in.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/papersgpt/papersgpt-for-zotero",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T10:29:51Z",
+  "updated_at": "2026-12-14T10:29:51Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2734,
+  "stars_source": "github",
+  "github_repo": "papersgpt/papersgpt-for-zotero"
+}

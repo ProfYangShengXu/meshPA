@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "hypothesis-generation",
+  "description": "Generate testable hypotheses. Formulate from observations, design experiments, explore competing explanations, develop predictions, propose mechanisms, for scientific inquiry across domains.",
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/scientific/hypothesis-generation",
+  "branch": "main",
+  "category": "design",
+  "tags": [
+    "hypothesis",
+    "generation"
+  ],
+  "author": "davila7",
+  "license": "MIT",
+  "stars": 14334,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/scientific/hypothesis-generation/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

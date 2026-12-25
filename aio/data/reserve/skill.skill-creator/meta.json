@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "skill-creator",
+  "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflo",
+  "repo": "openai/codex",
+  "path": "codex-rs/core/src/skills/assets/samples/skill-creator",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "skill",
+    "creator"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 54704,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/openai/codex/blob/main/codex-rs/core/src/skills/assets/samples/skill-creator",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "coder"
+}

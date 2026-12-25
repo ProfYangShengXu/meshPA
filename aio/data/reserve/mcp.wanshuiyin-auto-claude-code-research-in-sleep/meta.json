@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+  "title": "",
+  "version": "",
+  "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T06:20:38Z",
+  "updated_at": "2026-12-14T06:20:38Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 20844,
+  "stars_source": "github",
+  "github_repo": "wanshuiyin/Auto-claude-code-research-in-sleep"
+}

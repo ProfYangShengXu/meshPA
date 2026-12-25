@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "lint-fixer",
+  "description": "Use this skill to run npm run lint and fix linting issues. Triggers on fixing lint errors after code changes or validating code against project style guidelines.",
+  "repo": "yamadashy/repomix",
+  "path": ".claude/skills/lint-fixer",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "lint",
+    "fixer"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 20912,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/lint-fixer",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

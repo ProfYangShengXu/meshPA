@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "title": "",
+  "version": "",
+  "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-03T02:42:14Z",
+  "updated_at": "2026-12-03T02:42:14Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 9304,
+  "stars_source": "github",
+  "github_repo": "Ryze-AI-Adgent/marketing-engineering-skills"
+}

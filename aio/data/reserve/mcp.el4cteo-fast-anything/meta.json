@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "EL4CTEO/fast-anything",
+  "title": "",
+  "version": "",
+  "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T01:03:27Z",
+  "updated_at": "2026-12-13T01:03:27Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 7524,
+  "stars_source": "github",
+  "github_repo": "EL4CTEO/fast-anything"
+}

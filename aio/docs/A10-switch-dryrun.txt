@@ -1,0 +1,33 @@
+{
+  "catalog": "data\\catalog.jsonl",
+  "before_count": 298,
+  "after_count": 312,
+  "added": [
+    "skill:3d-to-pixel-render-pipeline",
+    "skill:cc0-asset-sourcing",
+    "skill:code-rendered-video",
+    "skill:game-audio-assets",
+    "skill:kinetic-typography-video",
+    "skill:procedural-art-pipeline",
+    "skill:procedural-pixel-assets",
+    "skill:programmatic-typographic-video",
+    "skill:typographic-motion-video",
+    "skill:typographic-short-video",
+    "skill:typographic-video",
+    "skill:typographic-video-production",
+    "skill:unity-playmode-capture",
+    "skill:vps-self-hosting",
+    "skill:vps-service-exposure",
+    "skill:vps-tunnel-and-proxy-ops",
+    "skill:vps-tunnels-and-proxies"
+  ],
+  "removed": [
+    "skill:hermes-gateway-feishu",
+    "skill:llm-wiki",
+    "skill:yuanbao"
+  ],
+  "duplicates": [],
+  "before_digest": "68c327d28edb83b69a424b8c0cd66d4496a58287503293cd03b20ada6f91cb75",
+  "candidate_digest": "92bb1109f80dab5a07a62cb51f6f3f13663fb09cff7640f49f4958872ceeafd2",
+  "candidate_bytes": 239987
+}

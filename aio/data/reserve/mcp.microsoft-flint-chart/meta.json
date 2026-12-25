@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "microsoft/flint-chart",
+  "title": "",
+  "version": "",
+  "description": "🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/microsoft/flint-chart",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T03:00:32Z",
+  "updated_at": "2026-12-13T03:00:32Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4642,
+  "stars_source": "github",
+  "github_repo": "microsoft/flint-chart"
+}

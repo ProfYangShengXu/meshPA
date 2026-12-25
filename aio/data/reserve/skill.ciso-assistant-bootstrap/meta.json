@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "ciso-assistant-bootstrap",
+  "description": "Bootstrap CISO Assistant for new users by guiding them through initial setup. Use when:\n(1) User wants to set up CISO Assistant from scratch\n(2) User mentions \"bootstrap\", \"initial setup\", \"getting st",
+  "repo": "intuitem/ciso-assistant-community",
+  "path": "data/ciso-assistant-bootstrap",
+  "branch": "main",
+  "category": "data",
+  "tags": [],
+  "author": "intuitem",
+  "license": "NOASSERTION",
+  "stars": 3534,
+  "source": "github.com/intuitem/ciso-assistant-community",
+  "source_url": "https://github.com/intuitem/ciso-assistant-community",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

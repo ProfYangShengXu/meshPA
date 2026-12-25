@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "chrome-devtools",
+  "description": "Browser automation, debugging, and performance analysis using Puppeteer CLI scripts. Use for automating browsers, taking screenshots, analyzing performance, monitoring network traffic, web scraping, f",
+  "repo": "mrgoonie/claudekit-skills",
+  "path": ".claude/skills/chrome-devtools",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "chrome",
+    "devtools"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 1108,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/chrome-devtools",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

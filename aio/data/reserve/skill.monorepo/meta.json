@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "monorepo",
+  "description": "Monorepo script commands and conventions for this codebase. Use when running builds, tests, formatting, linting, or type checking.",
+  "repo": "EpicenterHQ/epicenter",
+  "path": "skills/monorepo",
+  "branch": "main",
+  "category": "development",
+  "tags": [
+    "monorepo"
+  ],
+  "author": "EpicenterHQ",
+  "license": "NOASSERTION",
+  "stars": 3797,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/EpicenterHQ/epicenter/blob/main/skills/monorepo/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

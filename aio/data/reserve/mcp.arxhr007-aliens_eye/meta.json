@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "arxhr007/Aliens_eye",
+  "title": "",
+  "version": "",
+  "description": "AI powered OSINT engine to discover and map  7,700+ social media identities across the web",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/arxhr007/Aliens_eye",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-11-26T21:04:17Z",
+  "updated_at": "2026-11-26T21:04:17Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5184,
+  "stars_source": "github",
+  "github_repo": "arxhr007/Aliens_eye"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "create-skill-file",
+  "description": "Guides Claude in creating well-structured SKILL.md files following best practices. Provides clear guidelines for naming, structure, and content organization to make skills easy to discover and execute",
+  "repo": "labring/FastGPT",
+  "path": ".claude/skills/create-skill-file",
+  "branch": "main",
+  "category": "design",
+  "tags": [
+    "create",
+    "skill",
+    "file"
+  ],
+  "author": "labring",
+  "license": "NOASSERTION",
+  "stars": 26350,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/labring/FastGPT/blob/main/.claude/skills/create-skill-file/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "designer"
+}

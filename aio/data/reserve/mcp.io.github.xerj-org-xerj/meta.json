@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.xerj-org/xerj",
+  "title": "XERJ",
+  "version": "1.0.0-rc.99",
+  "description": "The search engine for AI agents: cited answers from your local code, docs, specs and logs.",
+  "websiteUrl": "https://xerj.org",
+  "repository": {
+    "url": "https://github.com/xerj-org/xerj",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/xerj-org/xerj/releases/download/mcpb-v1.0.0-rc.99/xerj-mcp-1.0.0-rc.99.mcpb",
+      "version": "1.0.0-rc.99",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-10-26T00:02:07.325851Z",
+  "updated_at": "2026-12-14T10:30:01Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 27217,
+  "stars_source": "github",
+  "github_repo": "xerj-org/xerj"
+}

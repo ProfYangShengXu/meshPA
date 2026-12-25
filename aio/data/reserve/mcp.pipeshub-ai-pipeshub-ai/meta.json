@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "pipeshub-ai/pipeshub-ai",
+  "title": "",
+  "version": "",
+  "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/pipeshub-ai/pipeshub-ai",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:44:46Z",
+  "updated_at": "2026-12-14T11:44:46Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 4208,
+  "stars_source": "github",
+  "github_repo": "pipeshub-ai/pipeshub-ai"
+}

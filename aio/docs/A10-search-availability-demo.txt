@@ -1,0 +1,98 @@
+### 无快照（默认 unknown）
+{
+  "match": "ok",
+  "candidates": [
+    {
+      "id": "tool:pdf.tables.extract",
+      "kind": "tool",
+      "name": "pdf.tables.extract",
+      "use_when": "需要把 PDF 中的表格转成结构化数据（csv 或 xls…",
+      "group": "pdf",
+      "sig": [
+        {
+          "p": "path",
+          "t": "string",
+          "req": true
+        },
+        {
+          "p": "page",
+          "t": "int",
+          "req": false
+        }
+      ],
+      "availability": "unknown"
+    },
+    {
+      "id": "tool:csv.write",
+      "kind": "tool",
+      "name": "csv.write",
+      "use_when": "需要把二维数据写成 CSV 文件，并指定列顺序时",
+      "group": "data",
+      "sig": [
+        {
+          "p": "path",
+          "t": "string",
+          "req": true
+        },
+        {
+          "p": "rows",
+          "t": "list",
+          "req": true
+        },
+        {
+          "p": "columns",
+          "t": "list",
+          "req": false
+        }
+      ],
+      "availability": "unknown"
+    }
+  ],
+  "gap": null,
+  "query_id": "q_17623b2dbb88"
+}
+
+### 真实探活快照（unavailable 退出候选）
+{
+  "match": "ok",
+  "candidates": [
+    {
+      "id": "skill:a4-print-pdf",
+      "kind": "skill",
+      "name": "a4-print-pdf",
+      "use_when": "Use when 要把 md/HTML 变成可打印的 A4…",
+      "tools": [
+        {
+          "name": "fitz.open",
+          "sig": "见 search"
+        },
+        {
+          "name": "msedge.exe",
+          "sig": "见 search"
+        }
+      ]
+    },
+    {
+      "id": "skill:pdf",
+      "kind": "skill",
+      "name": "pdf",
+      "use_when": "create, read, merge, fill, OC…",
+      "files": [
+        "LICENSE",
+        "references/forms.md",
+        "references/nano-pdf-editing.md",
+        "references/ocr-extraction.md",
+        "scripts/_raster.py",
+        "scripts/extract_marker.py"
+      ],
+      "tools": [
+        {
+          "name": "python",
+          "sig": "见 search"
+        }
+      ]
+    }
+  ],
+  "gap": null,
+  "query_id": "q_b040dc623e5f"
+}

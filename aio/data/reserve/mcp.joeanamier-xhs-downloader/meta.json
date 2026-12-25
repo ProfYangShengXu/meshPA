@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "JoeanAmier/XHS-Downloader",
+  "title": "",
+  "version": "",
+  "description": "小红书（XiaoHongShu、RedNote）链接提取/作品采集工具",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/JoeanAmier/XHS-Downloader",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-12T10:22:39Z",
+  "updated_at": "2026-12-12T10:22:39Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 13636,
+  "stars_source": "github",
+  "github_repo": "JoeanAmier/XHS-Downloader"
+}

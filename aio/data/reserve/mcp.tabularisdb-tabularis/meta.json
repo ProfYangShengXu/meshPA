@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "TabularisDB/tabularis",
+  "title": "",
+  "version": "",
+  "description": "Open-source desktop SQL workspace with 3 built-in database drivers and 30 installable driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-in MCP server for Claude, Cursor and Devin, SQL notebooks and visual EXPLAIN.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/TabularisDB/tabularis",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T11:10:46Z",
+  "updated_at": "2026-12-14T11:10:46Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5745,
+  "stars_source": "github",
+  "github_repo": "TabularisDB/tabularis"
+}

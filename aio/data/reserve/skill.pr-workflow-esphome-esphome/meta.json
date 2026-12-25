@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "pr-workflow-esphome-esphome",
+  "description": "Create pull requests for esphome. Use when creating PRs, submitting changes, or preparing contributions.",
+  "repo": "esphome/esphome",
+  "path": ".claude/skills/pr-workflow/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 10446,
+  "source": "github.com/esphome/esphome",
+  "source_url": "https://github.com/esphome/esphome/blob/main/.claude/skills/pr-workflow/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "reviewer"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "mcp-server",
+  "name": "ai.vexa/vexa",
+  "title": "Vexa",
+  "version": "0.12.27",
+  "description": "Meeting bot and transcripts for Google Meet, Teams and Zoom. Live or after, speakers labelled.",
+  "websiteUrl": "https://docs.vexa.ai/vexa-mcp",
+  "repository": {
+    "url": "https://github.com/Vexa-ai/vexa",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cloud.vexa.ai/mcp"
+    }
+  ],
+  "packages": [],
+  "registry_status": "active",
+  "published_at": "2026-09-06T19:12:30.322855Z",
+  "updated_at": "2026-12-12T13:27:33Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3083,
+  "stars_source": "github",
+  "github_repo": "Vexa-ai/vexa"
+}

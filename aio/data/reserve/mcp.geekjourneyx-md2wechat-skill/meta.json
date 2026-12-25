@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "geekjourneyx/md2wechat-skill",
+  "title": "",
+  "version": "",
+  "description": "面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/geekjourneyx/md2wechat-skill",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-04T03:39:49Z",
+  "updated_at": "2026-12-04T03:39:49Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3846,
+  "stars_source": "github",
+  "github_repo": "geekjourneyx/md2wechat-skill"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.LetsFG/letsfg",
+  "title": "LetsFG — Flights & Hotels",
+  "version": "2026.5.77",
+  "description": "Search and book flights and hotels: hundreds of airlines, plus bookable hotel rates.",
+  "websiteUrl": "https://letsfg.co",
+  "repository": {
+    "url": "https://github.com/LetsFG/LetsFG",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://letsfg.co/developers/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "letsfg-mcp",
+      "version": "2026.5.77",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-09-14T12:51:33.594598Z",
+  "updated_at": "2026-12-08T09:39:33Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2334,
+  "stars_source": "github",
+  "github_repo": "LetsFG/LetsFG"
+}

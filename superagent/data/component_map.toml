@@ -1,0 +1,229 @@
+# 组件 → 地址映射（单一真源）
+#
+# 这份文件是「整套系统里每件东西住在哪」的唯一真源；`docs/A31-组件与地址映射.md`
+# 由它生成（不要手改文档），`python -m xys_superagent.app.component_map --check`
+# 负责验证地址还活着。
+#
+# 字段：
+#   id       稳定标识，不许改名（下游按它引用）
+#   kind     path | wsl_path | url | command | remote
+#   host     windows | wsl | remote  （这条归哪台机器；缺省 windows）
+#   address  路径 / URL / 命令 / user@host
+#   verify   exists | wsl_exists | tcp | which | unverified
+#   scope    local | remote        （remote 的条目默认不探，除非 --probe-remote）
+#   owner    哪一件事拥有它（不是哪个 agent）
+#   notes    一句人话：这东西为什么在这、什么时候会坏
+#
+# host 的作用：一张表要在 Windows 和 WSL 上都能跑。本机只探 host 与
+# 自己相符的条目，别的宿主记 skipped（detail = "other host: <host>"）；
+# 跨主机不是 missing，所以"Windows 路径"在 WSL 里不再读成"地址写错了"。
+
+[[component]]
+id = "hermes.shell"
+name = "Hermes 安装目录"
+kind = "path"
+address = "C:\\Users\\45140\\OneDrive\\Desktop\\code\\Hermes\\hermes-agent"
+verify = "exists"
+owner = "hermes"
+notes = "对话壳本体；升级会动这里"
+
+[[component]]
+id = "hermes.home"
+name = "Hermes 配置与状态"
+kind = "path"
+address = "C:\\Users\\45140\\AppData\\Local\\hermes"
+verify = "exists"
+owner = "hermes"
+notes = "config.yaml / skills / cron / secrets / plugins 都在这一层"
+
+[[component]]
+id = "hermes.channel.qq"
+name = "QQ 通道"
+kind = "command"
+address = "qqbot"
+verify = "unverified"
+owner = "hermes"
+notes = "主通道。凭据只在运行中的 gateway 内存里，进程没了就发不出去"
+
+[[component]]
+id = "hermes.channel.feishu"
+name = "飞书通道"
+kind = "command"
+address = "feishu"
+verify = "unverified"
+owner = "hermes"
+notes = "次通道"
+
+[[component]]
+id = "dsh.repo"
+name = "dsh 执行体仓库"
+kind = "wsl_path"
+host = "wsl"
+address = "/root/code/deepseek-harness"
+verify = "wsl_exists"
+owner = "dsh"
+notes = "版本 0.1.5-rc.2；行为约束写在同目录 AGENTS.md（提示词，不是硬约束）"
+
+[[component]]
+id = "dsh.agents_md"
+name = "dsh 行为约束"
+kind = "wsl_path"
+host = "wsl"
+address = "/root/code/deepseek-harness/AGENTS.md"
+verify = "wsl_exists"
+owner = "dsh"
+notes = "软约束：改这里等于改它的行为，容易漂；有 .backup 副本时以最新那份为准"
+
+[[component]]
+id = "dsh.web"
+name = "dsh Web UI"
+kind = "url"
+address = "http://127.0.0.1:8899"
+verify = "tcp"
+owner = "dsh"
+notes = "要手动起，带一次性 token；关着是常态，不代表坏了"
+
+[[component]]
+id = "contactor.bridge"
+name = "contactor 委托桥"
+kind = "url"
+address = "http://127.0.0.1:8791"
+verify = "tcp"
+owner = "contactor"
+notes = "无鉴权、只绑回环；RPC message/send；本机任何进程都能发"
+
+[[component]]
+id = "contactor.config"
+name = "contactor 配置"
+kind = "path"
+address = "C:\\Users\\45140\\AppData\\Local\\contactor\\config.yaml"
+verify = "exists"
+owner = "contactor"
+notes = "agent 位子与 skills 段；历史 .bak 很多，按时间取最新"
+
+[[component]]
+id = "contactor.db"
+name = "contactor 任务库"
+kind = "path"
+address = "C:\\Users\\45140\\AppData\\Local\\contactor\\tasks.db"
+verify = "exists"
+owner = "contactor"
+notes = "tasks / messages 两张表；积压的 submitted 会永远排在队尾"
+
+[[component]]
+id = "superagent.repo"
+name = "superagent 票据台"
+kind = "path"
+address = "D:\\code\\xys-superagent-prototype"
+verify = "exists"
+owner = "superagent"
+notes = "编排层：票据、账本、阶段表；CLI 用 python3 -m xys_superagent.app.cli"
+
+[[component]]
+id = "superagent.capabilities"
+name = "能力表（编排侧）"
+kind = "path"
+address = "D:\\code\\xys-superagent-prototype\\capabilities.toml"
+verify = "exists"
+owner = "superagent"
+notes = "缺 evidence 的能力进不了表；与网关 catalog 不是同一份"
+
+[[component]]
+id = "bb6.repo"
+name = "bb6 长任务框架"
+kind = "path"
+address = "C:\\Users\\45140\\OneDrive\\Desktop\\项目\\bobanana6"
+verify = "exists"
+owner = "bb6"
+notes = "SDD 切块 + 审计；跑完出 commit.json（errors 在里面）"
+
+[[component]]
+id = "aio.gateway"
+name = "AIO 能力网关"
+kind = "path"
+address = "C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp"
+verify = "exists"
+owner = "aio"
+notes = "MCP 面 search / call / list；身份用 --profile <id>@<rev> 启动即固定"
+
+[[component]]
+id = "aio.catalog"
+name = "AIO 目录（catalog）"
+kind = "path"
+address = "C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp\\data\\catalog.jsonl"
+verify = "exists"
+owner = "aio"
+notes = "catalog_digest 由它算；重发布会让旧 skill_digest 失效"
+
+[[component]]
+id = "aio.objects"
+name = "AIO 能力对象表"
+kind = "path"
+address = "C:\\Users\\45140\\OneDrive\\Desktop\\code\\All_in_one_mcp\\data\\capability_objects.toml"
+verify = "exists"
+owner = "aio"
+notes = "Provider / Profile / Agent / minimal_default；不带它时 list 直接拒（NEED_OBJECT_TABLE）"
+
+[[component]]
+id = "pi.binary"
+name = "pi 快速执行器"
+kind = "wsl_path"
+host = "wsl"
+address = "/opt/pi/pi"
+verify = "wsl_exists"
+owner = "pi"
+notes = "一次性执行器，无会话；--mode json 出结构化事件"
+
+[[component]]
+id = "pi.mcp_config"
+name = "pi 的 MCP 配置"
+kind = "wsl_path"
+host = "wsl"
+address = "/root/.pi/agent/mcp.json"
+verify = "wsl_exists"
+owner = "pi"
+notes = "会话身份条目 aio-<session> 写在这里，与 mcp.json.leases.json 配对"
+
+[[component]]
+id = "gpu.host"
+name = "GPU 机"
+kind = "remote"
+host = "remote"
+address = "wyl1@10.26.1.132"
+verify = "unverified"
+scope = "remote"
+owner = "infra"
+notes = "评测与推理；跨机任务现在靠手敲 ssh，没有队列与回执"
+
+[[component]]
+id = "gpu.workspace"
+name = "GPU 机工作区"
+kind = "remote"
+host = "remote"
+address = "wyl1@10.26.1.132:/workspace/wuyuling1"
+verify = "unverified"
+scope = "remote"
+owner = "infra"
+notes = "大文件落这里，不落 C 盘"
+
+[[component]]
+id = "vps.host"
+name = "香港 VPS"
+kind = "remote"
+host = "remote"
+address = "8.210.134.71"
+verify = "unverified"
+scope = "remote"
+owner = "infra"
+notes = "2C2G：frp / WireGuard / Shadowsocks，不承担调度"
+
+[[component]]
+id = "vps.panel"
+name = "VPS 本地管理面板"
+kind = "remote"
+host = "remote"
+address = "8.210.134.71:8099"
+verify = "unverified"
+scope = "remote"
+owner = "infra"
+notes = "只绑 VPS 回环，要走 ssh 隧道才看得到"

@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.oraios/serena",
+  "title": "Serena MCP: the IDE for your agent",
+  "version": "1.5.3",
+  "description": "A powerful toolkit for coding, providing semantic retrieval and editing capabilities.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/oraios/serena",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "serena-agent",
+      "version": "1.5.3",
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2026-05-26T19:08:05.780271Z",
+  "updated_at": "2026-12-14T11:18:05Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 32225,
+  "stars_source": "github",
+  "github_repo": "oraios/serena"
+}

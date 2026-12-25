@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "agent-memory",
+  "description": "Use this skill when the user asks to save, remember, recall, or organize memories. Triggers on: 'remember this', 'save this', 'note this', 'what did we discuss about...', 'check your notes', 'clean up",
+  "repo": "yamadashy/repomix",
+  "path": ".claude/skills/agent-memory",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "agent",
+    "memory"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 20912,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/yamadashy/repomix/blob/main/.claude/skills/agent-memory",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

@@ -1,0 +1,179 @@
+{
+  "cu": "CU-32",
+  "source_probe": "data/mcp_probe_cu32.json",
+  "reserve_meta_marker": "none",
+  "reserve_meta_note": "CU-29 未在 data/reserve/mcp.*/meta.json 写 promoted 标记，本批也不改 reserve meta，只在本报告列出转正条目。",
+  "promoted_count": 5,
+  "promoted_ids": [
+    "mcp.io.github.54yyyu-zotero-mcp",
+    "mcp.io.github.vybenetwork-solana-mcp-vybe",
+    "mcp.io.github.blazickjp-arxiv-mcp-server",
+    "mcp.dev.remocn-remocn",
+    "mcp.io.github.chrisryugj-korean-law-mcp"
+  ],
+  "promoted_servers": [
+    {
+      "slug": "zotero",
+      "reserve_id": "mcp.io.github.54yyyu-zotero-mcp",
+      "capability_id": "mcp.zotero",
+      "transport": "pypi",
+      "adapter": "mcp_stdio",
+      "license_state": "ok",
+      "stars": 6423,
+      "tool_count": 5,
+      "tools": [
+        "tool:mcp.zotero.zotero_get_annotations",
+        "tool:mcp.zotero.zotero_get_notes",
+        "tool:mcp.zotero.zotero_manage_note",
+        "tool:mcp.zotero.zotero_create_annotation",
+        "tool:mcp.zotero.zotero_get_page_layout"
+      ]
+    },
+    {
+      "slug": "vybe",
+      "reserve_id": "mcp.io.github.vybenetwork-solana-mcp-vybe",
+      "capability_id": "mcp.vybe",
+      "transport": "http",
+      "adapter": "mcp_http",
+      "license_state": "unknown",
+      "stars": 3482,
+      "tool_count": 5,
+      "tools": [
+        "tool:mcp.vybe.list-pyth-price-feeds",
+        "tool:mcp.vybe.get-pyth-price-candles",
+        "tool:mcp.vybe.get-pyth-price",
+        "tool:mcp.vybe.get-market",
+        "tool:mcp.vybe.list-markets"
+      ]
+    },
+    {
+      "slug": "arxiv",
+      "reserve_id": "mcp.io.github.blazickjp-arxiv-mcp-server",
+      "capability_id": "mcp.arxiv",
+      "transport": "pypi",
+      "adapter": "mcp_stdio",
+      "license_state": "ok",
+      "stars": 3340,
+      "tool_count": 5,
+      "tools": [
+        "tool:mcp.arxiv.search_papers",
+        "tool:mcp.arxiv.download_paper",
+        "tool:mcp.arxiv.list_papers",
+        "tool:mcp.arxiv.read_paper",
+        "tool:mcp.arxiv.get_abstract"
+      ]
+    },
+    {
+      "slug": "remocn",
+      "reserve_id": "mcp.dev.remocn-remocn",
+      "capability_id": "mcp.remocn",
+      "transport": "http",
+      "adapter": "mcp_http",
+      "license_state": "ok",
+      "stars": 2190,
+      "tool_count": 4,
+      "tools": [
+        "tool:mcp.remocn.search_components",
+        "tool:mcp.remocn.get_component",
+        "tool:mcp.remocn.plan_video",
+        "tool:mcp.remocn.preview_component"
+      ]
+    },
+    {
+      "slug": "korean-law",
+      "reserve_id": "mcp.io.github.chrisryugj-korean-law-mcp",
+      "capability_id": "mcp.korean-law",
+      "transport": "http",
+      "adapter": "mcp_http",
+      "license_state": "ok",
+      "stars": 3001,
+      "tool_count": 5,
+      "tools": [
+        "tool:mcp.korean-law.search_law",
+        "tool:mcp.korean-law.get_law_text",
+        "tool:mcp.korean-law.ordinance_radar",
+        "tool:mcp.korean-law.get_annexes",
+        "tool:mcp.korean-law.legal_research"
+      ]
+    }
+  ],
+  "failed_count": 15,
+  "failed_servers": [
+    {
+      "slug": "excel-mcp",
+      "reserve_id": "mcp.io.github.haris-musa-excel-mcp-server",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: usage: excel-mcp-server [-h] [--version] {stdio,streamable-http} ...\nexcel-mcp-server: error: the following arguments are required: transport"
+    },
+    {
+      "slug": "dbhub",
+      "reserve_id": "mcp.io.github.bytebase-dbhub",
+      "reason": "TimeoutError: probe timeout after 25s"
+    },
+    {
+      "slug": "code-graph-rag",
+      "reserve_id": "mcp.io.github.vitali87-code-graph-rag",
+      "reason": "TimeoutError: probe timeout after 25s"
+    },
+    {
+      "slug": "tradingmcp",
+      "reserve_id": "mcp.io.github.atilaahmettaner-tradingmcp",
+      "reason": "TimeoutError: "
+    },
+    {
+      "slug": "unity",
+      "reserve_id": "mcp.io.github.ivanmurzak-unity-mcp",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | HTTPStatusError: Client error '401 Unauthorized' for url 'https://ai-game.dev/mcp'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+    },
+    {
+      "slug": "cocoindex-code",
+      "reserve_id": "mcp.io.github.cocoindex-io-cocoindex-code",
+      "reason": "TimeoutError: probe timeout after 25s"
+    },
+    {
+      "slug": "financetoolkit",
+      "reserve_id": "mcp.io.github.jerbouma-financetoolkit",
+      "reason": "TimeoutError: probe timeout after 25s | stderr: Downloading numpy (12.0MiB)\nDownloading financetoolkit (4.7MiB)\nDownloading curl-cffi (2.0MiB)\nDownloading pandas (10.2MiB)\nDownloading scipy (34.9MiB)"
+    },
+    {
+      "slug": "paperbanana",
+      "reserve_id": "mcp.io.github.llmsresearch-paperbanana",
+      "reason": "TimeoutError: probe timeout after 25s"
+    },
+    {
+      "slug": "concord",
+      "reserve_id": "mcp.io.github.get-concord-ai-concord-mcp",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: .\nnpm error network\nnpm error network If you are behind a proxy, please make sure that the\nnpm error network 'proxy' config is set properly.  See: 'npm help config'\nnpm error A complete log of this run can be found in: C:\\Users\\45140\\AppData\\Local\\npm-cache\\_logs\\2026-12-14T15_00_56_193Z-debug-0.log"
+    },
+    {
+      "slug": "kordoc",
+      "reserve_id": "mcp.io.github.chrisryugj-kordoc",
+      "reason": "TimeoutError: probe timeout after 25s"
+    },
+    {
+      "slug": "jcodemunch",
+      "reserve_id": "mcp.io.github.jgravelle-jcodemunch-mcp",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Timed out while waiting for response to ClientRequest. Waited 25.0 seconds. | stderr: Downloading tree-sitter-language-pack (16.1MiB)\nDownloading jcodemunch-mcp (2.2MiB)\nDownloading tree-sitter-fsharp (1.2MiB)"
+    },
+    {
+      "slug": "brightdata",
+      "reserve_id": "mcp.io.github.brightdata-brightdata-mcp",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: node_modules/@brightdata/mcp/server.js:98:11\n    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\n\nNode.js v24.14.1"
+    },
+    {
+      "slug": "gitlab",
+      "reserve_id": "mcp.io.github.zereight-gitlab-mcp",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | McpError: Connection closed | stderr: de: 'MODULE_NOT_FOUND',\n  requireStack: [\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\d6b191d2b81b65c0\\\\node_modules\\\\ajv-formats\\\\dist\\\\limit.js',\n    'C:\\\\Users\\\\45140\\\\AppData\\\\Local\\\\npm-cache\\\\_npx\\\\d6b191d2b81b65c0\\\\node_modules\\\\ajv-formats\\\\dist\\\\index.js'\n  ]\n}\n\nNode.js v24.14.1"
+    },
+    {
+      "slug": "strata",
+      "reserve_id": "mcp.ai.klavis-strata",
+      "reason": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception) | RemoteProtocolError: Server disconnected without sending a response."
+    },
+    {
+      "slug": "wigolo",
+      "reserve_id": "mcp.io.github.knockoutez-wigolo",
+      "reason": "TimeoutError: probe timeout after 25s"
+    }
+  ],
+  "expanded_total": 24
+}

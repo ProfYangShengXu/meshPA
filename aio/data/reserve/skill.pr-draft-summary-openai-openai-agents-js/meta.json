@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "pr-draft-summary-openai-openai-agents-js",
+  "description": "Create a PR title and draft description after substantive code changes are finished. Trigger when wrapping up a moderate-or-larger change (runtime code, tests, build config, docs with behavior impact)",
+  "repo": "openai/openai-agents-js",
+  "path": ".codex/skills/pr-draft-summary/SKILL.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 2204,
+  "source": "github.com/openai/openai-agents-js",
+  "source_url": "https://github.com/openai/openai-agents-js/blob/main/.codex/skills/pr-draft-summary/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

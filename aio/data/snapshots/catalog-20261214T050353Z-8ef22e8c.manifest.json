@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-12-14T05:03:53Z",
+  "catalog": "D:\\aio_wt2\\data\\catalog.jsonl",
+  "snapshot": "D:\\aio_wt2\\data\\snapshots\\catalog-20261214T050353Z-8ef22e8c.jsonl",
+  "before_digest": "8ef22e8c81b5e33babb50e6a77ed93744df87b0fc263ded2e098de521d4e0d3e",
+  "before_count": 298,
+  "candidate_digest": "1a934445e11e1bae8097a8763fa518adce13229a5e03bc7838e14afe45afd53e",
+  "after_count": 315,
+  "added": [
+    "skill:3d-to-pixel-render-pipeline",
+    "skill:cc0-asset-sourcing",
+    "skill:code-rendered-video",
+    "skill:game-audio-assets",
+    "skill:kinetic-typography-video",
+    "skill:procedural-art-pipeline",
+    "skill:procedural-pixel-assets",
+    "skill:programmatic-typographic-video",
+    "skill:typographic-motion-video",
+    "skill:typographic-short-video",
+    "skill:typographic-video",
+    "skill:typographic-video-production",
+    "skill:unity-playmode-capture",
+    "skill:vps-self-hosting",
+    "skill:vps-service-exposure",
+    "skill:vps-tunnel-and-proxy-ops",
+    "skill:vps-tunnels-and-proxies"
+  ],
+  "removed": [],
+  "allow_remove": false
+}

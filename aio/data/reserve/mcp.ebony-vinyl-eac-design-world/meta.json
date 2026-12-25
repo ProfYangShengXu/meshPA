@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "Ebony-Vinyl/EAC-design-world",
+  "title": "",
+  "version": "",
+  "description": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-05T20:03:10Z",
+  "updated_at": "2026-12-05T20:03:10Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2136,
+  "stars_source": "github",
+  "github_repo": "Ebony-Vinyl/EAC-design-world"
+}

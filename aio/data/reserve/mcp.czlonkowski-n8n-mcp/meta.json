@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "czlonkowski/n8n-mcp",
+  "title": "",
+  "version": "",
+  "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/czlonkowski/n8n-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T09:47:59Z",
+  "updated_at": "2026-12-14T09:47:59Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 23384,
+  "stars_source": "github",
+  "github_repo": "czlonkowski/n8n-mcp"
+}

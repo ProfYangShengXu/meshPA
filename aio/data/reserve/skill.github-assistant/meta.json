@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "github-assistant",
+  "description": "GitHub workflow automation using `gh` CLI. Use when creating PRs, reviewing code, managing issues, auto-replying to fixed issues, adding comments, assigning users, managing labels, merging PRs, or che",
+  "repo": "khaphanspace/gonhanh.org",
+  "path": ".claude/skills/github-assistant",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "github",
+    "assistant"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 456,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/khaphanspace/gonhanh.org/blob/main/.claude/skills/github-assistant",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "gary23w/f-ck_data_brokers",
+  "title": "",
+  "version": "",
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T21:17:06Z",
+  "updated_at": "2026-12-13T21:17:06Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 6724,
+  "stars_source": "github",
+  "github_repo": "gary23w/f-ck_data_brokers"
+}

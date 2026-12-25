@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "CYB3RMX/Qu1cksc0pe",
+  "title": "",
+  "version": "",
+  "description": "All-in-One malware analysis tool.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/CYB3RMX/Qu1cksc0pe",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-09-18T12:45:23Z",
+  "updated_at": "2026-09-18T12:45:23Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2122,
+  "stars_source": "github",
+  "github_repo": "CYB3RMX/Qu1cksc0pe"
+}

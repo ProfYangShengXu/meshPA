@@ -1,0 +1,26 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.chrisryugj/korean-law-mcp",
+  "title": "Korean Law MCP",
+  "version": "4.15.49",
+  "description": "Korean law: statutes, precedents, ordinances, treaties and citation verification (법제처 API).",
+  "websiteUrl": "https://github.com/chrisryugj/korean-law-mcp",
+  "repository": {
+    "url": "https://github.com/chrisryugj/korean-law-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gomdori.app/law"
+    }
+  ],
+  "packages": [],
+  "registry_status": "active",
+  "published_at": "2026-12-13T05:07:18.940809Z",
+  "updated_at": "2026-12-13T04:57:06Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3001,
+  "stars_source": "github",
+  "github_repo": "chrisryugj/korean-law-mcp"
+}

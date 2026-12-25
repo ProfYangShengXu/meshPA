@@ -1,0 +1,21 @@
+{
+  "kind": "skill",
+  "name": "material-component-doc",
+  "description": "用于 FlowGram 物料库组件文档撰写的专用技能，提供组件文档生成、Story 创建、翻译等功能的指导和自动化支持",
+  "repo": "bytedance/flowgram.ai",
+  "path": "data/material-component-doc",
+  "branch": "main",
+  "category": "data",
+  "tags": [
+    "material",
+    "component",
+    "doc"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 7456,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/bytedance/flowgram.ai/blob/main/data/material-component-doc",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "analyst"
+}

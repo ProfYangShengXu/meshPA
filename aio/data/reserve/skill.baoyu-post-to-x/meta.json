@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "baoyu-post-to-x",
+  "description": "Posts content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). Uses real Chrome with CDP to bypass anti-automation. Use when user asks to \"po",
+  "repo": "JimLiu/baoyu-skills",
+  "path": "skills/baoyu-post-to-x/SKILL.md",
+  "branch": "main",
+  "category": "devops",
+  "tags": [],
+  "author": "JimLiu",
+  "license": "NOASSERTION",
+  "stars": 2371,
+  "source": "github.com/JimLiu/baoyu-skills",
+  "source_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-post-to-x/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "crawler"
+}

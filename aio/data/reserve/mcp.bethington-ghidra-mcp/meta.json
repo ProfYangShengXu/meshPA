@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "bethington/ghidra-mcp",
+  "title": "",
+  "version": "",
+  "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/bethington/ghidra-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T05:09:54Z",
+  "updated_at": "2026-12-13T05:09:54Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 6498,
+  "stars_source": "github",
+  "github_repo": "bethington/ghidra-mcp"
+}

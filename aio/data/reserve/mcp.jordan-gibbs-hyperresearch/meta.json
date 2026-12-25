@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "jordan-gibbs/hyperresearch",
+  "title": "",
+  "version": "",
+  "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/jordan-gibbs/hyperresearch",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-08T19:05:10Z",
+  "updated_at": "2026-12-08T19:05:10Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5339,
+  "stars_source": "github",
+  "github_repo": "jordan-gibbs/hyperresearch"
+}

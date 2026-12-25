@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "commands-useautumn-autumn",
+  "description": "Create a new Agent Skill for this codebase",
+  "repo": "useautumn/autumn",
+  "path": ".claude/commands/write-agent-skill.md",
+  "branch": "main",
+  "category": "development",
+  "tags": [],
+  "author": "",
+  "license": "",
+  "stars": 2310,
+  "source": "github.com/useautumn/autumn",
+  "source_url": "https://github.com/useautumn/autumn/blob/main/.claude/commands/write-agent-skill.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

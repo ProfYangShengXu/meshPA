@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "openags/paper-search-mcp",
+  "title": "",
+  "version": "",
+  "description": "MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/openags/paper-search-mcp",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-10-02T06:16:38Z",
+  "updated_at": "2026-10-02T06:16:38Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 3313,
+  "stars_source": "github",
+  "github_repo": "openags/paper-search-mcp"
+}

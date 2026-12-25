@@ -1,0 +1,17 @@
+{
+  "kind": "skill",
+  "name": "nano-pdf",
+  "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 ",
+  "repo": "clawdbot/clawdbot",
+  "path": "skills/nano-pdf",
+  "branch": "main",
+  "category": "documents",
+  "tags": [],
+  "author": "clawdbot",
+  "license": "MIT",
+  "stars": 7675,
+  "source": "",
+  "source_url": "https://github.com/clawdbot/clawdbot/blob/main/skills/nano-pdf/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

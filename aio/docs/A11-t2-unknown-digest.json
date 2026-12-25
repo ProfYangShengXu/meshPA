@@ -1,0 +1,2 @@
+{"code": "VERSION_EXPIRED", "detail": {"skill_id": "framer-project-automation", "requested": "sha256:0000000000000000000000000000000000000000000000000000000000000000", "available": ["sha256:e1b0d715ba0617575485def2ddb1deef245ea380285b29ae14f551dd907d480f"], "reason": "该 skill_digest 不属于 catalog_digest sha256:68846abc18c6ac43e07b639e51a3fde0ae950670145de26e0b13976818bc2733"}}
+[exit=2]

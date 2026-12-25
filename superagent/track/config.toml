@@ -1,0 +1,38 @@
+# 跟踪两条正在跑的 contactor 任务（只读探针，不重复执行工作）
+# 用法（仓库根）:
+#   python3 -m xys_superagent.app.cli run    --config track/config.toml --max-passes 1
+#   python3 -m xys_superagent.app.cli view   --config track/config.toml
+#   python3 -m xys_superagent.app.cli ticket <id> --config track/config.toml
+
+[app]
+database = "track/ledger.db"
+poll_interval_s = 2.0
+batch_size = 10
+stall_after_s = 1800
+retry_base_s = 2.0
+
+[policy]
+allowed_people = ["yang"]
+allowed_bots = []
+agent_name = "xys_superagent"
+allowed_actions = ["read"]
+max_rounds = 3
+allowed_scope_roots = ["."]
+default_scope_paths = ["."]
+
+[sources.watch]
+kind = "file"
+path = "track/events.jsonl"
+workspace = "watch"
+
+[executor]
+kind = "cli"
+command = ["python", "track/probe.py"]
+
+[panel]
+kind = "text"
+
+[notify]
+send = true
+target = "qqbot:F01E403DF2A41C099CA9459639BB5713"
+outbox = "track/outbox"

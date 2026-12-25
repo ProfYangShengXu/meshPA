@@ -1,0 +1,20 @@
+{
+  "kind": "skill",
+  "name": "context-compression",
+  "description": "This skill should be used when the user asks to \"compress context\", \"summarize conversation history\", \"implement compaction\", \"reduce token usage\", or mentions context compression, structured summariz",
+  "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "path": "skills/context-compression",
+  "branch": "main",
+  "category": "productivity",
+  "tags": [
+    "context",
+    "compression"
+  ],
+  "author": "muratcankoylan",
+  "license": "MIT",
+  "stars": 5035,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-compression/SKILL.md",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "hermes"
+}

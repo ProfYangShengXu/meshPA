@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "alpic-ai/skybridge",
+  "title": "",
+  "version": "",
+  "description": "Skybridge is a full-stack TypeScript framework for MCP Apps and ChatGPT Apps. Type-safe. React-powered. Platform-agnostic.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/alpic-ai/skybridge",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-13T22:38:17Z",
+  "updated_at": "2026-12-13T22:38:17Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 2225,
+  "stars_source": "github",
+  "github_repo": "alpic-ai/skybridge"
+}

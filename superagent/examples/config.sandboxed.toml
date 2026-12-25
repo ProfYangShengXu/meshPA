@@ -1,0 +1,52 @@
+# A15 · 执行边界样例（§4.4「执行边界」）
+#
+# 与 examples/config.toml 只差 [executor] 一节：命令被关进 bwrap，
+# 根文件系统只读，只有 writable 里列出的目录可写。越界写在测试里会拿到
+# 内核的 EROFS（Read-only file system），不是提示词里的"请不要"。
+#
+# 校验：
+#   python3 -m xys_superagent.app.cli run --config examples/config.sandboxed.toml --max-passes 1
+#
+# 前置：apt install bubblewrap（本机已有 /usr/bin/bwrap）。
+
+[app]
+database = "/tmp/xys_superagent_sandboxed.db"
+poll_interval_s = 2.0
+batch_size = 10
+stall_after_s = 1800
+retry_base_s = 2.0
+
+[policy]
+allowed_people = ["alice", "bob"]
+allowed_bots = ["ci-bot"]
+agent_name = "xys_superagent"
+allowed_actions = ["read", "write", "commit", "test"]
+max_rounds = 3
+allowed_scope_roots = ["."]
+default_scope_paths = ["."]
+
+[sources.local]
+kind = "file"
+path = "examples/events.jsonl"
+workspace = "demo"
+
+[executor]
+kind = "cli"
+command = ["sh", "-c", "echo accepted: $XYS_SUMMARY; echo writable: $XYS_WRITABLE"]
+cwd = "/mnt/d/code/xys-superagent-prototype"
+
+# ★ 白名单形态：uid/进程名是桥那一侧（contactor callers.yaml）的事；
+#   执行端这一侧只认**路径**——可写根。其它一切只读。
+#
+# 不写 engine：默认找 bwrap。找到 → strong（内核层）；
+# 找不到 → path_guard（进程层，执行记录里写 degraded=path_guard）。
+# 写了 engine = "..." 就是点名要它，找不到会在启动期报错。
+[executor.sandbox]
+writable = [
+  "/mnt/d/code/xys-superagent-prototype",
+  "/mnt/c/Users/45140/OneDrive/Desktop/项目",
+]
+# scratch = "/tmp"   # 显式给私有可写 /tmp；不写就默认没有（更严格）
+
+[panel]
+kind = "text"

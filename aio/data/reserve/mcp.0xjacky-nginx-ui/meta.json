@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "0xJacky/nginx-ui",
+  "title": "",
+  "version": "",
+  "description": "Yet another WebUI for Nginx",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/0xJacky/nginx-ui",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T03:05:19Z",
+  "updated_at": "2026-12-14T03:05:19Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 11965,
+  "stars_source": "github",
+  "github_repo": "0xJacky/nginx-ui"
+}

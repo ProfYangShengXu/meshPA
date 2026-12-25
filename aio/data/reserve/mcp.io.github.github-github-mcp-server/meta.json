@@ -1,0 +1,28 @@
+{
+  "kind": "mcp-server",
+  "name": "io.github.github/github-mcp-server",
+  "title": "",
+  "version": "0.16.0",
+  "description": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/github/github-mcp-server",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/github/github-mcp-server:0.16.0",
+      "version": null,
+      "transport": "stdio"
+    }
+  ],
+  "registry_status": "active",
+  "published_at": "2025-09-26T15:06:49.295256Z",
+  "updated_at": "2026-12-14T10:37:30Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 35268,
+  "stars_source": "github",
+  "github_repo": "github/github-mcp-server"
+}

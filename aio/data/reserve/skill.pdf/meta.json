@@ -1,0 +1,19 @@
+{
+  "kind": "skill",
+  "name": "pdf",
+  "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically p",
+  "repo": "anthropics/skills",
+  "path": "skills/pdf",
+  "branch": "main",
+  "category": "documents",
+  "tags": [
+    "pdf"
+  ],
+  "author": "",
+  "license": "",
+  "stars": 24530,
+  "source": "SkillsMP Synced Skills",
+  "source_url": "https://github.com/anthropics/skills/blob/main/skills/pdf",
+  "note": "本目录只存元数据，SKILL.md 正文在 source_url 指向的上游；不 clone、不下二进制。",
+  "role": "writer"
+}

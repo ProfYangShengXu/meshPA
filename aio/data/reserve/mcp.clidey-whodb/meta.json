@@ -1,0 +1,21 @@
+{
+  "kind": "mcp-server",
+  "name": "clidey/whodb",
+  "title": "",
+  "version": "",
+  "description": "Where data access meets operational intelligence",
+  "websiteUrl": "",
+  "repository": {
+    "url": "https://github.com/clidey/whodb",
+    "source": "github"
+  },
+  "remotes": [],
+  "packages": [],
+  "registry_status": "github-topic",
+  "published_at": "2026-12-14T03:33:05Z",
+  "updated_at": "2026-12-14T03:33:05Z",
+  "note": "只存 registry 元数据；不 clone 仓库、不下载包。",
+  "stars": 5084,
+  "stars_source": "github",
+  "github_repo": "clidey/whodb"
+}
